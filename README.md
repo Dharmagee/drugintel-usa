@@ -12,7 +12,7 @@ Free FDA drug search portal (Phase 1). Search public openFDA drug labels, NDC pr
 - Groq summaries from FDA label text
 - Supabase Postgres + Auth placeholders (email / Google / GitHub)
 - GitHub Actions nightly ingest stub: openFDA → transform → Supabase
-- Target deploy: Vercel Hobby (free)
+- Target deploy: Cloudflare Workers (OpenNext) or Vercel Hobby (free)
 
 When paid/optional services are unset, the app still runs:
 
@@ -59,6 +59,14 @@ See `.env.example`. Configure only what you have:
 - **openFDA** — `OPENFDA_API_KEY` is optional and only raises the public rate limit.
 
 Apply `supabase/schema.sql` in the Supabase SQL editor before enabling ingest. Auth providers (Email, Google, GitHub) are dashboard settings; redirect to `{origin}/auth/callback`. Search never requires login.
+
+## Cloudflare
+
+```bash
+npm run deploy
+```
+
+Uses OpenNext (`@opennextjs/cloudflare`) and Wrangler. First-time deploy needs a Cloudflare account (`npx wrangler login`, or `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID`). Empty env vars still work (live openFDA + labeled sample data).
 
 ## Vercel
 
