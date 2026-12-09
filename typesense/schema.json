@@ -1,0 +1,19 @@
+{
+  "name": "drugs",
+  "fields": [
+    { "name": "id", "type": "string" },
+    { "name": "set_id", "type": "string", "optional": true },
+    { "name": "brand_name", "type": "string[]", "optional": true, "facet": true },
+    { "name": "generic_name", "type": "string[]", "optional": true, "facet": true },
+    { "name": "substance_name", "type": "string[]", "optional": true },
+    { "name": "manufacturer", "type": "string[]", "optional": true, "facet": true },
+    { "name": "product_ndc", "type": "string[]", "optional": true },
+    { "name": "route", "type": "string[]", "optional": true, "facet": true },
+    { "name": "dosage_form", "type": "string[]", "optional": true, "facet": true },
+    { "name": "application_number", "type": "string[]", "optional": true },
+    { "name": "product_type", "type": "string", "optional": true, "facet": true },
+    { "name": "indications", "type": "string", "optional": true },
+    { "name": "warnings", "type": "string", "optional": true },
+    { "name": "boxed_warning", "type": "string", "optional": true }
+  ]
+}
