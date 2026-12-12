@@ -4,6 +4,7 @@ const LABELS: Record<DataSource, string> = {
   typesense: "Typesense",
   supabase: "Supabase",
   openfda: "openFDA live",
+  snapshot: "Nightly FDA snapshot",
   sample: "Sample data",
 };
 

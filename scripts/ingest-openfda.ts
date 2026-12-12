@@ -1,11 +1,19 @@
 /**
- * Nightly ingest stub: openFDA → transform → Supabase (and Typesense if configured).
- * When SUPABASE_SERVICE_ROLE_KEY is unset, this is a dry run and exits 0.
+ * Free nightly ingest: openFDA → JSON snapshot in git (always) → optional Supabase/Typesense.
+ * GitHub Actions (public repo) runs this on a schedule at $0/month.
  */
+import { mkdirSync, writeFileSync } from "node:fs";
+import { dirname, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
 import { createClient } from "@supabase/supabase-js";
 import Typesense from "typesense";
 import {
   INGEST_SEED_QUERIES,
+  SNAPSHOT_RELATIVE_PATH,
+  buildFdaSnapshot,
+  mapApprovalRow,
+  mapNdcRow,
+  scoreDrugForSeed,
   transformOpenFdaLabel,
   transformRecall,
   transformShortage,
@@ -13,6 +21,8 @@ import {
 import { drugToTypesenseDocument } from "../src/lib/typesense";
 
 const OPENFDA = "https://api.fda.gov";
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const SNAPSHOT_PATH = resolve(ROOT, SNAPSHOT_RELATIVE_PATH);
 
 function env(name: string): string | undefined {
   const value = process.env[name]?.trim();
@@ -30,7 +40,7 @@ function openFdaUrl(path: string, params: Record<string, string>): string {
 async function openFda<T>(path: string, params: Record<string, string>): Promise<T[]> {
   const response = await fetch(openFdaUrl(path, params), {
     headers: { Accept: "application/json" },
-    signal: AbortSignal.timeout(15000),
+    signal: AbortSignal.timeout(20000),
   });
   if (response.status === 404) return [];
   if (!response.ok) throw new Error(`openFDA ${path} ${response.status}`);
@@ -43,53 +53,88 @@ async function main() {
   const serviceKey = env("SUPABASE_SERVICE_ROLE_KEY");
   const typesenseHost = env("TYPESENSE_HOST");
   const typesenseKey = env("TYPESENSE_API_KEY");
-  const dryRun = !supabaseUrl || !serviceKey;
+  const skipPaidStores = !supabaseUrl || !serviceKey;
 
   console.log(
     JSON.stringify({
-      dryRun,
+      snapshot: SNAPSHOT_RELATIVE_PATH,
+      skipPaidStores,
       seeds: INGEST_SEED_QUERIES.length,
       typesense: Boolean(typesenseHost && typesenseKey),
     }),
   );
 
   const labels: Record<string, unknown>[] = [];
+  const ndcRows: Record<string, unknown>[] = [];
+  const approvalRows: Record<string, unknown>[] = [];
+
   for (const query of INGEST_SEED_QUERIES) {
-    const rows = await openFda<Record<string, unknown>>("/drug/label.json", {
-      search: `openfda.generic_name:"${query}" OR openfda.brand_name:"${query}"`,
-      limit: "3",
-    });
-    labels.push(...rows);
+    const search = `openfda.generic_name:"${query}" OR openfda.brand_name:"${query}"`;
+    const ndcSearch = `generic_name:"${query}" OR brand_name:"${query}"`;
+    const [labelBatch, ndcBatch, approvalBatch] = await Promise.all([
+      openFda<Record<string, unknown>>("/drug/label.json", { search, limit: "3" }),
+      openFda<Record<string, unknown>>("/drug/ndc.json", { search: ndcSearch, limit: "5" }).catch(
+        () => [],
+      ),
+      openFda<Record<string, unknown>>("/drug/drugsfda.json", { search, limit: "2" }).catch(() => []),
+    ]);
+    const rankedRows = [...labelBatch]
+      .sort((a, b) => {
+        const left = transformOpenFdaLabel(a).drug;
+        const right = transformOpenFdaLabel(b).drug;
+        return scoreDrugForSeed(right, query) - scoreDrugForSeed(left, query);
+      })
+      .slice(0, 2);
+    labels.push(...rankedRows);
+    ndcRows.push(...ndcBatch);
+    approvalRows.push(...approvalBatch);
   }
 
   const shortages = await openFda<Record<string, unknown>>("/drug/shortages.json", {
     search: "_exists_:generic_name",
-    limit: "15",
+    limit: "25",
   }).catch(() => []);
   const recalls = await openFda<Record<string, unknown>>("/drug/enforcement.json", {
     search: "_exists_:recall_number",
-    limit: "15",
+    limit: "25",
   }).catch(() => []);
 
   const transformed = labels.map(transformOpenFdaLabel);
   const shortageRows = shortages.map(transformShortage);
   const recallRows = recalls.map(transformRecall);
+  const ndcProducts = ndcRows.flatMap(mapNdcRow);
+  const approvals = approvalRows.map(mapApprovalRow);
+
+  if (transformed.length === 0) {
+    throw new Error("openFDA returned no labels; leaving the existing snapshot unchanged.");
+  }
+
+  const snapshot = buildFdaSnapshot({
+    ingestedAt: new Date().toISOString(),
+    seedQueries: INGEST_SEED_QUERIES,
+    drugs: transformed.map((row) => row.drug),
+    shortages: shortageRows,
+    recalls: recallRows,
+    ndcProducts,
+    approvals,
+  });
+
+  mkdirSync(dirname(SNAPSHOT_PATH), { recursive: true });
+  writeFileSync(SNAPSHOT_PATH, `${JSON.stringify(snapshot, null, 2)}\n`, "utf8");
 
   console.log(
     JSON.stringify({
       labelsFetched: labels.length,
-      drugsTransformed: transformed.length,
-      shortages: shortageRows.length,
-      recalls: recallRows.length,
+      drugsInSnapshot: snapshot.drugs.length,
+      shortages: snapshot.shortages.length,
+      recalls: snapshot.recalls.length,
+      ndcProducts: ndcProducts.length,
+      wrote: SNAPSHOT_RELATIVE_PATH,
     }),
   );
 
-  if (dryRun) {
-    console.log("Skipping Supabase upsert: SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY unset.");
-    console.log(
-      "Sample transformed ids:",
-      transformed.slice(0, 5).map((row) => row.drug.id),
-    );
+  if (skipPaidStores) {
+    console.log("Skipping Supabase/Typesense upsert: service credentials unset (snapshot still written).");
     return;
   }
 
@@ -189,7 +234,7 @@ async function main() {
       .import(transformed.map((row) => drugToTypesenseDocument(row.drug)), { action: "upsert" });
   }
 
-  console.log("Ingest complete.");
+  console.log("Ingest complete (snapshot + optional paid stores).");
 }
 
 main().catch((error) => {

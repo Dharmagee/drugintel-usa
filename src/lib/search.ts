@@ -11,6 +11,13 @@ import {
   SAMPLE_NOTICE,
 } from "@/lib/sample-data";
 import {
+  featuredSnapshotResponse,
+  getFdaSnapshot,
+  snapshotAutocomplete,
+  snapshotDetail,
+  snapshotHits,
+} from "@/lib/snapshot";
+import {
   autocompleteSupabase,
   getSupabaseDetail,
   searchSupabase,
@@ -43,7 +50,10 @@ async function trySource<T>(label: string, run: () => Promise<T>): Promise<{ ok:
 
 export async function searchDrugs(query: string): Promise<SearchResponse> {
   const q = query.trim();
-  if (!q) return featuredSampleResponse();
+  if (!q) {
+    const snapshot = await getFdaSnapshot();
+    return featuredSnapshotResponse(snapshot) ?? featuredSampleResponse();
+  }
 
   const notices: string[] = [];
 
@@ -80,6 +90,18 @@ export async function searchDrugs(query: string): Promise<SearchResponse> {
     };
   }
   if (!live.ok) notices.push(`openFDA unavailable: ${live.error}`);
+
+  const snapshot = await getFdaSnapshot();
+  const snapshotHitsForQuery = snapshotHits(snapshot, q);
+  if (snapshotHitsForQuery.length > 0) {
+    return {
+      query: q,
+      hits: snapshotHitsForQuery,
+      source: "snapshot",
+      isSample: false,
+      notice: notices[0],
+    };
+  }
 
   const sample: SearchHit[] = sampleHits(q);
   return {
@@ -121,6 +143,12 @@ export async function autocompleteDrugs(query: string): Promise<AutocompleteResp
     return { query: q, suggestions: live.value, source: "openfda", isSample: false };
   }
 
+  const snapshot = await getFdaSnapshot();
+  const snapshotSuggestions = snapshotAutocomplete(snapshot, q);
+  if (snapshotSuggestions.length > 0) {
+    return { query: q, suggestions: snapshotSuggestions, source: "snapshot", isSample: false };
+  }
+
   const suggestions: AutocompleteSuggestion[] = sampleAutocomplete(q);
   return {
     query: q,
@@ -160,6 +188,10 @@ export async function getDrugDetail(id: string): Promise<DrugDetail | null> {
     const live = await trySource("openFDA", () => getOpenFdaDetail(id));
     if (live.ok && live.value) return live.value;
   }
+
+  const snapshot = await getFdaSnapshot();
+  const fromSnapshot = snapshotDetail(snapshot, id);
+  if (fromSnapshot) return fromSnapshot;
 
   return null;
 }
