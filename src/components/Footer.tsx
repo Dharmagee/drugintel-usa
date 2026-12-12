@@ -1,6 +1,11 @@
 import Link from "next/link";
+import { formatSnapshotDate, getBundledFdaSnapshot } from "@/lib/snapshot";
 
 export function Footer() {
+  const snapshot = getBundledFdaSnapshot();
+  const updated =
+    snapshot.drugs.length > 0 ? formatSnapshotDate(snapshot.ingestedAt) : null;
+
   return (
     <footer className="mt-auto border-t border-[var(--line)] bg-white">
       <div className="mx-auto grid max-w-6xl gap-6 px-4 py-8 text-sm text-[var(--muted)] sm:grid-cols-3">
@@ -9,6 +14,7 @@ export function Footer() {
           <p className="mt-2">
             A free Phase 1 portal over public FDA datasets. Not a diagnostic or
             prescribing tool.
+            {updated ? ` Drug catalog last refreshed ${updated} ET.` : null}
           </p>
         </div>
         <div>

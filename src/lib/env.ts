@@ -1,3 +1,5 @@
+import { getBundledFdaSnapshot, snapshotMeta } from "@/lib/snapshot";
+
 function trim(value: string | undefined): string | undefined {
   const next = value?.trim();
   return next ? next : undefined;
@@ -63,5 +65,6 @@ export function getServiceStatus() {
     supabase: isSupabaseConfigured(),
     groq: isGroqConfigured(),
     openFdaKey: Boolean(getOpenFdaApiKey()),
+    snapshot: snapshotMeta(getBundledFdaSnapshot()),
   };
 }
