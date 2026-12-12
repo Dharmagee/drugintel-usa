@@ -51,6 +51,27 @@ test("sample summary is labeled copy, not empty", () => {
   assert.match(summary, /not medical advice/i);
 });
 
+test("search orchestrator uses the nightly snapshot when openFDA is down", async () => {
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = (async () => {
+    throw new Error("openFDA unreachable");
+  }) as typeof fetch;
+  try {
+    const result = await searchDrugs("metformin");
+    assert.equal(result.hits.length > 0, true);
+    assert.equal(result.source, "snapshot");
+    assert.equal(result.isSample, false);
+    assert.equal(
+      result.hits.some((hit) =>
+        hit.genericNames.some((name) => name.toLowerCase().includes("metformin")),
+      ),
+      true,
+    );
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
 test("search orchestrator falls back to labeled sample when openFDA is down", async () => {
   const originalFetch = globalThis.fetch;
   globalThis.fetch = (async () => {

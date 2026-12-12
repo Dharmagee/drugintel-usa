@@ -2,8 +2,16 @@ name: Nightly openFDA ingest
 
 on:
   schedule:
+    # 1:00 AM America/New_York (EST 06:00 UTC, EDT 05:00 UTC). 06:00 UTC stays on GitHub's free runner.
     - cron: "0 6 * * *"
   workflow_dispatch:
+
+concurrency:
+  group: ingest-openfda
+  cancel-in-progress: false
+
+permissions:
+  contents: write
 
 jobs:
   ingest:
@@ -15,7 +23,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Transform openFDA and upsert to Supabase
+      - name: Fetch openFDA and write the free snapshot
         env:
           NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
@@ -27,3 +35,14 @@ jobs:
           TYPESENSE_COLLECTION: ${{ secrets.TYPESENSE_COLLECTION }}
           OPENFDA_API_KEY: ${{ secrets.OPENFDA_API_KEY }}
         run: npm run ingest
+      - name: Commit snapshot when FDA data changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/fda-snapshot.json
+          if git diff --staged --quiet; then
+            echo "Snapshot unchanged"
+            exit 0
+          fi
+          git commit -m "Refresh FDA snapshot from openFDA"
+          git push

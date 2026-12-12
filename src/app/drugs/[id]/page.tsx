@@ -101,8 +101,8 @@ export default async function DrugPage({
               <p>No shortage records in this result set.</p>
             ) : (
               <ul className="space-y-3">
-                {drug.shortages.map((item) => (
-                  <li key={item.id} className="rounded-lg bg-amber-50 p-3">
+                {drug.shortages.map((item, index) => (
+                  <li key={`${item.id}-${index}`} className="rounded-lg bg-amber-50 p-3">
                     <p className="font-medium">
                       {item.brandName || item.genericName} · {item.status || "Status unknown"}
                     </p>
@@ -121,8 +121,8 @@ export default async function DrugPage({
               <p>No enforcement recall records in this result set.</p>
             ) : (
               <ul className="space-y-3">
-                {drug.recalls.map((item) => (
-                  <li key={item.id} className="rounded-lg bg-red-50 p-3">
+                {drug.recalls.map((item, index) => (
+                  <li key={`${item.id}-${index}`} className="rounded-lg bg-red-50 p-3">
                     <p className="font-medium">
                       {item.classification || "Recall"} {item.recallNumber ? `· ${item.recallNumber}` : ""}
                     </p>
@@ -145,8 +145,8 @@ export default async function DrugPage({
                 {(drug.ndcProducts.length > 0
                   ? drug.ndcProducts
                   : drug.productNdcs.map((ndc): NdcProduct => ({ ndc }))
-                ).map((item) => (
-                  <li key={item.ndc} className="py-2">
+                ).map((item, index) => (
+                  <li key={`${item.ndc}-${index}`} className="py-2">
                     <NdcCode value={item.ndc} />{" "}
                     {item.proprietaryName || item.genericName}{" "}
                     <span className="text-[var(--muted)]">

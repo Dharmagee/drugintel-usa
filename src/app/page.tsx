@@ -3,11 +3,14 @@ import { Header } from "@/components/Header";
 import { SearchBox } from "@/components/SearchBox";
 import { getServiceStatus } from "@/lib/env";
 import { featuredSampleResponse } from "@/lib/sample-data";
+import { featuredSnapshotResponse, formatSnapshotDate, getFdaSnapshot } from "@/lib/snapshot";
 
-export default function HomePage() {
+export default async function HomePage() {
   const status = getServiceStatus();
-  const featured = featuredSampleResponse();
+  const snapshot = await getFdaSnapshot();
+  const featured = featuredSnapshotResponse(snapshot) ?? featuredSampleResponse();
   const usingFallbacks = !status.typesense || !status.supabase || !status.groq;
+  const catalogUpdated = snapshot.drugs.length > 0 ? formatSnapshotDate(snapshot.ingestedAt) : null;
 
   return (
     <>
@@ -36,8 +39,10 @@ export default function HomePage() {
             <div className="rounded-xl bg-[var(--sample-bg)] px-4 py-3 text-sm text-[var(--sample)]">
               Running without paid APIs:{" "}
               {[
-                !status.typesense ? "Typesense unset → openFDA live, then sample search" : null,
-                !status.supabase ? "Supabase unset → sample records" : null,
+                !status.typesense
+                  ? "Typesense unset → openFDA live, then nightly snapshot, then sample"
+                  : null,
+                !status.supabase ? "Supabase unset → nightly snapshot, then sample records" : null,
                 !status.groq ? "Groq unset → labeled sample summaries" : null,
               ]
                 .filter(Boolean)
@@ -47,9 +52,15 @@ export default function HomePage() {
           </div>
         ) : null}
         <section className="mx-auto max-w-6xl px-4 py-10">
-          <div className="mb-5 flex items-end justify-between">
-            <h2 className="font-display text-2xl text-[var(--navy)]">Featured sample drugs</h2>
-            <p className="text-sm text-[var(--muted)]">Always labeled as sample</p>
+          <div className="mb-5 flex items-end justify-between gap-4">
+            <h2 className="font-display text-2xl text-[var(--navy)]">
+              {featured.source === "snapshot" ? "Featured drugs" : "Featured sample drugs"}
+            </h2>
+            <p className="text-sm text-[var(--muted)]">
+              {catalogUpdated
+                ? `Catalog updated ${catalogUpdated} ET`
+                : "Always labeled as sample"}
+            </p>
           </div>
           <div className="grid gap-4 md:grid-cols-2">
             {featured.hits.slice(0, 6).map((hit) => (
