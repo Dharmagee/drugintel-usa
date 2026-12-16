@@ -42,7 +42,13 @@ export function SearchBox({ initialQuery = "", compact = false, autoFocus = fals
         if (!response.ok) return;
         const body = (await response.json()) as AutocompleteResponse;
         setSuggestions(body.suggestions);
-        setSourceNote(body.isSample ? "Sample suggestions" : null);
+        setSourceNote(
+          body.interpretation?.source === "local"
+            ? "Local synonyms"
+            : body.isSample
+              ? "Sample suggestions"
+              : null,
+        );
         setOpen(true);
         setActive(-1);
       } catch (error) {
@@ -130,7 +136,7 @@ export function SearchBox({ initialQuery = "", compact = false, autoFocus = fals
           aria-expanded={open && suggestions.length > 0}
           aria-controls={listId}
           aria-autocomplete="list"
-          placeholder="Search brand, generic, or NDC — e.g. Lipitor, metformin"
+          placeholder="Name, NDC, or plain language — e.g. blood pressure, metformin"
           className={`min-w-0 flex-1 bg-transparent px-5 outline-none placeholder:text-slate-400 ${
             compact ? "text-sm" : "text-base"
           }`}

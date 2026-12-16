@@ -9,7 +9,7 @@ Free FDA drug search portal (Phase 1). Search public openFDA drug labels, NDC pr
 - Next.js 15 App Router, React, TypeScript, Tailwind CSS
 - Next.js Route Handlers (no separate .NET API)
 - Typesense-ready client and schema (`typesense/schema.json`)
-- Groq summaries from FDA label text
+- Groq free-tier summaries and search query interpretation (local synonyms when unset)
 - Supabase Postgres + Auth placeholders (email / Google / GitHub)
 - GitHub Actions nightly ingest (free): openFDA → committed JSON snapshot (optional Supabase/Typesense)
 - Target deploy: Cloudflare Workers (OpenNext) or Vercel Hobby (free)
@@ -19,7 +19,7 @@ When paid/optional services are unset, the app still runs:
 | Env | Fallback |
 | --- | --- |
 | `TYPESENSE_*` unset | Live openFDA search, then **nightly snapshot**, then labeled sample data |
-| `GROQ_API_KEY` unset | **Labeled sample summary** on the drug page |
+| `GROQ_API_KEY` unset | **Labeled sample summary** on the drug page; search uses **local synonyms** (e.g. “blood pressure” → lisinopril) |
 | `SUPABASE_*` unset | Nightly **FDA snapshot**, then labeled sample; anonymous search is unchanged |
 
 No secrets are hardcoded. Copy `.env.example` to `.env.local` and leave values empty for local demo.
@@ -47,14 +47,14 @@ npm start
 npm run ingest   # writes src/data/fda-snapshot.json; also upserts Supabase if configured
 ```
 
-Try searches: `Lipitor`, `metformin`, `Ozempic`, `Adderall`, `acetaminophen`.
+Try searches: `Lipitor`, `metformin`, `blood pressure`, `diabetes`, `000876060`.
 
 ## Optional environment
 
 See `.env.example`. Configure only what you have:
 
 - **Typesense Cloud** — host + API key. Collection schema is in `typesense/schema.json`.
-- **Groq** — `GROQ_API_KEY` (Llama 3.3 by default).
+- **Groq (free tier)** — `GROQ_API_KEY`. Llama 3.3 for label summaries; Llama 3.1 8B Instant for search interpretation. When unset, local synonyms + labeled sample summaries. No OpenAI.
 - **Supabase** — project URL + anon key for reads/auth; service role only for ingest.
 - **openFDA** — `OPENFDA_API_KEY` is optional and only raises the public rate limit.
 

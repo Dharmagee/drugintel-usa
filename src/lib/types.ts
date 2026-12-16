@@ -78,12 +78,21 @@ export type AutocompleteSuggestion = {
   isSample: boolean;
 };
 
+export type QueryInterpretation = {
+  original: string;
+  terms: string[];
+  intent?: string;
+  source: "groq" | "local" | "passthrough";
+  isSample: boolean;
+};
+
 export type SearchResponse = {
   query: string;
   hits: SearchHit[];
   source: DataSource;
   isSample: boolean;
   notice?: string;
+  interpretation?: QueryInterpretation;
 };
 
 export type AutocompleteResponse = {
@@ -92,6 +101,7 @@ export type AutocompleteResponse = {
   source: DataSource;
   isSample: boolean;
   notice?: string;
+  interpretation?: QueryInterpretation;
 };
 
 export type DrugDetail = DrugRecord & {

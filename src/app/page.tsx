@@ -24,13 +24,14 @@ export default async function HomePage() {
             </h1>
             <p className="mt-4 text-base text-teal-50 sm:text-lg">
               Free lookup over openFDA drug labels, NDC, shortages, enforcement recalls, and
-              Drugs@FDA. Autocomplete works without an account.
+              Drugs@FDA. Search a name, an NDC, or plain language. Autocomplete works without an
+              account.
             </p>
             <div className="mt-8 text-left">
               <SearchBox autoFocus />
             </div>
             <p className="mt-3 text-xs text-teal-100">
-              Try Lipitor, metformin, Ozempic, Adderall, or acetaminophen.
+              Try Lipitor, metformin, “blood pressure”, “diabetes”, or 000876060.
             </p>
           </div>
         </section>
@@ -43,7 +44,9 @@ export default async function HomePage() {
                   ? "Typesense unset → openFDA live, then nightly snapshot, then sample"
                   : null,
                 !status.supabase ? "Supabase unset → nightly snapshot, then sample records" : null,
-                !status.groq ? "Groq unset → labeled sample summaries" : null,
+                !status.groq
+                  ? "Groq unset → labeled sample summaries and local search synonyms"
+                  : null,
               ]
                 .filter(Boolean)
                 .join(" · ")}
