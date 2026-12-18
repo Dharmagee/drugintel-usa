@@ -64,6 +64,7 @@ export type SearchHit = {
   brandNames: string[];
   genericNames: string[];
   manufacturerNames: string[];
+  productNdcs: string[];
   indicationsPreview?: string;
   source: DataSource;
   isSample: boolean;

@@ -1,4 +1,5 @@
 import { getOpenFdaApiKey } from "@/lib/env";
+import { looksLikeNdc, ndcQueryVariants } from "@/lib/ndc";
 import { asArray, first, preview } from "@/lib/text";
 import type {
   ApprovalRecord,
@@ -101,7 +102,8 @@ export function mapLabel(result: OpenFdaLabel): DrugRecord {
 }
 
 function labelSearchQuery(query: string): string {
-  const escaped = escapeLucene(query.trim());
+  const trimmed = query.trim();
+  const escaped = escapeLucene(trimmed);
   const quoted = `"${escaped}"`;
   const prefix = `${escaped}*`;
   const names = [
@@ -110,10 +112,17 @@ function labelSearchQuery(query: string): string {
     `openfda.substance_name:${quoted}`,
     `openfda.brand_name:${prefix}`,
     `openfda.generic_name:${prefix}`,
-  ].join(" OR ");
+  ];
+  if (looksLikeNdc(trimmed)) {
+    for (const variant of ndcQueryVariants(trimmed)) {
+      const ndcQuoted = `"${escapeLucene(variant)}"`;
+      names.push(`openfda.product_ndc:${ndcQuoted}`);
+      names.push(`openfda.package_ndc:${ndcQuoted}`);
+    }
+  }
   const human =
     'openfda.product_type:"HUMAN PRESCRIPTION DRUG" OR openfda.product_type:"HUMAN OTC DRUG"';
-  return `(${names}) AND (${human})`;
+  return `(${names.join(" OR ")}) AND (${human})`;
 }
 
 export function labelToHit(drug: DrugRecord): SearchHit {
@@ -122,6 +131,7 @@ export function labelToHit(drug: DrugRecord): SearchHit {
     brandNames: drug.brandNames,
     genericNames: drug.genericNames,
     manufacturerNames: drug.manufacturerNames,
+    productNdcs: drug.productNdcs,
     indicationsPreview: preview(drug.indications),
     source: "openfda",
     isSample: false,
@@ -242,14 +252,26 @@ export async function getOpenFdaRelated(drug: DrugRecord): Promise<{
 
   const ndcProducts: NdcProduct[] =
     ndcRaw.status === "fulfilled"
-      ? ndcRaw.value.map((row) => ({
-          ndc: first(row.product_ndc) || first(row.ndc) || "unknown",
-          proprietaryName: first(row.brand_name) || first(row.proprietary_name),
-          genericName: first(row.generic_name),
-          dosageForm: first(row.dosage_form),
-          route: first(asArray(row.route)),
-          labelerName: first(row.labeler_name),
-        }))
+      ? ndcRaw.value.flatMap((row) => {
+          const packaging = Array.isArray(row.packaging) ? row.packaging : [];
+          const packageNdcs = packaging
+            .map((item) => first((item as Record<string, unknown>).package_ndc))
+            .filter((value): value is string => Boolean(value));
+          const ndcs =
+            packageNdcs.length > 0
+              ? packageNdcs
+              : [first(row.product_ndc) || first(row.ndc)].filter(
+                  (value): value is string => Boolean(value),
+                );
+          return ndcs.map((ndc) => ({
+            ndc,
+            proprietaryName: first(row.brand_name) || first(row.proprietary_name),
+            genericName: first(row.generic_name),
+            dosageForm: first(row.dosage_form),
+            route: first(asArray(row.route)),
+            labelerName: first(row.labeler_name),
+          }));
+        })
       : [];
 
   const approvals: ApprovalRecord[] =

@@ -3,9 +3,11 @@ import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 import { DrugSummary } from "@/components/DrugSummary";
 import { Header } from "@/components/Header";
+import { NdcCode, NdcList } from "@/components/NdcCode";
 import { SourceBadge } from "@/components/SourceBadge";
 import { getDrugDetail } from "@/lib/search";
 import { displayName } from "@/lib/text";
+import type { NdcProduct } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
 
@@ -58,6 +60,9 @@ export default async function DrugPage({
                 .filter(Boolean)
                 .join(" · ")}
             </p>
+            {drug.productNdcs.length > 0 ? (
+              <NdcList className="mt-2" ndcs={drug.productNdcs.slice(0, 8)} />
+            ) : null}
           </div>
           <SourceBadge source={drug.source} isSample={drug.isSample} />
         </div>
@@ -133,13 +138,16 @@ export default async function DrugPage({
           </Section>
 
           <Section title="NDC products">
-            {drug.ndcProducts.length === 0 ? (
+            {drug.ndcProducts.length === 0 && drug.productNdcs.length === 0 ? (
               <p>No NDC rows in this result set.</p>
             ) : (
               <ul className="divide-y divide-[var(--line)]">
-                {drug.ndcProducts.map((item) => (
+                {(drug.ndcProducts.length > 0
+                  ? drug.ndcProducts
+                  : drug.productNdcs.map((ndc): NdcProduct => ({ ndc }))
+                ).map((item) => (
                   <li key={item.ndc} className="py-2">
-                    <span className="font-mono text-xs">{item.ndc}</span>{" "}
+                    <NdcCode value={item.ndc} />{" "}
                     {item.proprietaryName || item.genericName}{" "}
                     <span className="text-[var(--muted)]">
                       {[item.dosageForm, item.route, item.labelerName].filter(Boolean).join(" · ")}

@@ -66,6 +66,7 @@ function documentToHit(document: Record<string, unknown>): SearchHit {
     brandNames,
     genericNames,
     manufacturerNames: asArray(document.manufacturer),
+    productNdcs: asArray(document.product_ndc),
     indicationsPreview: preview(first(document.indications)),
     source: "typesense",
     isSample: false,

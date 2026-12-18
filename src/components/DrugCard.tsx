@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { NdcList } from "@/components/NdcCode";
 import { SourceBadge } from "@/components/SourceBadge";
 import { displayName } from "@/lib/text";
 import type { SearchHit } from "@/lib/types";
@@ -17,6 +18,9 @@ export function DrugCard({ hit }: { hit: SearchHit }) {
       </div>
       {hit.manufacturerNames[0] ? (
         <p className="mt-1 text-sm text-[var(--muted)]">{hit.manufacturerNames[0]}</p>
+      ) : null}
+      {hit.productNdcs?.length ? (
+        <NdcList className="mt-2 text-[var(--muted)]" ndcs={hit.productNdcs.slice(0, 4)} />
       ) : null}
       {hit.indicationsPreview ? (
         <p className="mt-3 text-sm leading-6 text-slate-700">{hit.indicationsPreview}</p>

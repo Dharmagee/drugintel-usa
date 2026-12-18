@@ -1,4 +1,5 @@
 import { SAMPLE_DRUGS, SAMPLE_NOTICE } from "@/data/sample";
+import { ndcSearchKeys } from "@/lib/ndc";
 import { displayName, matchesQuery, prefixMatch, preview } from "@/lib/text";
 import type {
   AutocompleteSuggestion,
@@ -18,6 +19,9 @@ export function sampleHits(query: string): SearchHit[] {
         drug.substanceNames,
         drug.manufacturerNames,
         drug.productNdcs,
+        drug.ndcProducts.map((item) => item.ndc),
+        drug.productNdcs.flatMap(ndcSearchKeys),
+        drug.ndcProducts.flatMap((item) => ndcSearchKeys(item.ndc)),
       ],
       query,
     ),
@@ -26,6 +30,7 @@ export function sampleHits(query: string): SearchHit[] {
     brandNames: drug.brandNames,
     genericNames: drug.genericNames,
     manufacturerNames: drug.manufacturerNames,
+    productNdcs: drug.productNdcs,
     indicationsPreview: preview(drug.indications),
     source: "sample",
     isSample: true,

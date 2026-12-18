@@ -116,6 +116,7 @@ function toHit(drug: DrugRecord): SearchHit {
     brandNames: drug.brandNames,
     genericNames: drug.genericNames,
     manufacturerNames: drug.manufacturerNames,
+    productNdcs: drug.productNdcs,
     indicationsPreview: preview(drug.indications),
     source: "supabase",
     isSample: false,
