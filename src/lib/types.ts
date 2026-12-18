@@ -1,4 +1,4 @@
-export type DataSource = "typesense" | "supabase" | "openfda" | "sample";
+export type DataSource = "typesense" | "supabase" | "openfda" | "snapshot" | "sample";
 
 export type DrugRecord = {
   id: string;
@@ -112,9 +112,32 @@ export type SummaryResponse = {
   notice?: string;
 };
 
+export type SnapshotDrug = DrugRecord & {
+  shortages: ShortageRecord[];
+  recalls: RecallRecord[];
+  ndcProducts: NdcProduct[];
+  approvals: ApprovalRecord[];
+};
+
+export type FdaSnapshot = {
+  version: 1;
+  ingestedAt: string;
+  source: "openFDA";
+  seedQueries: string[];
+  drugs: SnapshotDrug[];
+  shortages: ShortageRecord[];
+  recalls: RecallRecord[];
+};
+
 export type ServiceStatus = {
   typesense: boolean;
   supabase: boolean;
   groq: boolean;
   openFdaKey: boolean;
+  snapshot: {
+    ingestedAt?: string;
+    drugCount: number;
+    shortageCount: number;
+    recallCount: number;
+  };
 };

@@ -11,16 +11,16 @@ Free FDA drug search portal (Phase 1). Search public openFDA drug labels, NDC pr
 - Typesense-ready client and schema (`typesense/schema.json`)
 - Groq summaries from FDA label text
 - Supabase Postgres + Auth placeholders (email / Google / GitHub)
-- GitHub Actions nightly ingest stub: openFDA → transform → Supabase
+- GitHub Actions nightly ingest (free): openFDA → committed JSON snapshot (optional Supabase/Typesense)
 - Target deploy: Cloudflare Workers (OpenNext) or Vercel Hobby (free)
 
 When paid/optional services are unset, the app still runs:
 
 | Env | Fallback |
 | --- | --- |
-| `TYPESENSE_*` unset | Live openFDA search, then **labeled sample data** |
+| `TYPESENSE_*` unset | Live openFDA search, then **nightly snapshot**, then labeled sample data |
 | `GROQ_API_KEY` unset | **Labeled sample summary** on the drug page |
-| `SUPABASE_*` unset | **Labeled sample data**; anonymous search is unchanged |
+| `SUPABASE_*` unset | Nightly **FDA snapshot**, then labeled sample; anonymous search is unchanged |
 
 No secrets are hardcoded. Copy `.env.example` to `.env.local` and leave values empty for local demo.
 
@@ -44,7 +44,7 @@ npm run typecheck
 npm test
 npm run build
 npm start
-npm run ingest   # dry-run unless Supabase service role is set
+npm run ingest   # writes src/data/fda-snapshot.json; also upserts Supabase if configured
 ```
 
 Try searches: `Lipitor`, `metformin`, `Ozempic`, `Adderall`, `acetaminophen`.
@@ -72,9 +72,22 @@ Uses OpenNext (`@opennextjs/cloudflare`) and Wrangler. First-time deploy needs a
 
 Import `Dharmagee/drugintel-usa` on Vercel. The app builds with empty env vars. Add the same keys as production secrets when you have them. Do not add `SUPABASE_SERVICE_ROLE_KEY` as a public/browser variable.
 
-## Ingest
+## Ingest (free automatic updates)
 
-`.github/workflows/ingest-openfda.yml` runs on a nightly schedule and `workflow_dispatch`. If GitHub secrets for Supabase are missing, the job dry-runs the openFDA fetch + transform and exits 0.
+The portal keeps a local drug catalog current **without a paid database**:
+
+1. GitHub Actions (free on this public repo) runs every night at 06:00 UTC and on `workflow_dispatch`.
+2. The job fetches public openFDA labels, NDC products, shortages, recalls, and Drugs@FDA for a seed list of common medicines.
+3. It writes `src/data/fda-snapshot.json` and commits it back to the repo.
+4. Search uses Typesense → Supabase → live openFDA → this snapshot → labeled sample. The live site also re-reads the snapshot from GitHub (main) about once an hour, so Cloudflare Workers pick up nightly data without a paid store.
+
+Optional GitHub secrets (`SUPABASE_*`, `TYPESENSE_*`) still upsert those services when you have them. They are not required. `OPENFDA_API_KEY` is optional and only raises the public rate limit.
+
+Run ingest locally:
+
+```bash
+npm run ingest
+```
 
 ## Data sources
 

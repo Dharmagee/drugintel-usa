@@ -12,7 +12,7 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test src/lib/search.test.ts src/lib/openfda.test.ts src/lib/ndc.test.ts",
+    "test": "tsx --test src/lib/search.test.ts src/lib/openfda.test.ts src/lib/ndc.test.ts src/lib/ingest.test.ts src/lib/snapshot.test.ts",
     "ingest": "tsx scripts/ingest-openfda.ts",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
