@@ -59,6 +59,11 @@ export function getGroqModel(): string {
   return trim(process.env.GROQ_MODEL) || "llama-3.3-70b-versatile";
 }
 
+/** Faster Groq model for search query interpretation (free tier). */
+export function getGroqInterpretModel(): string {
+  return trim(process.env.GROQ_INTERPRET_MODEL) || "llama-3.1-8b-instant";
+}
+
 export function getServiceStatus() {
   return {
     typesense: isTypesenseConfigured(),

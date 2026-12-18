@@ -51,6 +51,28 @@ test("sample summary is labeled copy, not empty", () => {
   assert.match(summary, /not medical advice/i);
 });
 
+test("plain-language diabetes search hits snapshot metformin when openFDA is down", async () => {
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = (async () => {
+    throw new Error("openFDA unreachable");
+  }) as typeof fetch;
+  try {
+    const result = await searchDrugs("diabetes");
+    assert.equal(result.hits.length > 0, true);
+    assert.equal(result.interpretation?.source, "local");
+    assert.ok(result.interpretation?.terms.includes("metformin"));
+    assert.equal(
+      result.hits.some((hit) =>
+        hit.genericNames.some((name) => name.toLowerCase().includes("metformin")),
+      ),
+      true,
+    );
+    assert.equal(result.source, "snapshot");
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
 test("search orchestrator uses the nightly snapshot when openFDA is down", async () => {
   const originalFetch = globalThis.fetch;
   globalThis.fetch = (async () => {
