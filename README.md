@@ -83,7 +83,7 @@ After a successful run the Worker name is `drugintelusa` (matches the Cloudflare
 
 Both hostnames are `custom_domain` routes on wrangler **`env.production`** (not the top-level config). Default / PR deploys skip that env so Workers Builds does not look up the zone. After the zone is Active, `wrangler deploy --env production` (or Workers → `drugintelusa` → Domains) attaches **apex and www** with Cloudflare Universal SSL. HTTP is redirected to HTTPS in middleware. Listing scanners need those claimed certificates and no Wix interstitial.
 
-Until both secrets exist, the deploy workflow fails with a missing-secrets error instead of publishing a temp preview. **Actions → Run workflow** only lists this file after it exists on `main`; it cannot be dispatched from the PR branch.
+Until both secrets exist, the deploy workflow fails with a missing-secrets error instead of publishing a temp preview. **Actions → Run workflow** only lists this file after it exists on `main`. Pushes to `cursor/cloudflare-production-deploy-eb5d` also run this deploy so production can be updated before merge.
 
 ### Attach `dharmaraj.net` and `www` (remaining dashboard step)
 
