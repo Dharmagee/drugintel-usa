@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "ingestedAt": "2026-12-29T14:32:08.169Z",
+  "ingestedAt": "2026-12-30T13:39:49.179Z",
   "source": "openFDA",
   "seedQueries": [
     "atorvastatin",
@@ -50,82 +50,48 @@
       "recalls": [],
       "ndcProducts": [
         {
-          "ndc": "76420-821-00",
-          "proprietaryName": "ACETAMINOPHEN AND CODEINE PHOSPHATE",
-          "genericName": "acetaminophen and codeine phosphate",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Asclemed USA, Inc."
+          "ndc": "61474-4195-1",
+          "genericName": "Acetaminophen, Phenylephrine Hydrochloride, and Dextromethorphan Hydrobromide",
+          "dosageForm": "CAPSULE, GELATIN COATED",
+          "labelerName": "Catalent Ontario Limited"
         },
         {
-          "ndc": "76420-821-01",
-          "proprietaryName": "ACETAMINOPHEN AND CODEINE PHOSPHATE",
-          "genericName": "acetaminophen and codeine phosphate",
+          "ndc": "83059-0102-0",
+          "genericName": "ACETAMINOPHEN",
           "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Asclemed USA, Inc."
+          "labelerName": "Shield Pharmaceuticals Corp"
         },
         {
-          "ndc": "76420-821-03",
-          "proprietaryName": "ACETAMINOPHEN AND CODEINE PHOSPHATE",
-          "genericName": "acetaminophen and codeine phosphate",
-          "dosageForm": "TABLET",
+          "ndc": "41163-228-50",
+          "proprietaryName": "Acetaminophen PM Extra Strength",
+          "genericName": "Acetaminophen, Diphenhydramine HCl",
+          "dosageForm": "TABLET, COATED",
           "route": "ORAL",
-          "labelerName": "Asclemed USA, Inc."
+          "labelerName": "United Natural Foods, Inc. dba UNFI"
         },
         {
-          "ndc": "76420-821-05",
-          "proprietaryName": "ACETAMINOPHEN AND CODEINE PHOSPHATE",
-          "genericName": "acetaminophen and codeine phosphate",
-          "dosageForm": "TABLET",
+          "ndc": "71205-461-08",
+          "proprietaryName": "MEDIQUE APAP Extra Strength",
+          "genericName": "Acetaminophen",
+          "dosageForm": "TABLET, FILM COATED",
           "route": "ORAL",
-          "labelerName": "Asclemed USA, Inc."
+          "labelerName": "Proficient Rx LP"
         },
         {
-          "ndc": "76420-821-10",
-          "proprietaryName": "ACETAMINOPHEN AND CODEINE PHOSPHATE",
-          "genericName": "acetaminophen and codeine phosphate",
-          "dosageForm": "TABLET",
+          "ndc": "49035-609-40",
+          "proprietaryName": "equate nighttime cold and flu",
+          "genericName": "acetaminophen, dextromethorphan hydrobromide, doxylamine succinate",
+          "dosageForm": "SOLUTION",
           "route": "ORAL",
-          "labelerName": "Asclemed USA, Inc."
-        },
-        {
-          "ndc": "76420-821-12",
-          "proprietaryName": "ACETAMINOPHEN AND CODEINE PHOSPHATE",
-          "genericName": "acetaminophen and codeine phosphate",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Asclemed USA, Inc."
-        },
-        {
-          "ndc": "76420-821-15",
-          "proprietaryName": "ACETAMINOPHEN AND CODEINE PHOSPHATE",
-          "genericName": "acetaminophen and codeine phosphate",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Asclemed USA, Inc."
-        },
-        {
-          "ndc": "76420-821-20",
-          "proprietaryName": "ACETAMINOPHEN AND CODEINE PHOSPHATE",
-          "genericName": "acetaminophen and codeine phosphate",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Asclemed USA, Inc."
+          "labelerName": "Wal-Mart Stores Inc"
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA211023",
-          "sponsorName": "WES PHARMA INC",
+          "applicationNumber": "ANDA209924",
+          "sponsorName": "ELITE LABS INC",
           "brandName": "HYDROCODONE BITARTRATE AND ACETAMINOPHEN",
           "activeIngredients": "HYDROCODONE BITARTRATE"
-        },
-        {
-          "applicationNumber": "ANDA214305",
-          "sponsorName": "QUAGEN",
-          "brandName": "BUTALBITAL AND ACETAMINOPHEN",
-          "activeIngredients": "BUTALBITAL"
         }
       ]
     },
@@ -165,110 +131,114 @@
       "description": "DESCRIPTION Sertraline hydrochloride is a selective serotonin reuptake inhibitor (SSRI) for oral administration. It has a molecular weight of 342.7. Sertraline hydrochloride, USP has the following chemical name: (1S-cis)-4-(3,4-dichlorophenyl)-1,2,3,4-tetrahydro-N-methyl-1-naphthalenamine hydrochloride. The empirical formula C 17 H 17 NC l2 •HCl is represented by the following structural formula: Sertraline hydrochloride, USP is a white crystalline powder that is slightly soluble in water and isopropyl alcohol and sparingly soluble in ethanol. Sertraline tablets, USP are supplied for oral administration as scored tablets containing sertraline hydrochloride equivalent to 25 mg, 50 mg and 100 mg of sertraline and the following inactive ingredients: dibasic calcium phosphate dihydrate, hydroxypropyl cellulose, microcrystalline cellulose, magnesium stearate, opadry green (titanium dioxide, hypromellose 3cP, hypromellose 6cP, Macrogol/Peg 400, Polysorbate 80, D&C Yellow # 10 Aluminum Lake, and FD&C Blue # 2/Indigo Carmine Aluminum Lake for 25mg tablet), opadry light blue (hypromellose 3cP, hypromellose 6cP, titanium dioxide, Macrogol/Peg 400, FD&C Blue # 2/Indigo Carmine Aluminum Lake and Polysorbate 80 for 50 mg tablet), opadry yellow (hypromellose 3cP, hypromellose 6cP, titanium dioxide, Macrogol/Peg 400, Polysorbate 80, Iron Oxide Yellow, Iron oxide Red for 100mg tablet) and sodium starch glycolate. image",
       "shortages": [
         {
-          "id": "Reverified",
-          "genericName": "Methylphenidate Hydrochloride Tablet, Extended Release",
-          "status": "Current",
-          "updateDate": "12/15/2026"
-        },
-        {
           "id": "New",
-          "genericName": "Propranolol Hydrochloride Capsule, Extended Release",
+          "genericName": "Nebivolol Hydrochloride Tablet",
           "status": "To Be Discontinued",
           "relatedInfo": "Discontinuation of the manufacture of the drug",
-          "updateDate": "11/13/2026"
+          "updateDate": "03/25/2026"
         },
         {
-          "id": "Revised",
-          "genericName": "Midazolam Hydrochloride Injection",
+          "id": "Reverified",
+          "genericName": "Lidocaine Hydrochloride Injection",
           "status": "Current",
           "shortageReason": "Demand increase for the drug",
-          "relatedInfo": "Next release January 2027. Check wholesalers for inventory.",
-          "updateDate": "12/15/2026"
+          "relatedInfo": "On backorder. Recovery: TBD. Check wholesalers for inventory",
+          "updateDate": "12/16/2026"
         }
       ],
       "recalls": [],
       "ndcProducts": [
         {
-          "ndc": "43063-527-14",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "ndc": "62350-0058-5",
+          "genericName": "METFORMIN HYDROCHLORIDE",
+          "dosageForm": "POWDER",
+          "labelerName": "Wanbury Limited"
         },
         {
-          "ndc": "43063-527-20",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-0",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-30",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-1",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-60",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-2",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-90",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-3",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-93",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-4",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-94",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-5",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-98",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-6",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA216288",
-          "sponsorName": "MSN",
-          "brandName": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-          "activeIngredients": "SITAGLIPTIN PHOSPHATE"
+          "applicationNumber": "ANDA206955",
+          "sponsorName": "MACLEODS PHARMS",
+          "brandName": "METFORMIN HYDROCHLORIDE",
+          "activeIngredients": "METFORMIN HYDROCHLORIDE"
         },
         {
-          "applicationNumber": "ANDA202825",
-          "sponsorName": "ACCORD HLTHCARE",
+          "applicationNumber": "ANDA087463",
+          "sponsorName": "SPECGX LLC",
+          "brandName": "OXYCET",
+          "activeIngredients": "OXYCODONE HYDROCHLORIDE"
+        },
+        {
+          "applicationNumber": "ANDA209235",
+          "sponsorName": "AUROBINDO PHARMA",
+          "brandName": "IBUPROFEN AND PSEUDOEPHEDRINE HYDROCHLORIDE",
+          "activeIngredients": "IBUPROFEN"
+        },
+        {
+          "applicationNumber": "ANDA218712",
+          "sponsorName": "APPCO",
           "brandName": "SERTRALINE HYDROCHLORIDE",
           "activeIngredients": "SERTRALINE HYDROCHLORIDE"
         },
         {
-          "applicationNumber": "ANDA078861",
-          "sponsorName": "AUROBINDO PHARMA",
+          "applicationNumber": "ANDA219714",
+          "sponsorName": "NOVITIUM PHARMA",
           "brandName": "SERTRALINE HYDROCHLORIDE",
           "activeIngredients": "SERTRALINE HYDROCHLORIDE"
         }
@@ -307,82 +277,48 @@
       "recalls": [],
       "ndcProducts": [
         {
-          "ndc": "76420-821-00",
-          "proprietaryName": "ACETAMINOPHEN AND CODEINE PHOSPHATE",
-          "genericName": "acetaminophen and codeine phosphate",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Asclemed USA, Inc."
+          "ndc": "61474-4195-1",
+          "genericName": "Acetaminophen, Phenylephrine Hydrochloride, and Dextromethorphan Hydrobromide",
+          "dosageForm": "CAPSULE, GELATIN COATED",
+          "labelerName": "Catalent Ontario Limited"
         },
         {
-          "ndc": "76420-821-01",
-          "proprietaryName": "ACETAMINOPHEN AND CODEINE PHOSPHATE",
-          "genericName": "acetaminophen and codeine phosphate",
+          "ndc": "83059-0102-0",
+          "genericName": "ACETAMINOPHEN",
           "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Asclemed USA, Inc."
+          "labelerName": "Shield Pharmaceuticals Corp"
         },
         {
-          "ndc": "76420-821-03",
-          "proprietaryName": "ACETAMINOPHEN AND CODEINE PHOSPHATE",
-          "genericName": "acetaminophen and codeine phosphate",
-          "dosageForm": "TABLET",
+          "ndc": "41163-228-50",
+          "proprietaryName": "Acetaminophen PM Extra Strength",
+          "genericName": "Acetaminophen, Diphenhydramine HCl",
+          "dosageForm": "TABLET, COATED",
           "route": "ORAL",
-          "labelerName": "Asclemed USA, Inc."
+          "labelerName": "United Natural Foods, Inc. dba UNFI"
         },
         {
-          "ndc": "76420-821-05",
-          "proprietaryName": "ACETAMINOPHEN AND CODEINE PHOSPHATE",
-          "genericName": "acetaminophen and codeine phosphate",
-          "dosageForm": "TABLET",
+          "ndc": "71205-461-08",
+          "proprietaryName": "MEDIQUE APAP Extra Strength",
+          "genericName": "Acetaminophen",
+          "dosageForm": "TABLET, FILM COATED",
           "route": "ORAL",
-          "labelerName": "Asclemed USA, Inc."
+          "labelerName": "Proficient Rx LP"
         },
         {
-          "ndc": "76420-821-10",
-          "proprietaryName": "ACETAMINOPHEN AND CODEINE PHOSPHATE",
-          "genericName": "acetaminophen and codeine phosphate",
-          "dosageForm": "TABLET",
+          "ndc": "49035-609-40",
+          "proprietaryName": "equate nighttime cold and flu",
+          "genericName": "acetaminophen, dextromethorphan hydrobromide, doxylamine succinate",
+          "dosageForm": "SOLUTION",
           "route": "ORAL",
-          "labelerName": "Asclemed USA, Inc."
-        },
-        {
-          "ndc": "76420-821-12",
-          "proprietaryName": "ACETAMINOPHEN AND CODEINE PHOSPHATE",
-          "genericName": "acetaminophen and codeine phosphate",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Asclemed USA, Inc."
-        },
-        {
-          "ndc": "76420-821-15",
-          "proprietaryName": "ACETAMINOPHEN AND CODEINE PHOSPHATE",
-          "genericName": "acetaminophen and codeine phosphate",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Asclemed USA, Inc."
-        },
-        {
-          "ndc": "76420-821-20",
-          "proprietaryName": "ACETAMINOPHEN AND CODEINE PHOSPHATE",
-          "genericName": "acetaminophen and codeine phosphate",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Asclemed USA, Inc."
+          "labelerName": "Wal-Mart Stores Inc"
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA211023",
-          "sponsorName": "WES PHARMA INC",
+          "applicationNumber": "ANDA209924",
+          "sponsorName": "ELITE LABS INC",
           "brandName": "HYDROCODONE BITARTRATE AND ACETAMINOPHEN",
           "activeIngredients": "HYDROCODONE BITARTRATE"
-        },
-        {
-          "applicationNumber": "ANDA214305",
-          "sponsorName": "QUAGEN",
-          "brandName": "BUTALBITAL AND ACETAMINOPHEN",
-          "activeIngredients": "BUTALBITAL"
         }
       ]
     },
@@ -419,68 +355,80 @@
       "recalls": [],
       "ndcProducts": [
         {
-          "ndc": "17228-0740-9",
-          "genericName": "Omeprazole magnesium",
-          "dosageForm": "TABLET, DELAYED RELEASE",
-          "labelerName": "AstraZeneca AB"
-        },
-        {
-          "ndc": "63548-9731-0",
-          "genericName": "Prilosec Omeprazole",
-          "dosageForm": "TABLET, DELAYED RELEASE",
-          "labelerName": "PLD Acquisitions LLC DBA Avma Pharma Solutions"
-        },
-        {
-          "ndc": "21130-128-55",
-          "proprietaryName": "Signature Care Omeprazole",
-          "genericName": "omeprazole",
-          "dosageForm": "TABLET, ORALLY DISINTEGRATING, DELAYED RELEASE",
-          "route": "ORAL",
-          "labelerName": "Safeway"
-        },
-        {
-          "ndc": "21130-128-74",
-          "proprietaryName": "Signature Care Omeprazole",
-          "genericName": "omeprazole",
-          "dosageForm": "TABLET, ORALLY DISINTEGRATING, DELAYED RELEASE",
-          "route": "ORAL",
-          "labelerName": "Safeway"
-        },
-        {
-          "ndc": "57483-120-14",
-          "proprietaryName": "Acid Reducer",
+          "ndc": "68788-6995-1",
+          "proprietaryName": "Omeprazole",
           "genericName": "Omeprazole",
-          "dosageForm": "TABLET, DELAYED RELEASE",
+          "dosageForm": "CAPSULE, DELAYED RELEASE",
           "route": "ORAL",
-          "labelerName": "INNOVUS PHARMACEUTICALS, INC."
+          "labelerName": "Preferred Pharmaceuticals Inc."
         },
         {
-          "ndc": "57483-120-42",
-          "proprietaryName": "Acid Reducer",
+          "ndc": "68788-6995-3",
+          "proprietaryName": "Omeprazole",
           "genericName": "Omeprazole",
-          "dosageForm": "TABLET, DELAYED RELEASE",
+          "dosageForm": "CAPSULE, DELAYED RELEASE",
           "route": "ORAL",
-          "labelerName": "INNOVUS PHARMACEUTICALS, INC."
+          "labelerName": "Preferred Pharmaceuticals Inc."
         },
         {
-          "ndc": "68071-4025-3",
+          "ndc": "68788-6995-6",
+          "proprietaryName": "Omeprazole",
+          "genericName": "Omeprazole",
+          "dosageForm": "CAPSULE, DELAYED RELEASE",
+          "route": "ORAL",
+          "labelerName": "Preferred Pharmaceuticals Inc."
+        },
+        {
+          "ndc": "68788-6995-8",
+          "proprietaryName": "Omeprazole",
+          "genericName": "Omeprazole",
+          "dosageForm": "CAPSULE, DELAYED RELEASE",
+          "route": "ORAL",
+          "labelerName": "Preferred Pharmaceuticals Inc."
+        },
+        {
+          "ndc": "68788-6995-9",
+          "proprietaryName": "Omeprazole",
+          "genericName": "Omeprazole",
+          "dosageForm": "CAPSULE, DELAYED RELEASE",
+          "route": "ORAL",
+          "labelerName": "Preferred Pharmaceuticals Inc."
+        },
+        {
+          "ndc": "71205-157-30",
           "proprietaryName": "Omeprazole",
           "genericName": "omeprazole",
           "dosageForm": "CAPSULE, DELAYED RELEASE",
           "route": "ORAL",
-          "labelerName": "NuCare Pharmaceuticals,Inc."
+          "labelerName": "Proficient Rx LP"
+        },
+        {
+          "ndc": "71205-157-60",
+          "proprietaryName": "Omeprazole",
+          "genericName": "omeprazole",
+          "dosageForm": "CAPSULE, DELAYED RELEASE",
+          "route": "ORAL",
+          "labelerName": "Proficient Rx LP"
+        },
+        {
+          "ndc": "71205-157-90",
+          "proprietaryName": "Omeprazole",
+          "genericName": "omeprazole",
+          "dosageForm": "CAPSULE, DELAYED RELEASE",
+          "route": "ORAL",
+          "labelerName": "Proficient Rx LP"
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA078878",
-          "sponsorName": "DR REDDYS LABS LTD",
+          "applicationNumber": "ANDA210593",
+          "sponsorName": "SPIL",
           "brandName": "OMEPRAZOLE MAGNESIUM",
           "activeIngredients": "OMEPRAZOLE MAGNESIUM"
         },
         {
-          "applicationNumber": "ANDA207891",
-          "sponsorName": "SUN PHARM",
+          "applicationNumber": "ANDA078490",
+          "sponsorName": "DR REDDYS LABS LTD",
           "brandName": "OMEPRAZOLE",
           "activeIngredients": "OMEPRAZOLE"
         }
@@ -530,71 +478,75 @@
       ],
       "ndcProducts": [
         {
-          "ndc": "81522-185-03",
-          "proprietaryName": "Ibuprofen",
+          "ndc": "49716-325-25",
           "genericName": "Ibuprofen",
-          "dosageForm": "CAPSULE, LIQUID FILLED",
-          "route": "ORAL",
-          "labelerName": "FSA STORE INC."
+          "dosageForm": "POWDER",
+          "labelerName": "IOL Chemicals and Pharmaceuticals Ltd."
         },
         {
-          "ndc": "81522-185-08",
-          "proprietaryName": "Ibuprofen",
+          "ndc": "49716-325-40",
           "genericName": "Ibuprofen",
-          "dosageForm": "CAPSULE, LIQUID FILLED",
-          "route": "ORAL",
-          "labelerName": "FSA STORE INC."
+          "dosageForm": "POWDER",
+          "labelerName": "IOL Chemicals and Pharmaceuticals Ltd."
         },
         {
-          "ndc": "83324-100-01",
-          "proprietaryName": "Ibuprofen",
+          "ndc": "49716-325-50",
           "genericName": "Ibuprofen",
-          "dosageForm": "TABLET, COATED",
-          "route": "ORAL",
-          "labelerName": "CHAIN DRUG MARKETING ASSOCIATION, INC."
+          "dosageForm": "POWDER",
+          "labelerName": "IOL Chemicals and Pharmaceuticals Ltd."
         },
         {
-          "ndc": "83324-100-50",
-          "proprietaryName": "Ibuprofen",
+          "ndc": "11822-0292-2",
+          "proprietaryName": "Pain Relief Ibuprofen",
           "genericName": "Ibuprofen",
-          "dosageForm": "TABLET, COATED",
-          "route": "ORAL",
-          "labelerName": "CHAIN DRUG MARKETING ASSOCIATION, INC."
-        },
-        {
-          "ndc": "75907-329-89",
-          "genericName": "Ibuprofen",
-          "dosageForm": "TABLET",
-          "labelerName": "Dr. Reddy's Laboratories Inc."
-        },
-        {
-          "ndc": "53942-112-03",
-          "proprietaryName": "Ibuprofen",
-          "genericName": "Ibuprofen",
-          "dosageForm": "TABLET, COATED",
-          "route": "ORAL",
-          "labelerName": "Demoulas Super Markets, Inc"
-        },
-        {
-          "ndc": "60760-604-20",
-          "proprietaryName": "IBUPROFEN",
-          "genericName": "IBUPROFEN",
           "dosageForm": "TABLET, FILM COATED",
           "route": "ORAL",
-          "labelerName": "St. Mary's Medical Park Pharmacy"
+          "labelerName": "Rite Aid Corporation"
+        },
+        {
+          "ndc": "11822-0292-4",
+          "proprietaryName": "Pain Relief Ibuprofen",
+          "genericName": "Ibuprofen",
+          "dosageForm": "TABLET, FILM COATED",
+          "route": "ORAL",
+          "labelerName": "Rite Aid Corporation"
+        },
+        {
+          "ndc": "11822-0292-5",
+          "proprietaryName": "Pain Relief Ibuprofen",
+          "genericName": "Ibuprofen",
+          "dosageForm": "TABLET, FILM COATED",
+          "route": "ORAL",
+          "labelerName": "Rite Aid Corporation"
+        },
+        {
+          "ndc": "42681-0026-1",
+          "proprietaryName": "365 whole foods market ibuprofen",
+          "genericName": "Ibuprofen",
+          "dosageForm": "TABLET, FILM COATED",
+          "route": "ORAL",
+          "labelerName": "Whole Foods Market, INC."
+        },
+        {
+          "ndc": "11822-0231-1",
+          "proprietaryName": "Ibuprofen",
+          "genericName": "Ibuprofen",
+          "dosageForm": "CAPSULE, LIQUID FILLED",
+          "route": "ORAL",
+          "labelerName": "Rite Aid Corporation"
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA072096",
-          "sponsorName": "PERRIGO",
+          "applicationNumber": "ANDA208865",
+          "sponsorName": "AUROBINDO PHARMA",
           "brandName": "IBUPROFEN",
           "activeIngredients": "IBUPROFEN"
         },
         {
-          "applicationNumber": "NDA020944",
-          "sponsorName": "HALEON US HOLDINGS",
-          "brandName": "CHILDREN'S ADVIL",
+          "applicationNumber": "ANDA209235",
+          "sponsorName": "AUROBINDO PHARMA",
+          "brandName": "IBUPROFEN AND PSEUDOEPHEDRINE HYDROCHLORIDE",
           "activeIngredients": "IBUPROFEN"
         }
       ]
@@ -639,71 +591,75 @@
       "recalls": [],
       "ndcProducts": [
         {
-          "ndc": "81522-185-03",
-          "proprietaryName": "Ibuprofen",
+          "ndc": "49716-325-25",
           "genericName": "Ibuprofen",
-          "dosageForm": "CAPSULE, LIQUID FILLED",
-          "route": "ORAL",
-          "labelerName": "FSA STORE INC."
+          "dosageForm": "POWDER",
+          "labelerName": "IOL Chemicals and Pharmaceuticals Ltd."
         },
         {
-          "ndc": "81522-185-08",
-          "proprietaryName": "Ibuprofen",
+          "ndc": "49716-325-40",
           "genericName": "Ibuprofen",
-          "dosageForm": "CAPSULE, LIQUID FILLED",
-          "route": "ORAL",
-          "labelerName": "FSA STORE INC."
+          "dosageForm": "POWDER",
+          "labelerName": "IOL Chemicals and Pharmaceuticals Ltd."
         },
         {
-          "ndc": "83324-100-01",
-          "proprietaryName": "Ibuprofen",
+          "ndc": "49716-325-50",
           "genericName": "Ibuprofen",
-          "dosageForm": "TABLET, COATED",
-          "route": "ORAL",
-          "labelerName": "CHAIN DRUG MARKETING ASSOCIATION, INC."
+          "dosageForm": "POWDER",
+          "labelerName": "IOL Chemicals and Pharmaceuticals Ltd."
         },
         {
-          "ndc": "83324-100-50",
-          "proprietaryName": "Ibuprofen",
+          "ndc": "11822-0292-2",
+          "proprietaryName": "Pain Relief Ibuprofen",
           "genericName": "Ibuprofen",
-          "dosageForm": "TABLET, COATED",
-          "route": "ORAL",
-          "labelerName": "CHAIN DRUG MARKETING ASSOCIATION, INC."
-        },
-        {
-          "ndc": "75907-329-89",
-          "genericName": "Ibuprofen",
-          "dosageForm": "TABLET",
-          "labelerName": "Dr. Reddy's Laboratories Inc."
-        },
-        {
-          "ndc": "53942-112-03",
-          "proprietaryName": "Ibuprofen",
-          "genericName": "Ibuprofen",
-          "dosageForm": "TABLET, COATED",
-          "route": "ORAL",
-          "labelerName": "Demoulas Super Markets, Inc"
-        },
-        {
-          "ndc": "60760-604-20",
-          "proprietaryName": "IBUPROFEN",
-          "genericName": "IBUPROFEN",
           "dosageForm": "TABLET, FILM COATED",
           "route": "ORAL",
-          "labelerName": "St. Mary's Medical Park Pharmacy"
+          "labelerName": "Rite Aid Corporation"
+        },
+        {
+          "ndc": "11822-0292-4",
+          "proprietaryName": "Pain Relief Ibuprofen",
+          "genericName": "Ibuprofen",
+          "dosageForm": "TABLET, FILM COATED",
+          "route": "ORAL",
+          "labelerName": "Rite Aid Corporation"
+        },
+        {
+          "ndc": "11822-0292-5",
+          "proprietaryName": "Pain Relief Ibuprofen",
+          "genericName": "Ibuprofen",
+          "dosageForm": "TABLET, FILM COATED",
+          "route": "ORAL",
+          "labelerName": "Rite Aid Corporation"
+        },
+        {
+          "ndc": "42681-0026-1",
+          "proprietaryName": "365 whole foods market ibuprofen",
+          "genericName": "Ibuprofen",
+          "dosageForm": "TABLET, FILM COATED",
+          "route": "ORAL",
+          "labelerName": "Whole Foods Market, INC."
+        },
+        {
+          "ndc": "11822-0231-1",
+          "proprietaryName": "Ibuprofen",
+          "genericName": "Ibuprofen",
+          "dosageForm": "CAPSULE, LIQUID FILLED",
+          "route": "ORAL",
+          "labelerName": "Rite Aid Corporation"
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA072096",
-          "sponsorName": "PERRIGO",
+          "applicationNumber": "ANDA208865",
+          "sponsorName": "AUROBINDO PHARMA",
           "brandName": "IBUPROFEN",
           "activeIngredients": "IBUPROFEN"
         },
         {
-          "applicationNumber": "NDA020944",
-          "sponsorName": "HALEON US HOLDINGS",
-          "brandName": "CHILDREN'S ADVIL",
+          "applicationNumber": "ANDA209235",
+          "sponsorName": "AUROBINDO PHARMA",
+          "brandName": "IBUPROFEN AND PSEUDOEPHEDRINE HYDROCHLORIDE",
           "activeIngredients": "IBUPROFEN"
         }
       ]
@@ -743,19 +699,10 @@
       "description": "11 DESCRIPTION Levothyroxine sodium tablets, USP is L-thyroxine (T4) and contains synthetic crystalline L-3,3’,5,5’-tetraiodothyronine sodium salt. Synthetic T4 is chemically identical to that produced in the human thyroid gland. Levothyroxine (T4) sodium has an empirical formula of C 15 H 10 I 4 N NaO 4 • H 2 O, molecular weight of 798.86 (anhydrous), and structural formula as shown: Levothyroxine sodium tablets, USP for oral administration are supplied in the following strengths: 25 mcg, 50 mcg, 75 mcg, 88 mcg, 100 mcg, 112 mcg, 125 mcg, 137 mcg, 150 mcg, 175 mcg, 200 mcg, and 300 mcg. Each levothyroxine sodium tablet contains the inactive ingredients microcrystalline sodium, light magnesium oxide, sodium starch glycolate and sodium stearyl fumarate. Levothyroxine sodium tablets, USP contain no ingredients made from a gluten-containing grain (wheat, barley, or rye). Table 9 provides a listing of the color additives by tablet strength: Table 9. Levothyroxine Sodium Tablet Color Additives Strength (mcg) Color additive(s) 25 FD&C Yellow No. 6 Aluminum Lake 50 None 75 FD&C Red No. 40 Aluminum Lake, FD&C Blue No. 2 Aluminum Lake 88 FD&C Blue No. 2 Aluminum Lake, FD&C Yellow No. 5 Aluminum Lake 100 FD&C Yellow No. 5 Aluminum Lake, FD&C Yellow No. 6 Aluminum Lake 112 FD&C Red No. 40 Aluminum Lake, Carmine 125 FD&C Yellow No. 6 Aluminum Lake, FD&C Red No. 40 Aluminum Lake, FD&C Blue No. 1 Aluminum Lake 137 FD&C Blue No. 1 Aluminum Lake 150 FD&C Blue No. 2 Aluminum Lake 175 FD&C Blue No. 1 Aluminum Lake, Carmine 200 FD&C Red No. 40 Aluminum Lake 300 D&C Yellow No. 10 Aluminum Lake, FD&C Yellow No. 6 Aluminum Lake, FD&C Blue No. 1 Aluminum Lake Levothyroxine sodium tablets, USP meets USP Dissolution Test 7. description",
       "shortages": [
         {
-          "id": "New",
-          "genericName": "Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",
-          "status": "To Be Discontinued",
-          "relatedInfo": "A business decision was made to discontinue manufacture of the drug.",
-          "updateDate": "08/03/2026"
-        },
-        {
           "id": "Reverified",
           "genericName": "Heparin Sodium Injection",
           "status": "Current",
-          "shortageReason": "Other",
-          "relatedInfo": "Next release January 2027. Check wholesalers for inventory.",
-          "updateDate": "12/15/2026"
+          "updateDate": "12/21/2026"
         }
       ],
       "recalls": [
@@ -792,80 +739,82 @@
       ],
       "ndcProducts": [
         {
-          "ndc": "82347-0050-4",
-          "proprietaryName": "Levothyroxine Sodium",
-          "genericName": "levothyroxine sodium",
-          "dosageForm": "CAPSULE",
+          "ndc": "41250-938-03",
+          "proprietaryName": "omeprazole and sodium bicarbonate",
+          "genericName": "Omeprazole, sodium bicarbonate",
+          "dosageForm": "CAPSULE, GELATIN COATED",
           "route": "ORAL",
-          "labelerName": "YARAL Pharma Inc."
+          "labelerName": "Meijer Distribution Inc"
         },
         {
-          "ndc": "0074-6624-11",
-          "proprietaryName": "Synthroid",
-          "genericName": "Levothyroxine Sodium",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "AbbVie Inc."
-        },
-        {
-          "ndc": "0074-6624-19",
-          "proprietaryName": "Synthroid",
-          "genericName": "Levothyroxine Sodium",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "AbbVie Inc."
-        },
-        {
-          "ndc": "0074-6624-72",
-          "proprietaryName": "Synthroid",
-          "genericName": "Levothyroxine Sodium",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "AbbVie Inc."
-        },
-        {
-          "ndc": "0074-6624-90",
-          "proprietaryName": "Synthroid",
-          "genericName": "Levothyroxine Sodium",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "AbbVie Inc."
-        },
-        {
-          "ndc": "72761-026-06",
-          "genericName": "Levothyroxine Sodium",
-          "dosageForm": "POWDER",
-          "labelerName": "Aurore Pharmaceuticals Private Limited"
-        },
-        {
-          "ndc": "60793-853-01",
-          "proprietaryName": "LEVOXYL",
+          "ndc": "47781-649-10",
+          "proprietaryName": "levothyroxine sodium",
           "genericName": "levothyroxine sodium",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "Pfizer Laboratories Div Pfizer Inc"
+          "labelerName": "Alvogen, Inc."
         },
         {
-          "ndc": "60793-853-10",
-          "proprietaryName": "LEVOXYL",
+          "ndc": "47781-649-90",
+          "proprietaryName": "levothyroxine sodium",
           "genericName": "levothyroxine sodium",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "Pfizer Laboratories Div Pfizer Inc"
+          "labelerName": "Alvogen, Inc."
+        },
+        {
+          "ndc": "68071-5226-9",
+          "proprietaryName": "levothyroxine sodium",
+          "genericName": "levothyroxine sodium",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "NuCare Pharmaceuticals,Inc."
+        },
+        {
+          "ndc": "47781-643-10",
+          "proprietaryName": "levothyroxine sodium",
+          "genericName": "levothyroxine sodium",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "Alvogen, Inc."
+        },
+        {
+          "ndc": "47781-643-90",
+          "proprietaryName": "levothyroxine sodium",
+          "genericName": "levothyroxine sodium",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "Alvogen, Inc."
+        },
+        {
+          "ndc": "68788-8807-3",
+          "proprietaryName": "LEVOTHYROXINE SODIUM",
+          "genericName": "LEVOTHYROXINE SODIUM",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "Preferred Pharmaceuticals Inc."
+        },
+        {
+          "ndc": "68788-8807-9",
+          "proprietaryName": "LEVOTHYROXINE SODIUM",
+          "genericName": "LEVOTHYROXINE SODIUM",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "Preferred Pharmaceuticals Inc."
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "NDA210632",
-          "sponsorName": "FRESENIUS KABI USA",
-          "brandName": "LEVOTHYROXINE SODIUM",
+          "applicationNumber": "NDA206977",
+          "sponsorName": "IBSA",
+          "brandName": "TIROSINT-SOL",
           "activeIngredients": "LEVOTHYROXINE SODIUM"
         },
         {
-          "applicationNumber": "NDA021402",
-          "sponsorName": "ABBVIE",
-          "brandName": "SYNTHROID",
-          "activeIngredients": "LEVOTHYROXINE SODIUM"
+          "applicationNumber": "ANDA206163",
+          "sponsorName": "PIRAMAL CRITICAL",
+          "brandName": "LEVOTHYROXINE SODIUM",
+          "activeIngredients": "LEVOTHYROXINE SODIUM ANHYDROUS"
         }
       ]
     },
@@ -905,19 +854,10 @@
       "description": "11 DESCRIPTION Levothyroxine Sodium Tablets contain the active ingredient, levothyroxine, a synthetic crystalline L-3,3',5,5'- tetraiodothyronine in sodium salt form. Synthetic T4 is identical in chemical structure to the T 4 produced in the human thyroid gland. Levothyroxine (T4) sodium has an empirical formula of C 15 H 10 I 4 NNaO 4 ∙ x H 2 O (where x = 5), molecular weight of 798.86 g/mol (anhydrous), and structural formula as shown: Levothyroxine Sodium Tablets for oral administration are available in the following strengths: 25 mcg, 50 mcg, 75 mcg, 88 mcg, 100 mcg, 112 mcg, 125 mcg, 137 mcg, 150 mcg, 175 mcg, 200 mcg, and 300 mcg. Each levothyroxine sodium tablet contains the inactive ingredients butylatedhydroxy toluene, calcium phosphate dibasic dihydrate, magnesium stearate, microcrystalline cellulose, povidone, sodium starch glycolate, and color additive(s). Table 6 provides a listing of the color additives by tablet strength: Table 6. Levothyroxine Sodium Tablets Color Additives Strength (mcg) Color additive(s) 25 FD&C Yellow No. 6 Aluminum Lake Note – FD&C Yellow No. 6 is orange in color. 50 None 75 FD&C Red No. 40 Aluminum Lake, FD&C Blue No. 2 Aluminum Lake 88 FD&C Blue No. 1 Aluminum Lake, FD&C Yellow No. 6 Aluminum Lake*, D&C Yellow No. 10 Aluminum Lake 100 D&C Yellow No. 10 Aluminum Lake, FD&C Yellow No. 6 Aluminum Lake* 112 D&C Red No. 27 & 30 Aluminum Lake 125 FD&C Yellow No. 6 Aluminum Lake*, FD&C Red No. 40 Aluminum Lake, FD&C Blue No. 1 Aluminum Lake 137 FD&C Blue No. 1 Aluminum Lake 150 FD&C Blue No. 2 Aluminum Lake 175 FD&C Blue No. 1 Aluminum Lake, D&C Red No. 27 & 30 Aluminum Lake 200 FD&C Red No. 40 Aluminum Lake 300 D&C Yellow No. 10 Aluminum Lake, FD&C Yellow No. 6 Aluminum Lake*, FD&C Blue No. 1 Aluminum Lake levothyroxine-structure",
       "shortages": [
         {
-          "id": "New",
-          "genericName": "Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",
-          "status": "To Be Discontinued",
-          "relatedInfo": "A business decision was made to discontinue manufacture of the drug.",
-          "updateDate": "08/03/2026"
-        },
-        {
           "id": "Reverified",
           "genericName": "Heparin Sodium Injection",
           "status": "Current",
-          "shortageReason": "Other",
-          "relatedInfo": "Next release January 2027. Check wholesalers for inventory.",
-          "updateDate": "12/15/2026"
+          "updateDate": "12/21/2026"
         }
       ],
       "recalls": [
@@ -954,80 +894,82 @@
       ],
       "ndcProducts": [
         {
-          "ndc": "82347-0050-4",
-          "proprietaryName": "Levothyroxine Sodium",
-          "genericName": "levothyroxine sodium",
-          "dosageForm": "CAPSULE",
+          "ndc": "41250-938-03",
+          "proprietaryName": "omeprazole and sodium bicarbonate",
+          "genericName": "Omeprazole, sodium bicarbonate",
+          "dosageForm": "CAPSULE, GELATIN COATED",
           "route": "ORAL",
-          "labelerName": "YARAL Pharma Inc."
+          "labelerName": "Meijer Distribution Inc"
         },
         {
-          "ndc": "0074-6624-11",
-          "proprietaryName": "Synthroid",
-          "genericName": "Levothyroxine Sodium",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "AbbVie Inc."
-        },
-        {
-          "ndc": "0074-6624-19",
-          "proprietaryName": "Synthroid",
-          "genericName": "Levothyroxine Sodium",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "AbbVie Inc."
-        },
-        {
-          "ndc": "0074-6624-72",
-          "proprietaryName": "Synthroid",
-          "genericName": "Levothyroxine Sodium",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "AbbVie Inc."
-        },
-        {
-          "ndc": "0074-6624-90",
-          "proprietaryName": "Synthroid",
-          "genericName": "Levothyroxine Sodium",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "AbbVie Inc."
-        },
-        {
-          "ndc": "72761-026-06",
-          "genericName": "Levothyroxine Sodium",
-          "dosageForm": "POWDER",
-          "labelerName": "Aurore Pharmaceuticals Private Limited"
-        },
-        {
-          "ndc": "60793-853-01",
-          "proprietaryName": "LEVOXYL",
+          "ndc": "47781-649-10",
+          "proprietaryName": "levothyroxine sodium",
           "genericName": "levothyroxine sodium",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "Pfizer Laboratories Div Pfizer Inc"
+          "labelerName": "Alvogen, Inc."
         },
         {
-          "ndc": "60793-853-10",
-          "proprietaryName": "LEVOXYL",
+          "ndc": "47781-649-90",
+          "proprietaryName": "levothyroxine sodium",
           "genericName": "levothyroxine sodium",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "Pfizer Laboratories Div Pfizer Inc"
+          "labelerName": "Alvogen, Inc."
+        },
+        {
+          "ndc": "68071-5226-9",
+          "proprietaryName": "levothyroxine sodium",
+          "genericName": "levothyroxine sodium",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "NuCare Pharmaceuticals,Inc."
+        },
+        {
+          "ndc": "47781-643-10",
+          "proprietaryName": "levothyroxine sodium",
+          "genericName": "levothyroxine sodium",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "Alvogen, Inc."
+        },
+        {
+          "ndc": "47781-643-90",
+          "proprietaryName": "levothyroxine sodium",
+          "genericName": "levothyroxine sodium",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "Alvogen, Inc."
+        },
+        {
+          "ndc": "68788-8807-3",
+          "proprietaryName": "LEVOTHYROXINE SODIUM",
+          "genericName": "LEVOTHYROXINE SODIUM",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "Preferred Pharmaceuticals Inc."
+        },
+        {
+          "ndc": "68788-8807-9",
+          "proprietaryName": "LEVOTHYROXINE SODIUM",
+          "genericName": "LEVOTHYROXINE SODIUM",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "Preferred Pharmaceuticals Inc."
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "NDA210632",
-          "sponsorName": "FRESENIUS KABI USA",
-          "brandName": "LEVOTHYROXINE SODIUM",
+          "applicationNumber": "NDA206977",
+          "sponsorName": "IBSA",
+          "brandName": "TIROSINT-SOL",
           "activeIngredients": "LEVOTHYROXINE SODIUM"
         },
         {
-          "applicationNumber": "NDA021402",
-          "sponsorName": "ABBVIE",
-          "brandName": "SYNTHROID",
-          "activeIngredients": "LEVOTHYROXINE SODIUM"
+          "applicationNumber": "ANDA206163",
+          "sponsorName": "PIRAMAL CRITICAL",
+          "brandName": "LEVOTHYROXINE SODIUM",
+          "activeIngredients": "LEVOTHYROXINE SODIUM ANHYDROUS"
         }
       ]
     },
@@ -1063,92 +1005,78 @@
       "contraindications": "4 CONTRAINDICATIONS Acute liver failure or decompensated cirrhosis [see Warnings and Precautions (5.3) ] Hypersensitivity to atorvastatin or any excipients in atorvastatin calcium. Hypersensitivity reactions, including anaphylaxis, angioneurotic edema, erythema multiforme, Stevens-Johnson syndrome, and toxic epidermal necrolysis, have been reported [see Adverse Reactions (6.2) ]. Acute liver failure or decompensated cirrhosis ( 4 ). Hypersensitivity to atorvastatin or any excipient in atorvastatin calcium ( 4 ).",
       "drugInteractions": "7 DRUG INTERACTIONS See full prescribing information for details regarding concomitant use of atorvastatin calcium with other drugs or grapefruit juice that increase the risk of myopathy and rhabdomyolysis ( 2.5 , 7.1 ). Rifampin: May reduce atorvastatin plasma concentrations. Administer simultaneously with atorvastatin calcium ( 7.2 ). Oral Contraceptives: May increase plasma levels of norethindrone and ethinyl estradiol; consider this effect when selecting an oral contraceptive (7.3 ). Digoxin: May increase digoxin plasma levels; monitor patients appropriately ( 7.3 ). 7.1 Drug Interactions that may Increase the Risk of Myopathy and Rhabdomyolysis with Atorvastatin Calcium Atorvastatin is a substrate of CYP3A4 and transporters (e.g., OATP1B1/1B3, P-gp, or BCRP). Atorvastatin plasma levels can be significantly increased with concomitant administration of inhibitors of CYP3A4 and transporters. Table 2 includes a list of drugs that may increase exposure to atorvastatin and may increase the risk of myopathy and rhabdomyolysis when used concomitantly and instructions for preventing or managing them [see Warnings and Precautions (5.1) and Clinical Pharmacology (12.3) ]. Table 2: Drug Interactions that may Increase the Risk of Myopathy and Rhabdomyolysis with Atorvastatin Cyclosporine or Gemfibrozil Clinical Impact: Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin and cyclosporine, an inhibitor of CYP3A4 and OATP1B1 [see Clinical Pharmacology (12.3) ]. Gemfibrozil may cause myopathy when given alone. The risk of myopathy and rhabdomyolysis is increased with concomitant use of cyclosporine or gemfibrozil with atorvastatin. Intervention: Concomitant use of cyclosporine or gemfibrozil with atorvastatin is not recommended. Anti-Viral Medications Clinical Impact: Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin with many anti-viral medications, which are inhibitors of CYP3A4 and/or transporters (e.g., BCRP, OATP1B1/1B3, P-gp, MRP2, and/or OAT2) [see Clinical Pharmacology (12.3) ]. Cases of myopathy and rhabdomyolysis have been reported with concomitant use of ledipasvir plus sofosbuvir with atorvastatin. Intervention: Concomitant use of tipranavir plus ritonavir or glecaprevir plus pibrentasvir with atorvastatin is not recommended. In patients taking lopinavir plus ritonavir, or simeprevir, consider the risk/benefit of concomitant use with atorvastatin. In patients taking saquinavir plus ritonavir, darunavir plus ritonavir, fosamprenavir, fosamprenavir plus ritonavir, elbasvir plus grazoprevir or letermovir, do not exceed atorvastatin 20 mg. In patients taking nelfinavir, do not exceed atorvastatin 40 mg [see Dosage and Administration (2.5) ]. Consider the risk/benefit of concomitant use of ledipasvir plus sofosbuvir with atorvastatin. Monitor all patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug. Examples: Tipranavir plus ritonavir, glecaprevir plus pibrentasvir, lopinavir plus ritonavir, simeprevir, saquinavir plus ritonavir, darunavir plus ritonavir, fosamprenavir, fosamprenavir plus ritonavir, elbasvir plus grazoprevir, letermovir, nelfinavir, and ledipasvir plus sofosbuvir. Select Azole Antifungals or Macrolide Antibiotics Clinical Impact: Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin with select azole antifungals or macrolide antibiotics, due to inhibition of CYP3A4 and/or transporters [see Clinical Pharmacology (12.3) ]. Intervention: In patients taking clarithromycin or itraconazole, do not exceed atorvastatin 20 mg [see Dosage and Administration (2.5) ]. Consider the risk/benefit of concomitant use of other azole antifungals or macrolide antibiotics with atorvastatin. Monitor all patients for signs and symptoms of myopathy particularly during initiation of therapy and during upwar…",
       "description": "11 DESCRIPTION Atorvastatin is an inhibitor of 3-hydroxy-3-methylglutaryl-coenzyme A (HMG-CoA) reductase. Atorvastatin calcium USP is (βR, δR)-2-(p-fluorophenyl)-β,δ-dihydroxy-5-isopropyl-3-phenyl-4(phenylcarbamoyl)pyrrole-l-heptanaote (1:2), trihydrate. The molecular formula of atorvastatin calcium USP is C 66 H 68 CaF 2 N 4 O 10 .3H 2 O and its molecular weight is 1209.41. Its structural formula is: Atorvastatin calcium USP is a white to off-white crystalline powder that is insoluble in aqueous solutions of pH 4 and below. Atorvastatin calcium USP is soluble to freely soluble in methanol, slightly soluble in alcohol, insoluble to very slightly soluble in distilled water, in pH 7.4 phosphate buffer, and in acetonitrile. Atorvastatin calcium tablets, USP for oral use contain atorvastatin 10 mg, 20 mg, 40 mg, or 80 mg (equivalent to 10.34 mg, 20.68 mg, 41.36 mg, or 82.73 mg atorvastatin calcium anhydrous) and the following inactive ingredients: croscarmellose sodium, hydroxypropyl cellulose, lactose monohydrate, magnesium stearate, magnesium aluminometasilicate, microcrystalline cellulose, polysorbate 80, precipitated calcium carbonate, polyvinyl alcohol, titanium dioxide, talc, polyethylene glycol and lecithin.",
-      "shortages": [
-        {
-          "id": "New",
-          "genericName": "Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",
-          "status": "To Be Discontinued",
-          "relatedInfo": "A business decision was made to discontinue manufacture of the drug.",
-          "updateDate": "08/03/2026"
-        }
-      ],
+      "shortages": [],
       "recalls": [],
       "ndcProducts": [
         {
-          "ndc": "16729-046-15",
-          "proprietaryName": "ATORVASTATIN CALCIUM",
-          "genericName": "ATORVASTATIN CALCIUM",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Accord Healthcare Inc."
-        },
-        {
-          "ndc": "16729-046-17",
-          "proprietaryName": "ATORVASTATIN CALCIUM",
-          "genericName": "ATORVASTATIN CALCIUM",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Accord Healthcare Inc."
-        },
-        {
-          "ndc": "50090-7723-0",
-          "proprietaryName": "atorvastatin calcium",
+          "ndc": "65427-258-80",
           "genericName": "atorvastatin calcium",
+          "dosageForm": "TABLET, FILM COATED",
+          "labelerName": "Pfizer Pharmaceuticals LLC"
+        },
+        {
+          "ndc": "22365-004-04",
+          "genericName": "atorvastatin calcium",
+          "dosageForm": "POWDER",
+          "labelerName": "Arch Pharmalabs Limited"
+        },
+        {
+          "ndc": "65427-255-10",
+          "genericName": "atorvastatin calcium",
+          "dosageForm": "TABLET, FILM COATED",
+          "labelerName": "Pfizer Pharmaceuticals LLC"
+        },
+        {
+          "ndc": "70518-3783-1",
+          "proprietaryName": "Atorvastatin calcium",
+          "genericName": "Atorvastatin calcium",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "A-S Medication Solutions"
+          "labelerName": "REMEDYREPACK INC."
         },
         {
-          "ndc": "16729-047-15",
-          "proprietaryName": "ATORVASTATIN CALCIUM",
-          "genericName": "ATORVASTATIN CALCIUM",
+          "ndc": "70518-3783-2",
+          "proprietaryName": "Atorvastatin calcium",
+          "genericName": "Atorvastatin calcium",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "REMEDYREPACK INC."
+        },
+        {
+          "ndc": "70518-3783-3",
+          "proprietaryName": "Atorvastatin calcium",
+          "genericName": "Atorvastatin calcium",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "REMEDYREPACK INC."
+        },
+        {
+          "ndc": "70518-4473-0",
+          "proprietaryName": "Atorvastatin calcium",
+          "genericName": "Atorvastatin calcium",
           "dosageForm": "TABLET, FILM COATED",
           "route": "ORAL",
-          "labelerName": "Accord Healthcare Inc."
+          "labelerName": "REMEDYREPACK INC."
         },
         {
-          "ndc": "16729-047-16",
-          "proprietaryName": "ATORVASTATIN CALCIUM",
-          "genericName": "ATORVASTATIN CALCIUM",
+          "ndc": "70518-4473-1",
+          "proprietaryName": "Atorvastatin calcium",
+          "genericName": "Atorvastatin calcium",
           "dosageForm": "TABLET, FILM COATED",
           "route": "ORAL",
-          "labelerName": "Accord Healthcare Inc."
-        },
-        {
-          "ndc": "50090-7724-0",
-          "proprietaryName": "atorvastatin calcium",
-          "genericName": "atorvastatin calcium",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "A-S Medication Solutions"
-        },
-        {
-          "ndc": "50090-7724-1",
-          "proprietaryName": "atorvastatin calcium",
-          "genericName": "atorvastatin calcium",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "A-S Medication Solutions"
-        },
-        {
-          "ndc": "50090-7724-2",
-          "proprietaryName": "atorvastatin calcium",
-          "genericName": "atorvastatin calcium",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "A-S Medication Solutions"
+          "labelerName": "REMEDYREPACK INC."
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA209288",
-          "sponsorName": "ALKEM LABS LTD",
+          "applicationNumber": "ANDA214513",
+          "sponsorName": "LAURUS",
           "brandName": "ATORVASTATIN CALCIUM",
           "activeIngredients": "ATORVASTATIN CALCIUM TRIHYDRATE"
         },
         {
-          "applicationNumber": "ANDA205519",
-          "sponsorName": "SCIEGEN PHARMS",
+          "applicationNumber": "ANDA208480",
+          "sponsorName": "MACLEODS PHARMS",
           "brandName": "ATORVASTATIN CALCIUM",
           "activeIngredients": "ATORVASTATIN CALCIUM TRIHYDRATE"
         }
@@ -1244,80 +1172,80 @@
       ],
       "ndcProducts": [
         {
-          "ndc": "70518-1316-0",
-          "proprietaryName": "Lisinopril",
+          "ndc": "70518-0845-2",
+          "proprietaryName": "LISINOPRIL",
           "genericName": "Lisinopril",
           "dosageForm": "TABLET",
           "route": "ORAL",
           "labelerName": "REMEDYREPACK INC."
         },
         {
-          "ndc": "70518-1316-1",
+          "ndc": "65862-037-00",
           "proprietaryName": "Lisinopril",
           "genericName": "Lisinopril",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "REMEDYREPACK INC."
+          "labelerName": "Aurobindo Pharma Limited"
         },
         {
-          "ndc": "70518-1316-4",
+          "ndc": "65862-037-01",
           "proprietaryName": "Lisinopril",
           "genericName": "Lisinopril",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "REMEDYREPACK INC."
+          "labelerName": "Aurobindo Pharma Limited"
         },
         {
-          "ndc": "71610-274-80",
-          "proprietaryName": "Lisinopril and Hydrochlorothiazide",
-          "genericName": "Lisinopril and Hydrochlorothiazide",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Aphena Pharma Solutions - Tennessee, LLC"
-        },
-        {
-          "ndc": "50090-6838-0",
-          "proprietaryName": "Lisinopril and Hydrochlorothiazide",
-          "genericName": "Lisinopril and Hydrochlorothiazide Tablets",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "A-S Medication Solutions"
-        },
-        {
-          "ndc": "50090-8007-0",
+          "ndc": "65862-037-05",
           "proprietaryName": "Lisinopril",
           "genericName": "Lisinopril",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "A-S Medication Solutions"
+          "labelerName": "Aurobindo Pharma Limited"
         },
         {
-          "ndc": "68645-613-90",
+          "ndc": "65862-037-30",
           "proprietaryName": "Lisinopril",
           "genericName": "Lisinopril",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "Legacy Pharmaceutical Packaging, LLC"
+          "labelerName": "Aurobindo Pharma Limited"
         },
         {
-          "ndc": "68180-216-06",
-          "proprietaryName": "Losartan Potassium and Hydrochlorothiazide",
-          "genericName": "Losartan Potassium and Hydrochlorothiazide",
+          "ndc": "65862-037-99",
+          "proprietaryName": "Lisinopril",
+          "genericName": "Lisinopril",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "Lupin Pharmaceuticals, Inc."
+          "labelerName": "Aurobindo Pharma Limited"
+        },
+        {
+          "ndc": "71335-0536-0",
+          "proprietaryName": "LISINOPRIL",
+          "genericName": "Lisinopril",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "Bryant Ranch Prepack"
+        },
+        {
+          "ndc": "71335-0536-1",
+          "proprietaryName": "LISINOPRIL",
+          "genericName": "Lisinopril",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "Bryant Ranch Prepack"
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA208920",
-          "sponsorName": "SCIEGEN PHARMS",
-          "brandName": "LISINOPRIL",
+          "applicationNumber": "ANDA077606",
+          "sponsorName": "AUROBINDO",
+          "brandName": "LISINOPRIL AND HYDROCHLOROTHIAZIDE",
           "activeIngredients": "LISINOPRIL"
         },
         {
-          "applicationNumber": "ANDA076102",
-          "sponsorName": "HERITAGE",
+          "applicationNumber": "ANDA075743",
+          "sponsorName": "PRINSTON",
           "brandName": "LISINOPRIL",
           "activeIngredients": "LISINOPRIL"
         }
@@ -1360,7 +1288,55 @@
       "recalls": [],
       "ndcProducts": [
         {
-          "ndc": "68071-4907-1",
+          "ndc": "68071-3678-1",
+          "proprietaryName": "Amoxicillin",
+          "genericName": "Amoxicillin",
+          "dosageForm": "POWDER, FOR SUSPENSION",
+          "route": "ORAL",
+          "labelerName": "NuCare Pharmaceuticals Inc."
+        },
+        {
+          "ndc": "0143-9889-01",
+          "proprietaryName": "Amoxicillin",
+          "genericName": "Amoxicillin",
+          "dosageForm": "POWDER, FOR SUSPENSION",
+          "route": "ORAL",
+          "labelerName": "Hikma Pharmaceuticals USA Inc."
+        },
+        {
+          "ndc": "0143-9889-15",
+          "proprietaryName": "Amoxicillin",
+          "genericName": "Amoxicillin",
+          "dosageForm": "POWDER, FOR SUSPENSION",
+          "route": "ORAL",
+          "labelerName": "Hikma Pharmaceuticals USA Inc."
+        },
+        {
+          "ndc": "0143-9889-80",
+          "proprietaryName": "Amoxicillin",
+          "genericName": "Amoxicillin",
+          "dosageForm": "POWDER, FOR SUSPENSION",
+          "route": "ORAL",
+          "labelerName": "Hikma Pharmaceuticals USA Inc."
+        },
+        {
+          "ndc": "50090-6791-0",
+          "proprietaryName": "Amoxicillin",
+          "genericName": "Amoxicillin",
+          "dosageForm": "POWDER, FOR SUSPENSION",
+          "route": "ORAL",
+          "labelerName": "A-S Medication Solutions"
+        },
+        {
+          "ndc": "68071-3675-2",
+          "proprietaryName": "Amoxicillin",
+          "genericName": "Amoxicillin",
+          "dosageForm": "TABLET, FILM COATED",
+          "route": "ORAL",
+          "labelerName": "NuCare Pharmaceuticals, Inc."
+        },
+        {
+          "ndc": "68071-4698-3",
           "proprietaryName": "Amoxicillin",
           "genericName": "Amoxicillin",
           "dosageForm": "CAPSULE",
@@ -1368,84 +1344,36 @@
           "labelerName": "NuCare Pharmaceuticals,Inc."
         },
         {
-          "ndc": "68071-4907-4",
+          "ndc": "68071-4698-4",
           "proprietaryName": "Amoxicillin",
           "genericName": "Amoxicillin",
           "dosageForm": "CAPSULE",
           "route": "ORAL",
           "labelerName": "NuCare Pharmaceuticals,Inc."
-        },
-        {
-          "ndc": "68071-4907-7",
-          "proprietaryName": "Amoxicillin",
-          "genericName": "Amoxicillin",
-          "dosageForm": "CAPSULE",
-          "route": "ORAL",
-          "labelerName": "NuCare Pharmaceuticals,Inc."
-        },
-        {
-          "ndc": "68071-4907-8",
-          "proprietaryName": "Amoxicillin",
-          "genericName": "Amoxicillin",
-          "dosageForm": "CAPSULE",
-          "route": "ORAL",
-          "labelerName": "NuCare Pharmaceuticals,Inc."
-        },
-        {
-          "ndc": "42571-161-01",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
-        },
-        {
-          "ndc": "42571-161-11",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
-        },
-        {
-          "ndc": "42571-161-42",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
-        },
-        {
-          "ndc": "42571-162-01",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA065271",
-          "sponsorName": "AUROBINDO",
+          "applicationNumber": "ANDA065205",
+          "sponsorName": "CHARTWELL RX",
+          "brandName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
+          "activeIngredients": "AMOXICILLIN"
+        },
+        {
+          "applicationNumber": "ANDA065228",
+          "sponsorName": "SANDOZ",
           "brandName": "AMOXICILLIN",
           "activeIngredients": "AMOXICILLIN"
         },
         {
-          "applicationNumber": "ANDA062058",
-          "sponsorName": "CHARTWELL",
-          "brandName": "AMOXICILLIN",
-          "activeIngredients": "AMOXICILLIN"
-        },
-        {
-          "applicationNumber": "ANDA078232",
-          "sponsorName": "LUPIN LTD",
+          "applicationNumber": "ANDA090382",
+          "sponsorName": "STRIDES PHARMA",
           "brandName": "LOSARTAN POTASSIUM",
           "activeIngredients": "LOSARTAN POTASSIUM"
         },
         {
-          "applicationNumber": "ANDA078243",
-          "sponsorName": "ZYDUS PHARMS USA INC",
+          "applicationNumber": "ANDA090428",
+          "sponsorName": "ALEMBIC PHARMS LTD",
           "brandName": "LOSARTAN POTASSIUM",
           "activeIngredients": "LOSARTAN POTASSIUM"
         }
@@ -1488,7 +1416,55 @@
       "recalls": [],
       "ndcProducts": [
         {
-          "ndc": "68071-4907-1",
+          "ndc": "68071-3678-1",
+          "proprietaryName": "Amoxicillin",
+          "genericName": "Amoxicillin",
+          "dosageForm": "POWDER, FOR SUSPENSION",
+          "route": "ORAL",
+          "labelerName": "NuCare Pharmaceuticals Inc."
+        },
+        {
+          "ndc": "0143-9889-01",
+          "proprietaryName": "Amoxicillin",
+          "genericName": "Amoxicillin",
+          "dosageForm": "POWDER, FOR SUSPENSION",
+          "route": "ORAL",
+          "labelerName": "Hikma Pharmaceuticals USA Inc."
+        },
+        {
+          "ndc": "0143-9889-15",
+          "proprietaryName": "Amoxicillin",
+          "genericName": "Amoxicillin",
+          "dosageForm": "POWDER, FOR SUSPENSION",
+          "route": "ORAL",
+          "labelerName": "Hikma Pharmaceuticals USA Inc."
+        },
+        {
+          "ndc": "0143-9889-80",
+          "proprietaryName": "Amoxicillin",
+          "genericName": "Amoxicillin",
+          "dosageForm": "POWDER, FOR SUSPENSION",
+          "route": "ORAL",
+          "labelerName": "Hikma Pharmaceuticals USA Inc."
+        },
+        {
+          "ndc": "50090-6791-0",
+          "proprietaryName": "Amoxicillin",
+          "genericName": "Amoxicillin",
+          "dosageForm": "POWDER, FOR SUSPENSION",
+          "route": "ORAL",
+          "labelerName": "A-S Medication Solutions"
+        },
+        {
+          "ndc": "68071-3675-2",
+          "proprietaryName": "Amoxicillin",
+          "genericName": "Amoxicillin",
+          "dosageForm": "TABLET, FILM COATED",
+          "route": "ORAL",
+          "labelerName": "NuCare Pharmaceuticals, Inc."
+        },
+        {
+          "ndc": "68071-4698-3",
           "proprietaryName": "Amoxicillin",
           "genericName": "Amoxicillin",
           "dosageForm": "CAPSULE",
@@ -1496,84 +1472,36 @@
           "labelerName": "NuCare Pharmaceuticals,Inc."
         },
         {
-          "ndc": "68071-4907-4",
+          "ndc": "68071-4698-4",
           "proprietaryName": "Amoxicillin",
           "genericName": "Amoxicillin",
           "dosageForm": "CAPSULE",
           "route": "ORAL",
           "labelerName": "NuCare Pharmaceuticals,Inc."
-        },
-        {
-          "ndc": "68071-4907-7",
-          "proprietaryName": "Amoxicillin",
-          "genericName": "Amoxicillin",
-          "dosageForm": "CAPSULE",
-          "route": "ORAL",
-          "labelerName": "NuCare Pharmaceuticals,Inc."
-        },
-        {
-          "ndc": "68071-4907-8",
-          "proprietaryName": "Amoxicillin",
-          "genericName": "Amoxicillin",
-          "dosageForm": "CAPSULE",
-          "route": "ORAL",
-          "labelerName": "NuCare Pharmaceuticals,Inc."
-        },
-        {
-          "ndc": "42571-161-01",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
-        },
-        {
-          "ndc": "42571-161-11",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
-        },
-        {
-          "ndc": "42571-161-42",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
-        },
-        {
-          "ndc": "42571-162-01",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA065271",
-          "sponsorName": "AUROBINDO",
+          "applicationNumber": "ANDA065205",
+          "sponsorName": "CHARTWELL RX",
+          "brandName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
+          "activeIngredients": "AMOXICILLIN"
+        },
+        {
+          "applicationNumber": "ANDA065228",
+          "sponsorName": "SANDOZ",
           "brandName": "AMOXICILLIN",
           "activeIngredients": "AMOXICILLIN"
         },
         {
-          "applicationNumber": "ANDA062058",
-          "sponsorName": "CHARTWELL",
-          "brandName": "AMOXICILLIN",
-          "activeIngredients": "AMOXICILLIN"
-        },
-        {
-          "applicationNumber": "ANDA078232",
-          "sponsorName": "LUPIN LTD",
+          "applicationNumber": "ANDA090382",
+          "sponsorName": "STRIDES PHARMA",
           "brandName": "LOSARTAN POTASSIUM",
           "activeIngredients": "LOSARTAN POTASSIUM"
         },
         {
-          "applicationNumber": "ANDA078243",
-          "sponsorName": "ZYDUS PHARMS USA INC",
+          "applicationNumber": "ANDA090428",
+          "sponsorName": "ALEMBIC PHARMS LTD",
           "brandName": "LOSARTAN POTASSIUM",
           "activeIngredients": "LOSARTAN POTASSIUM"
         }
@@ -1618,80 +1546,80 @@
       "recalls": [],
       "ndcProducts": [
         {
-          "ndc": "70518-1316-0",
-          "proprietaryName": "Lisinopril",
+          "ndc": "70518-0845-2",
+          "proprietaryName": "LISINOPRIL",
           "genericName": "Lisinopril",
           "dosageForm": "TABLET",
           "route": "ORAL",
           "labelerName": "REMEDYREPACK INC."
         },
         {
-          "ndc": "70518-1316-1",
+          "ndc": "65862-037-00",
           "proprietaryName": "Lisinopril",
           "genericName": "Lisinopril",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "REMEDYREPACK INC."
+          "labelerName": "Aurobindo Pharma Limited"
         },
         {
-          "ndc": "70518-1316-4",
+          "ndc": "65862-037-01",
           "proprietaryName": "Lisinopril",
           "genericName": "Lisinopril",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "REMEDYREPACK INC."
+          "labelerName": "Aurobindo Pharma Limited"
         },
         {
-          "ndc": "71610-274-80",
-          "proprietaryName": "Lisinopril and Hydrochlorothiazide",
-          "genericName": "Lisinopril and Hydrochlorothiazide",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Aphena Pharma Solutions - Tennessee, LLC"
-        },
-        {
-          "ndc": "50090-6838-0",
-          "proprietaryName": "Lisinopril and Hydrochlorothiazide",
-          "genericName": "Lisinopril and Hydrochlorothiazide Tablets",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "A-S Medication Solutions"
-        },
-        {
-          "ndc": "50090-8007-0",
+          "ndc": "65862-037-05",
           "proprietaryName": "Lisinopril",
           "genericName": "Lisinopril",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "A-S Medication Solutions"
+          "labelerName": "Aurobindo Pharma Limited"
         },
         {
-          "ndc": "68645-613-90",
+          "ndc": "65862-037-30",
           "proprietaryName": "Lisinopril",
           "genericName": "Lisinopril",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "Legacy Pharmaceutical Packaging, LLC"
+          "labelerName": "Aurobindo Pharma Limited"
         },
         {
-          "ndc": "68180-216-06",
-          "proprietaryName": "Losartan Potassium and Hydrochlorothiazide",
-          "genericName": "Losartan Potassium and Hydrochlorothiazide",
+          "ndc": "65862-037-99",
+          "proprietaryName": "Lisinopril",
+          "genericName": "Lisinopril",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "Lupin Pharmaceuticals, Inc."
+          "labelerName": "Aurobindo Pharma Limited"
+        },
+        {
+          "ndc": "71335-0536-0",
+          "proprietaryName": "LISINOPRIL",
+          "genericName": "Lisinopril",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "Bryant Ranch Prepack"
+        },
+        {
+          "ndc": "71335-0536-1",
+          "proprietaryName": "LISINOPRIL",
+          "genericName": "Lisinopril",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "Bryant Ranch Prepack"
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA208920",
-          "sponsorName": "SCIEGEN PHARMS",
-          "brandName": "LISINOPRIL",
+          "applicationNumber": "ANDA077606",
+          "sponsorName": "AUROBINDO",
+          "brandName": "LISINOPRIL AND HYDROCHLOROTHIAZIDE",
           "activeIngredients": "LISINOPRIL"
         },
         {
-          "applicationNumber": "ANDA076102",
-          "sponsorName": "HERITAGE",
+          "applicationNumber": "ANDA075743",
+          "sponsorName": "PRINSTON",
           "brandName": "LISINOPRIL",
           "activeIngredients": "LISINOPRIL"
         }
@@ -1732,110 +1660,114 @@
       "description": "11 DESCRIPTION Metformin hydrochloride tablets, USP contain the antihyperglycemic agent metformin, which is a biguanide, in the form of monohydrochloride. The chemical name of metformin hydrochloride is N,N- dimethylimidodicarbonimidic diamide hydrochloride. The structural formula is as shown below: Metformin hydrochloride, USP is a white to off-white crystalline compound with a molecular formula of C 4 H 11 N 5 • HCl and a molecular weight of 165.63. Metformin hydrochloride is freely soluble in water, slightly soluble in alcohol, practically insoluble in acetone and in methylene chloride. The pKa of metformin is 12.4. The pH of a 1% aqueous solution of metformin hydrochloride is 6.68. Metformin hydrochloride tablets, USP contain 500 mg, 850 mg, or 1000 mg of metformin hydrochloride. Each tablet contains the inactive ingredients povidone (K-30), Povidone (K-90), pregelatinized starch, and magnesium stearate. In addition, the coating for the tablet contains artificial blackberry flavor, hypromellose, macrogol and titanium dioxide. metformin-structure.jpg.jpg",
       "shortages": [
         {
-          "id": "Reverified",
-          "genericName": "Methylphenidate Hydrochloride Tablet, Extended Release",
-          "status": "Current",
-          "updateDate": "12/15/2026"
-        },
-        {
           "id": "New",
-          "genericName": "Propranolol Hydrochloride Capsule, Extended Release",
+          "genericName": "Nebivolol Hydrochloride Tablet",
           "status": "To Be Discontinued",
           "relatedInfo": "Discontinuation of the manufacture of the drug",
-          "updateDate": "11/13/2026"
+          "updateDate": "03/25/2026"
         },
         {
-          "id": "Revised",
-          "genericName": "Midazolam Hydrochloride Injection",
+          "id": "Reverified",
+          "genericName": "Lidocaine Hydrochloride Injection",
           "status": "Current",
           "shortageReason": "Demand increase for the drug",
-          "relatedInfo": "Next release January 2027. Check wholesalers for inventory.",
-          "updateDate": "12/15/2026"
+          "relatedInfo": "On backorder. Recovery: TBD. Check wholesalers for inventory",
+          "updateDate": "12/16/2026"
         }
       ],
       "recalls": [],
       "ndcProducts": [
         {
-          "ndc": "43063-527-14",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "ndc": "62350-0058-5",
+          "genericName": "METFORMIN HYDROCHLORIDE",
+          "dosageForm": "POWDER",
+          "labelerName": "Wanbury Limited"
         },
         {
-          "ndc": "43063-527-20",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-0",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-30",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-1",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-60",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-2",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-90",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-3",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-93",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-4",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-94",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-5",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-98",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-6",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA216288",
-          "sponsorName": "MSN",
-          "brandName": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-          "activeIngredients": "SITAGLIPTIN PHOSPHATE"
+          "applicationNumber": "ANDA206955",
+          "sponsorName": "MACLEODS PHARMS",
+          "brandName": "METFORMIN HYDROCHLORIDE",
+          "activeIngredients": "METFORMIN HYDROCHLORIDE"
         },
         {
-          "applicationNumber": "ANDA202825",
-          "sponsorName": "ACCORD HLTHCARE",
+          "applicationNumber": "ANDA087463",
+          "sponsorName": "SPECGX LLC",
+          "brandName": "OXYCET",
+          "activeIngredients": "OXYCODONE HYDROCHLORIDE"
+        },
+        {
+          "applicationNumber": "ANDA209235",
+          "sponsorName": "AUROBINDO PHARMA",
+          "brandName": "IBUPROFEN AND PSEUDOEPHEDRINE HYDROCHLORIDE",
+          "activeIngredients": "IBUPROFEN"
+        },
+        {
+          "applicationNumber": "ANDA218712",
+          "sponsorName": "APPCO",
           "brandName": "SERTRALINE HYDROCHLORIDE",
           "activeIngredients": "SERTRALINE HYDROCHLORIDE"
         },
         {
-          "applicationNumber": "ANDA078861",
-          "sponsorName": "AUROBINDO PHARMA",
+          "applicationNumber": "ANDA219714",
+          "sponsorName": "NOVITIUM PHARMA",
           "brandName": "SERTRALINE HYDROCHLORIDE",
           "activeIngredients": "SERTRALINE HYDROCHLORIDE"
         }
@@ -1876,110 +1808,114 @@
       "description": "11 DESCRIPTION Metformin hydrochloride extended-release tablets, USP contain the biguanidine antihyperglycemic agent, metformin, in the form of monohydrochloride salt. The chemical name of metformin hydrochloride USP is N, N-dimethylimidodicarbonimidic diamide hydrochloride with a molecular formula of C 4 H 11 N 5 •HCl and a molecular weight of 165.62. Its structural formula is: Metformin hydrochloride USP is a white crystalline powder that is freely soluble in water and practically insoluble in acetone, ether and chloroform. The pKa of metformin are 12.4. The pH of a 1% aqueous solution of metformin hydrochloride is 6.68. Metformin hydrochloride extended-release tablets, USP deliver 500 mg or 1,000 mg of metformin hydrochloride, which is equivalent to 389.93 mg or 779.86 mg metformin, respectively. In addition to the active ingredient metformin hydrochloride, each tablet contains the following inactive ingredients: hypromellose, magnesium stearate, polyethylene glycol (PEG 400), povidone, pregelatinized starch, ethyl cellulose. Imprinting ink contains: shellac, ferrosoferric oxide, propylene glycol and ammonium hydroxide. Metformin hydrochloride extended-release tablets meets USP Dissolution Test 18. structure",
       "shortages": [
         {
-          "id": "Reverified",
-          "genericName": "Methylphenidate Hydrochloride Tablet, Extended Release",
-          "status": "Current",
-          "updateDate": "12/15/2026"
-        },
-        {
           "id": "New",
-          "genericName": "Propranolol Hydrochloride Capsule, Extended Release",
+          "genericName": "Nebivolol Hydrochloride Tablet",
           "status": "To Be Discontinued",
           "relatedInfo": "Discontinuation of the manufacture of the drug",
-          "updateDate": "11/13/2026"
+          "updateDate": "03/25/2026"
         },
         {
-          "id": "Revised",
-          "genericName": "Midazolam Hydrochloride Injection",
+          "id": "Reverified",
+          "genericName": "Lidocaine Hydrochloride Injection",
           "status": "Current",
           "shortageReason": "Demand increase for the drug",
-          "relatedInfo": "Next release January 2027. Check wholesalers for inventory.",
-          "updateDate": "12/15/2026"
+          "relatedInfo": "On backorder. Recovery: TBD. Check wholesalers for inventory",
+          "updateDate": "12/16/2026"
         }
       ],
       "recalls": [],
       "ndcProducts": [
         {
-          "ndc": "43063-527-14",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "ndc": "62350-0058-5",
+          "genericName": "METFORMIN HYDROCHLORIDE",
+          "dosageForm": "POWDER",
+          "labelerName": "Wanbury Limited"
         },
         {
-          "ndc": "43063-527-20",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-0",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-30",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-1",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-60",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-2",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-90",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-3",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-93",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-4",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-94",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-5",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-98",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-6",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA216288",
-          "sponsorName": "MSN",
-          "brandName": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-          "activeIngredients": "SITAGLIPTIN PHOSPHATE"
+          "applicationNumber": "ANDA206955",
+          "sponsorName": "MACLEODS PHARMS",
+          "brandName": "METFORMIN HYDROCHLORIDE",
+          "activeIngredients": "METFORMIN HYDROCHLORIDE"
         },
         {
-          "applicationNumber": "ANDA202825",
-          "sponsorName": "ACCORD HLTHCARE",
+          "applicationNumber": "ANDA087463",
+          "sponsorName": "SPECGX LLC",
+          "brandName": "OXYCET",
+          "activeIngredients": "OXYCODONE HYDROCHLORIDE"
+        },
+        {
+          "applicationNumber": "ANDA209235",
+          "sponsorName": "AUROBINDO PHARMA",
+          "brandName": "IBUPROFEN AND PSEUDOEPHEDRINE HYDROCHLORIDE",
+          "activeIngredients": "IBUPROFEN"
+        },
+        {
+          "applicationNumber": "ANDA218712",
+          "sponsorName": "APPCO",
           "brandName": "SERTRALINE HYDROCHLORIDE",
           "activeIngredients": "SERTRALINE HYDROCHLORIDE"
         },
         {
-          "applicationNumber": "ANDA078861",
-          "sponsorName": "AUROBINDO PHARMA",
+          "applicationNumber": "ANDA219714",
+          "sponsorName": "NOVITIUM PHARMA",
           "brandName": "SERTRALINE HYDROCHLORIDE",
           "activeIngredients": "SERTRALINE HYDROCHLORIDE"
         }
@@ -2018,68 +1954,80 @@
       "recalls": [],
       "ndcProducts": [
         {
-          "ndc": "17228-0740-9",
-          "genericName": "Omeprazole magnesium",
-          "dosageForm": "TABLET, DELAYED RELEASE",
-          "labelerName": "AstraZeneca AB"
-        },
-        {
-          "ndc": "63548-9731-0",
-          "genericName": "Prilosec Omeprazole",
-          "dosageForm": "TABLET, DELAYED RELEASE",
-          "labelerName": "PLD Acquisitions LLC DBA Avma Pharma Solutions"
-        },
-        {
-          "ndc": "21130-128-55",
-          "proprietaryName": "Signature Care Omeprazole",
-          "genericName": "omeprazole",
-          "dosageForm": "TABLET, ORALLY DISINTEGRATING, DELAYED RELEASE",
-          "route": "ORAL",
-          "labelerName": "Safeway"
-        },
-        {
-          "ndc": "21130-128-74",
-          "proprietaryName": "Signature Care Omeprazole",
-          "genericName": "omeprazole",
-          "dosageForm": "TABLET, ORALLY DISINTEGRATING, DELAYED RELEASE",
-          "route": "ORAL",
-          "labelerName": "Safeway"
-        },
-        {
-          "ndc": "57483-120-14",
-          "proprietaryName": "Acid Reducer",
+          "ndc": "68788-6995-1",
+          "proprietaryName": "Omeprazole",
           "genericName": "Omeprazole",
-          "dosageForm": "TABLET, DELAYED RELEASE",
+          "dosageForm": "CAPSULE, DELAYED RELEASE",
           "route": "ORAL",
-          "labelerName": "INNOVUS PHARMACEUTICALS, INC."
+          "labelerName": "Preferred Pharmaceuticals Inc."
         },
         {
-          "ndc": "57483-120-42",
-          "proprietaryName": "Acid Reducer",
+          "ndc": "68788-6995-3",
+          "proprietaryName": "Omeprazole",
           "genericName": "Omeprazole",
-          "dosageForm": "TABLET, DELAYED RELEASE",
+          "dosageForm": "CAPSULE, DELAYED RELEASE",
           "route": "ORAL",
-          "labelerName": "INNOVUS PHARMACEUTICALS, INC."
+          "labelerName": "Preferred Pharmaceuticals Inc."
         },
         {
-          "ndc": "68071-4025-3",
+          "ndc": "68788-6995-6",
+          "proprietaryName": "Omeprazole",
+          "genericName": "Omeprazole",
+          "dosageForm": "CAPSULE, DELAYED RELEASE",
+          "route": "ORAL",
+          "labelerName": "Preferred Pharmaceuticals Inc."
+        },
+        {
+          "ndc": "68788-6995-8",
+          "proprietaryName": "Omeprazole",
+          "genericName": "Omeprazole",
+          "dosageForm": "CAPSULE, DELAYED RELEASE",
+          "route": "ORAL",
+          "labelerName": "Preferred Pharmaceuticals Inc."
+        },
+        {
+          "ndc": "68788-6995-9",
+          "proprietaryName": "Omeprazole",
+          "genericName": "Omeprazole",
+          "dosageForm": "CAPSULE, DELAYED RELEASE",
+          "route": "ORAL",
+          "labelerName": "Preferred Pharmaceuticals Inc."
+        },
+        {
+          "ndc": "71205-157-30",
           "proprietaryName": "Omeprazole",
           "genericName": "omeprazole",
           "dosageForm": "CAPSULE, DELAYED RELEASE",
           "route": "ORAL",
-          "labelerName": "NuCare Pharmaceuticals,Inc."
+          "labelerName": "Proficient Rx LP"
+        },
+        {
+          "ndc": "71205-157-60",
+          "proprietaryName": "Omeprazole",
+          "genericName": "omeprazole",
+          "dosageForm": "CAPSULE, DELAYED RELEASE",
+          "route": "ORAL",
+          "labelerName": "Proficient Rx LP"
+        },
+        {
+          "ndc": "71205-157-90",
+          "proprietaryName": "Omeprazole",
+          "genericName": "omeprazole",
+          "dosageForm": "CAPSULE, DELAYED RELEASE",
+          "route": "ORAL",
+          "labelerName": "Proficient Rx LP"
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA078878",
-          "sponsorName": "DR REDDYS LABS LTD",
+          "applicationNumber": "ANDA210593",
+          "sponsorName": "SPIL",
           "brandName": "OMEPRAZOLE MAGNESIUM",
           "activeIngredients": "OMEPRAZOLE MAGNESIUM"
         },
         {
-          "applicationNumber": "ANDA207891",
-          "sponsorName": "SUN PHARM",
+          "applicationNumber": "ANDA078490",
+          "sponsorName": "DR REDDYS LABS LTD",
           "brandName": "OMEPRAZOLE",
           "activeIngredients": "OMEPRAZOLE"
         }
@@ -2120,110 +2068,114 @@
       "description": "11 DESCRIPTION Sertraline hydrochloride oral solution USP contains sertraline hydrochloride, an SSRI. Sertraline hydrochloride has a molecular weight of 342.7 and has the following chemical name: (1S-cis)-4-(3,4-dichlorophenyl)-1,2,3,4-tetrahydro-N-methyl-1-naphthalenamine hydrochloride. The molecular formula C 17 H 17 NCl 2• HCl is represented by the following structural formula: Sertraline hydrochloride USP is a white crystalline powder that is slightly soluble in water and isopropyl alcohol, and sparingly soluble in ethanol. Sertraline hydrochloride oral solution USP is available in a multidose 60 mL bottle. Each mL of solution contains sertraline hydrochloride USP equivalent to 20 mg of sertraline. The solution contains the following inactive ingredients: alcohol (12%), natural peppermint flavor, propylene glycol and purified water. The oral solution must be diluted prior to administration [See Dosage and Administration (2.7) ] . Chemical Structure",
       "shortages": [
         {
-          "id": "Reverified",
-          "genericName": "Methylphenidate Hydrochloride Tablet, Extended Release",
-          "status": "Current",
-          "updateDate": "12/15/2026"
-        },
-        {
           "id": "New",
-          "genericName": "Propranolol Hydrochloride Capsule, Extended Release",
+          "genericName": "Nebivolol Hydrochloride Tablet",
           "status": "To Be Discontinued",
           "relatedInfo": "Discontinuation of the manufacture of the drug",
-          "updateDate": "11/13/2026"
+          "updateDate": "03/25/2026"
         },
         {
-          "id": "Revised",
-          "genericName": "Midazolam Hydrochloride Injection",
+          "id": "Reverified",
+          "genericName": "Lidocaine Hydrochloride Injection",
           "status": "Current",
           "shortageReason": "Demand increase for the drug",
-          "relatedInfo": "Next release January 2027. Check wholesalers for inventory.",
-          "updateDate": "12/15/2026"
+          "relatedInfo": "On backorder. Recovery: TBD. Check wholesalers for inventory",
+          "updateDate": "12/16/2026"
         }
       ],
       "recalls": [],
       "ndcProducts": [
         {
-          "ndc": "43063-527-14",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "ndc": "62350-0058-5",
+          "genericName": "METFORMIN HYDROCHLORIDE",
+          "dosageForm": "POWDER",
+          "labelerName": "Wanbury Limited"
         },
         {
-          "ndc": "43063-527-20",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-0",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-30",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-1",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-60",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-2",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-90",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-3",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-93",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-4",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-94",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-5",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         },
         {
-          "ndc": "43063-527-98",
-          "proprietaryName": "Metformin Hydrochloride",
-          "genericName": "Metformin Hydrochloride",
+          "ndc": "71335-2466-6",
+          "proprietaryName": "METFORMIN HYDROCHLORIDE",
+          "genericName": "metformin hydrochloride",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "PD-Rx Pharmaceuticals, Inc."
+          "labelerName": "Bryant Ranch Prepack"
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA216288",
-          "sponsorName": "MSN",
-          "brandName": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-          "activeIngredients": "SITAGLIPTIN PHOSPHATE"
+          "applicationNumber": "ANDA206955",
+          "sponsorName": "MACLEODS PHARMS",
+          "brandName": "METFORMIN HYDROCHLORIDE",
+          "activeIngredients": "METFORMIN HYDROCHLORIDE"
         },
         {
-          "applicationNumber": "ANDA202825",
-          "sponsorName": "ACCORD HLTHCARE",
+          "applicationNumber": "ANDA087463",
+          "sponsorName": "SPECGX LLC",
+          "brandName": "OXYCET",
+          "activeIngredients": "OXYCODONE HYDROCHLORIDE"
+        },
+        {
+          "applicationNumber": "ANDA209235",
+          "sponsorName": "AUROBINDO PHARMA",
+          "brandName": "IBUPROFEN AND PSEUDOEPHEDRINE HYDROCHLORIDE",
+          "activeIngredients": "IBUPROFEN"
+        },
+        {
+          "applicationNumber": "ANDA218712",
+          "sponsorName": "APPCO",
           "brandName": "SERTRALINE HYDROCHLORIDE",
           "activeIngredients": "SERTRALINE HYDROCHLORIDE"
         },
         {
-          "applicationNumber": "ANDA078861",
-          "sponsorName": "AUROBINDO PHARMA",
+          "applicationNumber": "ANDA219714",
+          "sponsorName": "NOVITIUM PHARMA",
           "brandName": "SERTRALINE HYDROCHLORIDE",
           "activeIngredients": "SERTRALINE HYDROCHLORIDE"
         }
@@ -2261,92 +2213,78 @@
       "contraindications": "4 CONTRAINDICATIONS Active Liver Disease, Which May Include Unexplained Persistent Elevations in Hepatic Transaminase Levels Hypersensitivity to Any Component of This Medication Pregnancy [ see Use in Specific Populations (8.1 , 8.3 )]. Lactation [ see Use in Specific Populations (8.2) ]. Active liver disease, which may include unexplained persistent elevations in hepatic transaminase levels ( 4 ). Hypersensitivity to any component of this medication ( 4 ). Pregnancy ( 4 , 8.1 , 8.3 ). Lactation ( 4 , 8.2 ).",
       "drugInteractions": "7 DRUG INTERACTIONS Drug Interactions that may Increase the Risk of Myopathy and Rhabdomyolysis with atorvastatin calcium ( 2.6 , 5.1 , 7.1 , 12.3 ) Interacting Agents Prescribing Recommendations Cyclosporine, tipranavir plus ritonavir, glecaprevir plus pibrentasvir Avoid atorvastatin Clarithromycin, itraconazole, saquinavir plus ritonavir, darunavir plus ritonavir, fosamprenavir, fosamprenavir plus ritonavir, elbasvir plus grazoprevir, letermovir Do not exceed 20 mg atorvastatin daily Nelfinavir Do not exceed 40 mg atorvastatin daily Lopinavir plus ritonavir, simeprevir, fibric acid derivatives, erythromycin, azole antifungals, lipid-modifying doses of niacin, colchicine Consider the risk/benefit of concomitant use with atorvastatin Other Lipid-Lowering Medications: Use with fibrate products or lipid-modifying doses (≥1 g/day) of niacin increases the risk of adverse skeletal muscle effects. Caution should be used when prescribing with atorvastatin calcium ( 7 ). Rifampin should be simultaneously co-administered with atorvastatin calcium ( 7.2 ). Oral Contraceptives: Values for norethindrone and ethinyl estradiol may be increased ( 7.3 ). Digoxin: Patients should be monitored appropriately ( 7.3 ). 7.1 Drug Interactions that may Increase the Risk of Myopathy and Rhabdomyolysis with Atorvastatin Calcium Atorvastatin is a substrate of CYP3A4 and transporters (e.g., OATP1B1/1B3, P-gp, or BCRP). Atorvastatin plasma levels can be significantly increased with concomitant administration of inhibitors of CYP3A4 and transporters. Table 3 includes a list of drugs that may increase exposure to atorvastatin and may increase the risk of myopathy and rhabdomyolysis when used concomitantly and instructions for preventing or managing them [see Warnings and Precautions (5.1) and Clinical Pharmacology (12.3) ]. Table 3: Drug Interactions that may Increase the Risk of Myopathy and Rhabdomyolysis with Atorvastatin Cyclosporine or Gemfibrozil Clinical Impact: Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin and cyclosporine, an inhibitor of CYP3A4 and OATP1B1 [see Clinical Pharmacology (12.3)]. Gemfibrozil may cause myopathy when given alone. The risk of myopathy and rhabdomyolysis is increased with concomitant use of cyclosporine or gemfibrozil with atorvastatin. Intervention: Concomitant use of cyclosporine or gemfibrozil with atorvastatin is not recommended. Anti-Viral Medications Clinical Impact: Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin with many anti-viral medications, which are inhibitors of CYP3A4 and/or transporters (e.g., BCRP, OATP1B1/1B3, P-gp, MRP2, and/or OAT2) [see Clinical Pharmacology (12.3)]. Cases of myopathy and rhabdomyolysis have been reported with concomitant use of ledipasvir plus sofosbuvir with atorvastatin. Intervention: • Concomitant use of tipranavir plus ritonavir or glecaprevir plus pibrentasvir with atorvastatin is not recommended. • In patients taking lopinavir plus ritonavir, or simeprevir, consider the risk/benefit of concomitant use with atorvastatin. • In patients taking saquinavir plus ritonavir, darunavir plus ritonavir, fosamprenavir, fosamprenavir plus ritonavir, elbasvir plus grazoprevir or letermovir, do not exceed atorvastatin 20 mg. • In patients taking nelfinavir, do not exceed atorvastatin 40 mg [see Dosage and Administration (2.6)]. • Consider the risk/benefit of concomitant use of ledipasvir plus sofosbuvir with atorvastatin. • Monitor all patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug. Examples: Tipranavir plus ritonavir, glecaprevir plus pibrentasvir, lopinavir plus ritonavir, simeprevir, saquinavir plus ritonavir, darunavir plus ritonavir, fosamprenavir, fosamprenavir plus ritonavir, elbasvir plus grazoprevir, letermovir, nelfinavir, and ledipasvir plus sofosbuvir. Select Azole Antifungals or Mac…",
       "description": "11 DESCRIPTION Atorvastatin calcium USP is a synthetic lipid-lowering agent. Atorvastatin is an inhibitor of 3-hydroxy-3-methylglutaryl-coenzyme A (HMG-CoA) reductase. This enzyme catalyzes the conversion of HMG-CoA to mevalonate, an early and rate-limiting step in cholesterol biosynthesis. Atorvastatin calcium USP is (βR,δR)-2-(p-fluorophenyl)-β,δ-dihydroxy-5-isopropyl-3-phenyl-4(phenylcarbamoyl)pyrrole-l-heptanaote (1:2), trihydrate. The molecular formula of atorvastatin calcium USP is C 66 H 68 CaF 2 N 4 O 10 .3H 2 O and its molecular weight is 1209.41. Its structural formula is: : Atorvastatin calcium USP is a white to off-white crystalline powder that is insoluble in aqueous solutions of pH 4 and below. Atorvastatin calcium USP is Soluble to freely soluble in methanol, slightly soluble in alcohol, insoluble to very slightly soluble in distilled water, in pH 7.4 phosphate buffer, and in acetonitrile. Atorvastatin calcium tablets USP for oral administration contain 10 mg , 20 mg , 40 mg , or 80 mg of atorvastatin and the following inactive ingredients: croscarmellose sodium, hydroxypropyl cellulose, lactose monohydrate, magnesium stearate, magnesium aluminometasilicate, microcrystalline cellulose, polysorbate 80, precipitated calcium carbonate, polyvinyl alcohol, titanium dioxide, talc, polyethylene glycol and lecithin. structure",
-      "shortages": [
-        {
-          "id": "New",
-          "genericName": "Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",
-          "status": "To Be Discontinued",
-          "relatedInfo": "A business decision was made to discontinue manufacture of the drug.",
-          "updateDate": "08/03/2026"
-        }
-      ],
+      "shortages": [],
       "recalls": [],
       "ndcProducts": [
         {
-          "ndc": "16729-046-15",
-          "proprietaryName": "ATORVASTATIN CALCIUM",
-          "genericName": "ATORVASTATIN CALCIUM",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Accord Healthcare Inc."
-        },
-        {
-          "ndc": "16729-046-17",
-          "proprietaryName": "ATORVASTATIN CALCIUM",
-          "genericName": "ATORVASTATIN CALCIUM",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Accord Healthcare Inc."
-        },
-        {
-          "ndc": "50090-7723-0",
-          "proprietaryName": "atorvastatin calcium",
+          "ndc": "65427-258-80",
           "genericName": "atorvastatin calcium",
+          "dosageForm": "TABLET, FILM COATED",
+          "labelerName": "Pfizer Pharmaceuticals LLC"
+        },
+        {
+          "ndc": "22365-004-04",
+          "genericName": "atorvastatin calcium",
+          "dosageForm": "POWDER",
+          "labelerName": "Arch Pharmalabs Limited"
+        },
+        {
+          "ndc": "65427-255-10",
+          "genericName": "atorvastatin calcium",
+          "dosageForm": "TABLET, FILM COATED",
+          "labelerName": "Pfizer Pharmaceuticals LLC"
+        },
+        {
+          "ndc": "70518-3783-1",
+          "proprietaryName": "Atorvastatin calcium",
+          "genericName": "Atorvastatin calcium",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "A-S Medication Solutions"
+          "labelerName": "REMEDYREPACK INC."
         },
         {
-          "ndc": "16729-047-15",
-          "proprietaryName": "ATORVASTATIN CALCIUM",
-          "genericName": "ATORVASTATIN CALCIUM",
+          "ndc": "70518-3783-2",
+          "proprietaryName": "Atorvastatin calcium",
+          "genericName": "Atorvastatin calcium",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "REMEDYREPACK INC."
+        },
+        {
+          "ndc": "70518-3783-3",
+          "proprietaryName": "Atorvastatin calcium",
+          "genericName": "Atorvastatin calcium",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "REMEDYREPACK INC."
+        },
+        {
+          "ndc": "70518-4473-0",
+          "proprietaryName": "Atorvastatin calcium",
+          "genericName": "Atorvastatin calcium",
           "dosageForm": "TABLET, FILM COATED",
           "route": "ORAL",
-          "labelerName": "Accord Healthcare Inc."
+          "labelerName": "REMEDYREPACK INC."
         },
         {
-          "ndc": "16729-047-16",
-          "proprietaryName": "ATORVASTATIN CALCIUM",
-          "genericName": "ATORVASTATIN CALCIUM",
+          "ndc": "70518-4473-1",
+          "proprietaryName": "Atorvastatin calcium",
+          "genericName": "Atorvastatin calcium",
           "dosageForm": "TABLET, FILM COATED",
           "route": "ORAL",
-          "labelerName": "Accord Healthcare Inc."
-        },
-        {
-          "ndc": "50090-7724-0",
-          "proprietaryName": "atorvastatin calcium",
-          "genericName": "atorvastatin calcium",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "A-S Medication Solutions"
-        },
-        {
-          "ndc": "50090-7724-1",
-          "proprietaryName": "atorvastatin calcium",
-          "genericName": "atorvastatin calcium",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "A-S Medication Solutions"
-        },
-        {
-          "ndc": "50090-7724-2",
-          "proprietaryName": "atorvastatin calcium",
-          "genericName": "atorvastatin calcium",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "A-S Medication Solutions"
+          "labelerName": "REMEDYREPACK INC."
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA209288",
-          "sponsorName": "ALKEM LABS LTD",
+          "applicationNumber": "ANDA214513",
+          "sponsorName": "LAURUS",
           "brandName": "ATORVASTATIN CALCIUM",
           "activeIngredients": "ATORVASTATIN CALCIUM TRIHYDRATE"
         },
         {
-          "applicationNumber": "ANDA205519",
-          "sponsorName": "SCIEGEN PHARMS",
+          "applicationNumber": "ANDA208480",
+          "sponsorName": "MACLEODS PHARMS",
           "brandName": "ATORVASTATIN CALCIUM",
           "activeIngredients": "ATORVASTATIN CALCIUM TRIHYDRATE"
         }
@@ -2391,80 +2329,86 @@
       "recalls": [],
       "ndcProducts": [
         {
-          "ndc": "42571-161-01",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
-        },
-        {
-          "ndc": "42571-161-11",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
-        },
-        {
-          "ndc": "42571-161-42",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
-        },
-        {
-          "ndc": "42571-162-01",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
-        },
-        {
-          "ndc": "42571-162-42",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
-        },
-        {
-          "ndc": "42571-162-44",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
-        },
-        {
-          "ndc": "42571-163-47",
-          "proprietaryName": "Amoxicillin and Clavulanate Potassium",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "POWDER, FOR SUSPENSION",
-          "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
-        },
-        {
-          "ndc": "68180-216-06",
+          "ndc": "42291-504-10",
           "proprietaryName": "Losartan Potassium and Hydrochlorothiazide",
-          "genericName": "Losartan Potassium and Hydrochlorothiazide",
+          "genericName": "losartan potassium and hydrochlorothiazide",
+          "dosageForm": "TABLET, FILM COATED",
+          "route": "ORAL",
+          "labelerName": "AvKARE"
+        },
+        {
+          "ndc": "42291-504-90",
+          "proprietaryName": "Losartan Potassium and Hydrochlorothiazide",
+          "genericName": "losartan potassium and hydrochlorothiazide",
+          "dosageForm": "TABLET, FILM COATED",
+          "route": "ORAL",
+          "labelerName": "AvKARE"
+        },
+        {
+          "ndc": "50090-5480-0",
+          "proprietaryName": "Losartan Potassium",
+          "genericName": "Losartan Potassium",
           "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "Lupin Pharmaceuticals, Inc."
+          "labelerName": "A-S Medication Solutions"
+        },
+        {
+          "ndc": "50090-5480-1",
+          "proprietaryName": "Losartan Potassium",
+          "genericName": "Losartan Potassium",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "A-S Medication Solutions"
+        },
+        {
+          "ndc": "50090-5480-2",
+          "proprietaryName": "Losartan Potassium",
+          "genericName": "Losartan Potassium",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "A-S Medication Solutions"
+        },
+        {
+          "ndc": "42291-503-10",
+          "proprietaryName": "Losartan Potassium and Hydrochlorothiazide",
+          "genericName": "losartan potassium and hydrochlorothiazide",
+          "dosageForm": "TABLET, FILM COATED",
+          "route": "ORAL",
+          "labelerName": "AvKARE"
+        },
+        {
+          "ndc": "42291-503-90",
+          "proprietaryName": "Losartan Potassium and Hydrochlorothiazide",
+          "genericName": "losartan potassium and hydrochlorothiazide",
+          "dosageForm": "TABLET, FILM COATED",
+          "route": "ORAL",
+          "labelerName": "AvKARE"
+        },
+        {
+          "ndc": "72189-139-30",
+          "proprietaryName": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
+          "genericName": "losartan potassium and hydrochlorothiazide",
+          "dosageForm": "TABLET, FILM COATED",
+          "route": "ORAL",
+          "labelerName": "Direct_Rx"
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA078232",
-          "sponsorName": "LUPIN LTD",
+          "applicationNumber": "ANDA065205",
+          "sponsorName": "CHARTWELL RX",
+          "brandName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
+          "activeIngredients": "AMOXICILLIN"
+        },
+        {
+          "applicationNumber": "ANDA090382",
+          "sponsorName": "STRIDES PHARMA",
           "brandName": "LOSARTAN POTASSIUM",
           "activeIngredients": "LOSARTAN POTASSIUM"
         },
         {
-          "applicationNumber": "ANDA078243",
-          "sponsorName": "ZYDUS PHARMS USA INC",
+          "applicationNumber": "ANDA090428",
+          "sponsorName": "ALEMBIC PHARMS LTD",
           "brandName": "LOSARTAN POTASSIUM",
           "activeIngredients": "LOSARTAN POTASSIUM"
         }
@@ -2508,80 +2452,92 @@
       "recalls": [],
       "ndcProducts": [
         {
-          "ndc": "71610-274-80",
-          "proprietaryName": "Lisinopril and Hydrochlorothiazide",
-          "genericName": "Lisinopril and Hydrochlorothiazide",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Aphena Pharma Solutions - Tennessee, LLC"
-        },
-        {
-          "ndc": "50090-6838-0",
+          "ndc": "60760-519-90",
           "proprietaryName": "Lisinopril and Hydrochlorothiazide",
           "genericName": "Lisinopril and Hydrochlorothiazide Tablets",
+          "dosageForm": "TABLET",
+          "route": "ORAL",
+          "labelerName": "St. Mary's Medical Park Pharmacy"
+        },
+        {
+          "ndc": "42291-504-10",
+          "proprietaryName": "Losartan Potassium and Hydrochlorothiazide",
+          "genericName": "losartan potassium and hydrochlorothiazide",
+          "dosageForm": "TABLET, FILM COATED",
+          "route": "ORAL",
+          "labelerName": "AvKARE"
+        },
+        {
+          "ndc": "42291-504-90",
+          "proprietaryName": "Losartan Potassium and Hydrochlorothiazide",
+          "genericName": "losartan potassium and hydrochlorothiazide",
+          "dosageForm": "TABLET, FILM COATED",
+          "route": "ORAL",
+          "labelerName": "AvKARE"
+        },
+        {
+          "ndc": "50090-5480-0",
+          "proprietaryName": "Losartan Potassium",
+          "genericName": "Losartan Potassium",
           "dosageForm": "TABLET",
           "route": "ORAL",
           "labelerName": "A-S Medication Solutions"
         },
         {
-          "ndc": "42571-161-01",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "TABLET, FILM COATED",
+          "ndc": "50090-5480-1",
+          "proprietaryName": "Losartan Potassium",
+          "genericName": "Losartan Potassium",
+          "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
+          "labelerName": "A-S Medication Solutions"
         },
         {
-          "ndc": "42571-161-11",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "TABLET, FILM COATED",
+          "ndc": "50090-5480-2",
+          "proprietaryName": "Losartan Potassium",
+          "genericName": "Losartan Potassium",
+          "dosageForm": "TABLET",
           "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
+          "labelerName": "A-S Medication Solutions"
         },
         {
-          "ndc": "42571-161-42",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
+          "ndc": "42291-503-10",
+          "proprietaryName": "Losartan Potassium and Hydrochlorothiazide",
+          "genericName": "losartan potassium and hydrochlorothiazide",
           "dosageForm": "TABLET, FILM COATED",
           "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
+          "labelerName": "AvKARE"
         },
         {
-          "ndc": "42571-162-01",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
+          "ndc": "42291-503-90",
+          "proprietaryName": "Losartan Potassium and Hydrochlorothiazide",
+          "genericName": "losartan potassium and hydrochlorothiazide",
           "dosageForm": "TABLET, FILM COATED",
           "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
-        },
-        {
-          "ndc": "42571-162-42",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
-        },
-        {
-          "ndc": "42571-162-44",
-          "proprietaryName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
-          "genericName": "Amoxicillin and Clavulanate Potassium",
-          "dosageForm": "TABLET, FILM COATED",
-          "route": "ORAL",
-          "labelerName": "Micro Labs Limited"
+          "labelerName": "AvKARE"
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA078232",
-          "sponsorName": "LUPIN LTD",
+          "applicationNumber": "ANDA077606",
+          "sponsorName": "AUROBINDO",
+          "brandName": "LISINOPRIL AND HYDROCHLOROTHIAZIDE",
+          "activeIngredients": "LISINOPRIL"
+        },
+        {
+          "applicationNumber": "ANDA065205",
+          "sponsorName": "CHARTWELL RX",
+          "brandName": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
+          "activeIngredients": "AMOXICILLIN"
+        },
+        {
+          "applicationNumber": "ANDA090382",
+          "sponsorName": "STRIDES PHARMA",
           "brandName": "LOSARTAN POTASSIUM",
           "activeIngredients": "LOSARTAN POTASSIUM"
         },
         {
-          "applicationNumber": "ANDA078243",
-          "sponsorName": "ZYDUS PHARMS USA INC",
+          "applicationNumber": "ANDA090428",
+          "sponsorName": "ALEMBIC PHARMS LTD",
           "brandName": "LOSARTAN POTASSIUM",
           "activeIngredients": "LOSARTAN POTASSIUM"
         }
@@ -2621,19 +2577,10 @@
       "description": "11 DESCRIPTION The active component of Albuterol Sulfate HFA is albuterol sulfate, USP, the racemic form of albuterol and a relatively selective beta 2 -adrenergic bronchodilator. Albuterol sulfate has the chemical name α 1 -[( tert -butylamino)methyl]-4-hydroxy- m -xylene-α, α′-diol sulfate (2:1)(salt) and the following chemical structure: Albuterol sulfate is a white crystalline powder with a molecular weight of 576.7, and the empirical formula is (C 13 H 21 NO 3 ) 2 •H 2 SO 4 . It is soluble in water and slightly soluble in ethanol. The World Health Organization recommended name for albuterol base is salbutamol. Albuterol Sulfate HFA is a blue plastic inhaler with a blue cap containing a pressurized metered-dose aerosol canister fitted with a counter. Each canister contains a microcrystalline suspension of albuterol sulfate in propellant HFA‑134a (1,1,1,2‑tetrafluoroethane). It contains no other excipients. After priming, each actuation of the inhaler delivers 120 mcg of albuterol sulfate, USP in 75 mg of suspension from the valve and 108 mcg of albuterol sulfate, USP from the mouthpiece (equivalent to 90 mcg of albuterol base from the mouthpiece). Prime Albuterol Sulfate HFA before using for the first time, when the inhaler has not been used for more than 2 weeks, or when the inhaler has been dropped. To prime Albuterol Sulfate HFA, release 4 sprays into the air away from the face, shaking well before each spray. Avoid spraying in eyes. Albuterol Sulfate chemical structure",
       "shortages": [
         {
-          "id": "New",
-          "genericName": "Abacavir Sulfate Oral Solution",
-          "status": "To Be Discontinued",
-          "relatedInfo": "The anticipated date that ViiV will cease distribution of the product is approximately May 14, 2027.",
-          "updateDate": "11/16/2026"
-        },
-        {
           "id": "Reverified",
-          "genericName": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",
+          "genericName": "Atropine Sulfate Injection",
           "status": "Current",
-          "shortageReason": "Shortage of an active ingredient",
-          "relatedInfo": "Estimated availability: April 2027",
-          "updateDate": "11/04/2026"
+          "updateDate": "12/17/2026"
         }
       ],
       "recalls": [
@@ -2650,81 +2597,63 @@
       ],
       "ndcProducts": [
         {
-          "ndc": "81894-106-25",
-          "proprietaryName": "ALBUTEROL SULFATE",
-          "genericName": "ALBUTEROL SULFATE",
-          "dosageForm": "SOLUTION",
-          "route": "RESPIRATORY (INHALATION)",
-          "labelerName": "Luoxin Aurovitas Pharma (Chengdu) Co., Ltd."
-        },
-        {
-          "ndc": "81894-106-30",
-          "proprietaryName": "ALBUTEROL SULFATE",
-          "genericName": "ALBUTEROL SULFATE",
-          "dosageForm": "SOLUTION",
-          "route": "RESPIRATORY (INHALATION)",
-          "labelerName": "Luoxin Aurovitas Pharma (Chengdu) Co., Ltd."
-        },
-        {
-          "ndc": "59651-333-01",
-          "proprietaryName": "Albuterol",
-          "genericName": "Albuterol",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Aurobindo Pharma Limited"
-        },
-        {
-          "ndc": "59651-333-05",
-          "proprietaryName": "Albuterol",
-          "genericName": "Albuterol",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Aurobindo Pharma Limited"
-        },
-        {
-          "ndc": "59651-334-01",
-          "proprietaryName": "Albuterol",
-          "genericName": "Albuterol",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Aurobindo Pharma Limited"
-        },
-        {
-          "ndc": "59651-334-05",
-          "proprietaryName": "Albuterol",
-          "genericName": "Albuterol",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Aurobindo Pharma Limited"
-        },
-        {
-          "ndc": "47335-703-49",
-          "proprietaryName": "Albuterol Sulfate",
+          "ndc": "11517-012-01",
           "genericName": "albuterol sulfate",
-          "dosageForm": "SOLUTION",
-          "route": "RESPIRATORY (INHALATION)",
-          "labelerName": "Sun Pharmaceutical Industries, Inc."
+          "dosageForm": "POWDER",
+          "labelerName": "Kindeva Drug Delivery Limited"
         },
         {
-          "ndc": "47335-703-52",
-          "proprietaryName": "Albuterol Sulfate",
-          "genericName": "albuterol sulfate",
+          "ndc": "68788-8103-3",
+          "proprietaryName": "Ipratropium Bromide and Albuterol Sulfate",
+          "genericName": "Ipratropium Bromide and Albuterol Sulfate",
           "dosageForm": "SOLUTION",
           "route": "RESPIRATORY (INHALATION)",
-          "labelerName": "Sun Pharmaceutical Industries, Inc."
+          "labelerName": "Preferred Pharmaceuticals Inc."
+        },
+        {
+          "ndc": "0781-7296-85",
+          "proprietaryName": "Albuterol Sulfate",
+          "genericName": "Albuterol Sulfate",
+          "dosageForm": "AEROSOL, METERED",
+          "route": "RESPIRATORY (INHALATION)",
+          "labelerName": "Sandoz Inc"
+        },
+        {
+          "ndc": "50090-0516-0",
+          "proprietaryName": "Albuterol Sulfate",
+          "genericName": "Albuterol Sulfate",
+          "dosageForm": "SOLUTION",
+          "route": "RESPIRATORY (INHALATION)",
+          "labelerName": "A-S Medication Solutions"
+        },
+        {
+          "ndc": "50090-0516-1",
+          "proprietaryName": "Albuterol Sulfate",
+          "genericName": "Albuterol Sulfate",
+          "dosageForm": "SOLUTION",
+          "route": "RESPIRATORY (INHALATION)",
+          "labelerName": "A-S Medication Solutions"
+        },
+        {
+          "ndc": "55154-2132-5",
+          "proprietaryName": "Albuterol Sulfate",
+          "genericName": "Albuterol Sulfate",
+          "dosageForm": "SOLUTION",
+          "route": "RESPIRATORY (INHALATION)",
+          "labelerName": "Cardinal Health 107, LLC"
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA072151",
-          "sponsorName": "CHARTWELL RX",
+          "applicationNumber": "ANDA211600",
+          "sponsorName": "AMNEAL IRELAND LTD",
           "brandName": "ALBUTEROL SULFATE",
           "activeIngredients": "ALBUTEROL SULFATE"
         },
         {
-          "applicationNumber": "ANDA072637",
-          "sponsorName": "SUN PHARM INDUSTRIES",
-          "brandName": "ALBUTEROL SULFATE",
+          "applicationNumber": "ANDA077559",
+          "sponsorName": "CIPLA",
+          "brandName": "ALBUTEROL SULFATE AND IPRATROPIUM BROMIDE",
           "activeIngredients": "ALBUTEROL SULFATE"
         }
       ]
@@ -2764,19 +2693,10 @@
       "description": "DESCRIPTION Albuterol inhalation solution, USP is a relatively selective beta 2 -adrenergic bronchodilator (see CLINICAL PHARMACOLOGY section below). Albuterol sulfate USP, the racemic form of albuterol, has the chemical name α 1 -[( tert -Butylamino)methyl]-4-hydroxy- m -xylene-α,α′-diol sulfate (2:1) (salt) and the following structural formula: Albuterol sulfate has a molecular weight of 576.7, and the molecular formula is (C 13 H 21 NO 3 ) 2 • H 2 SO 4 . Albuterol sulfate, USP is a white or practically white powder, freely soluble in water and slightly soluble in alcohol. The World Health Organization’s recommended name for albuterol base is salbutamol. Albuterol inhalation solution, USP 0.083% requires no dilution before administration. Each mL of albuterol inhalation solution, USP (0.083%) contains 0.83 mg of albuterol (as 1 mg of albuterol sulfate USP) in an isotonic, sterile, aqueous solution containing sodium chloride; sulfuric acid is used to adjust the pH to between 3 and 5. Albuterol inhalation solution, USP (0.083%) contains no sulfiting agents. Albuterol inhalation solution, USP is a clear, colorless to light yellow solution. F:\\daisy assignment\\6月份\\06.20\\albuterol-sulfate-inhalation-solution-6-20-2008\\figure-01.jpg",
       "shortages": [
         {
-          "id": "New",
-          "genericName": "Abacavir Sulfate Oral Solution",
-          "status": "To Be Discontinued",
-          "relatedInfo": "The anticipated date that ViiV will cease distribution of the product is approximately May 14, 2027.",
-          "updateDate": "11/16/2026"
-        },
-        {
           "id": "Reverified",
-          "genericName": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",
+          "genericName": "Atropine Sulfate Injection",
           "status": "Current",
-          "shortageReason": "Shortage of an active ingredient",
-          "relatedInfo": "Estimated availability: April 2027",
-          "updateDate": "11/04/2026"
+          "updateDate": "12/17/2026"
         }
       ],
       "recalls": [
@@ -2793,81 +2713,63 @@
       ],
       "ndcProducts": [
         {
-          "ndc": "81894-106-25",
-          "proprietaryName": "ALBUTEROL SULFATE",
-          "genericName": "ALBUTEROL SULFATE",
-          "dosageForm": "SOLUTION",
-          "route": "RESPIRATORY (INHALATION)",
-          "labelerName": "Luoxin Aurovitas Pharma (Chengdu) Co., Ltd."
-        },
-        {
-          "ndc": "81894-106-30",
-          "proprietaryName": "ALBUTEROL SULFATE",
-          "genericName": "ALBUTEROL SULFATE",
-          "dosageForm": "SOLUTION",
-          "route": "RESPIRATORY (INHALATION)",
-          "labelerName": "Luoxin Aurovitas Pharma (Chengdu) Co., Ltd."
-        },
-        {
-          "ndc": "59651-333-01",
-          "proprietaryName": "Albuterol",
-          "genericName": "Albuterol",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Aurobindo Pharma Limited"
-        },
-        {
-          "ndc": "59651-333-05",
-          "proprietaryName": "Albuterol",
-          "genericName": "Albuterol",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Aurobindo Pharma Limited"
-        },
-        {
-          "ndc": "59651-334-01",
-          "proprietaryName": "Albuterol",
-          "genericName": "Albuterol",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Aurobindo Pharma Limited"
-        },
-        {
-          "ndc": "59651-334-05",
-          "proprietaryName": "Albuterol",
-          "genericName": "Albuterol",
-          "dosageForm": "TABLET",
-          "route": "ORAL",
-          "labelerName": "Aurobindo Pharma Limited"
-        },
-        {
-          "ndc": "47335-703-49",
-          "proprietaryName": "Albuterol Sulfate",
+          "ndc": "11517-012-01",
           "genericName": "albuterol sulfate",
-          "dosageForm": "SOLUTION",
-          "route": "RESPIRATORY (INHALATION)",
-          "labelerName": "Sun Pharmaceutical Industries, Inc."
+          "dosageForm": "POWDER",
+          "labelerName": "Kindeva Drug Delivery Limited"
         },
         {
-          "ndc": "47335-703-52",
-          "proprietaryName": "Albuterol Sulfate",
-          "genericName": "albuterol sulfate",
+          "ndc": "68788-8103-3",
+          "proprietaryName": "Ipratropium Bromide and Albuterol Sulfate",
+          "genericName": "Ipratropium Bromide and Albuterol Sulfate",
           "dosageForm": "SOLUTION",
           "route": "RESPIRATORY (INHALATION)",
-          "labelerName": "Sun Pharmaceutical Industries, Inc."
+          "labelerName": "Preferred Pharmaceuticals Inc."
+        },
+        {
+          "ndc": "0781-7296-85",
+          "proprietaryName": "Albuterol Sulfate",
+          "genericName": "Albuterol Sulfate",
+          "dosageForm": "AEROSOL, METERED",
+          "route": "RESPIRATORY (INHALATION)",
+          "labelerName": "Sandoz Inc"
+        },
+        {
+          "ndc": "50090-0516-0",
+          "proprietaryName": "Albuterol Sulfate",
+          "genericName": "Albuterol Sulfate",
+          "dosageForm": "SOLUTION",
+          "route": "RESPIRATORY (INHALATION)",
+          "labelerName": "A-S Medication Solutions"
+        },
+        {
+          "ndc": "50090-0516-1",
+          "proprietaryName": "Albuterol Sulfate",
+          "genericName": "Albuterol Sulfate",
+          "dosageForm": "SOLUTION",
+          "route": "RESPIRATORY (INHALATION)",
+          "labelerName": "A-S Medication Solutions"
+        },
+        {
+          "ndc": "55154-2132-5",
+          "proprietaryName": "Albuterol Sulfate",
+          "genericName": "Albuterol Sulfate",
+          "dosageForm": "SOLUTION",
+          "route": "RESPIRATORY (INHALATION)",
+          "labelerName": "Cardinal Health 107, LLC"
         }
       ],
       "approvals": [
         {
-          "applicationNumber": "ANDA072151",
-          "sponsorName": "CHARTWELL RX",
+          "applicationNumber": "ANDA211600",
+          "sponsorName": "AMNEAL IRELAND LTD",
           "brandName": "ALBUTEROL SULFATE",
           "activeIngredients": "ALBUTEROL SULFATE"
         },
         {
-          "applicationNumber": "ANDA072637",
-          "sponsorName": "SUN PHARM INDUSTRIES",
-          "brandName": "ALBUTEROL SULFATE",
+          "applicationNumber": "ANDA077559",
+          "sponsorName": "CIPLA",
+          "brandName": "ALBUTEROL SULFATE AND IPRATROPIUM BROMIDE",
           "activeIngredients": "ALBUTEROL SULFATE"
         }
       ]
@@ -2915,15 +2817,7 @@
       "contraindications": "4 CONTRAINDICATIONS OZEMPIC tablets are contraindicated in patients with: • A personal or family history of medullary thyroid carcinoma (MTC) or in patients with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2) [see Warnings and Precautions ( 5.1 )] . • A prior serious hypersensitivity reaction to semaglutide or to any of the excipients in OZEMPIC tablets. Serious hypersensitivity reactions including anaphylaxis and angioedema have been reported with OZEMPIC tablets [see Warnings and Precautions ( 5.7 )] . • Personal or family history of MTC or in patients with MEN syndrome type 2 ( 4 ) • Prior serious hypersensitivity reaction to semaglutide or any of the excipients in OZEMPIC ( 4 )",
       "drugInteractions": "7 DRUG INTERACTIONS Other Oral Drugs : OZEMPIC tablets delay gastric emptying. Consider increased clinical or laboratory monitoring when co-administered with other oral medications that have a narrow therapeutic index or that require clinical monitoring. ( 7.2 ) 7.1 Concomitant Use with an Insulin Secretagogue (e.g., Sulfonylurea) or with Insulin Semaglutide stimulates insulin release in the presence of elevated blood glucose concentrations. Patients receiving OZEMPIC tablets in combination with an insulin secretagogue (e.g., sulfonylurea) or insulin may have an increased risk of hypoglycemia, including severe hypoglycemia. When initiating OZEMPIC tablets, consider reducing the dosage of concomitantly administered insulin secretagogue (such as sulfonylureas) or insulin to reduce the risk of hypoglycemia [see Warnings and Precautions ( 5.4 ), Adverse Reactions ( 6.1 )] . 7.2 Other Oral Drugs Semaglutide causes a delay of gastric emptying and thereby has the potential to impact the absorption of other oral drugs. Levothyroxine exposure was increased 33% (90% CI: 1.25 to 1.42) when administered with OZEMPIC tablets in a drug interaction study [see Clinical Pharmacology ( 12.3 )] . When using OZEMPIC tablets concomitantly with other oral drugs that have a narrow therapeutic index or that require clinical monitoring, consider increased clinical or laboratory monitoring [see Dosage and Administration ( 2 )] .",
       "description": "11 DESCRIPTION OZEMPIC tablets, for oral use, contain semaglutide, a GLP-1 receptor agonist. The peptide backbone is produced by yeast fermentation. The main protraction mechanism of semaglutide is albumin binding, facilitated by modification of position 26 lysine with a hydrophilic spacer and a C18 fatty di-acid. Furthermore, semaglutide is modified in position 8 to provide stabilization against degradation by the enzyme DPP-4. A minor modification was made in position 34 to ensure the attachment of only one fatty di-acid. The molecular formula is C 187 H 291 N 45 O 59 and the molecular weight is 4113.58 g/mol. Structural formula: Semaglutide is a white to almost white hygroscopic powder. OZEMPIC tablets contain 1.5 mg, 4 mg, 9 mg or 25 mg of semaglutide and the following inactive ingredients: magnesium stearate and SNAC. structural_formula",
-      "shortages": [
-        {
-          "id": "New",
-          "genericName": "Abacavir Sulfate Oral Solution",
-          "status": "To Be Discontinued",
-          "relatedInfo": "The anticipated date that ViiV will cease distribution of the product is approximately May 14, 2027.",
-          "updateDate": "11/16/2026"
-        }
-      ],
+      "shortages": [],
       "recalls": [
         {
           "id": "D-0115-2026",
@@ -2948,52 +2842,52 @@
       ],
       "ndcProducts": [
         {
-          "ndc": "65344-0041-8",
+          "ndc": "76177-521-01",
           "genericName": "Semaglutide",
           "dosageForm": "POWDER",
-          "labelerName": "Zhejiang Jiuzhou Pharmaceutical Co., Ltd."
+          "labelerName": "Sinopep-Allsino Biopharmaceutical Co., Ltd."
         },
         {
-          "ndc": "43835-0029-3",
-          "genericName": "semaglutide",
-          "dosageForm": "INJECTION, SOLUTION",
-          "labelerName": "Novo Nordisk Production Belgium SA"
-        },
-        {
-          "ndc": "43835-0030-3",
-          "genericName": "semaglutide",
-          "dosageForm": "INJECTION, SOLUTION",
-          "labelerName": "Novo Nordisk Production Belgium SA"
-        },
-        {
-          "ndc": "84502-109-01",
+          "ndc": "76177-521-02",
           "genericName": "Semaglutide",
           "dosageForm": "POWDER",
-          "labelerName": "Fujian Genohope Biotech Ltd."
+          "labelerName": "Sinopep-Allsino Biopharmaceutical Co., Ltd."
         },
         {
-          "ndc": "84502-109-02",
+          "ndc": "76177-521-03",
           "genericName": "Semaglutide",
           "dosageForm": "POWDER",
-          "labelerName": "Fujian Genohope Biotech Ltd."
+          "labelerName": "Sinopep-Allsino Biopharmaceutical Co., Ltd."
         },
         {
-          "ndc": "84502-109-03",
+          "ndc": "76177-521-04",
           "genericName": "Semaglutide",
           "dosageForm": "POWDER",
-          "labelerName": "Fujian Genohope Biotech Ltd."
+          "labelerName": "Sinopep-Allsino Biopharmaceutical Co., Ltd."
         },
         {
-          "ndc": "84502-109-04",
+          "ndc": "76177-521-05",
           "genericName": "Semaglutide",
           "dosageForm": "POWDER",
-          "labelerName": "Fujian Genohope Biotech Ltd."
+          "labelerName": "Sinopep-Allsino Biopharmaceutical Co., Ltd."
         },
         {
-          "ndc": "84502-109-05",
+          "ndc": "76177-521-06",
           "genericName": "Semaglutide",
           "dosageForm": "POWDER",
-          "labelerName": "Fujian Genohope Biotech Ltd."
+          "labelerName": "Sinopep-Allsino Biopharmaceutical Co., Ltd."
+        },
+        {
+          "ndc": "76177-521-07",
+          "genericName": "Semaglutide",
+          "dosageForm": "POWDER",
+          "labelerName": "Sinopep-Allsino Biopharmaceutical Co., Ltd."
+        },
+        {
+          "ndc": "76177-521-08",
+          "genericName": "Semaglutide",
+          "dosageForm": "POWDER",
+          "labelerName": "Sinopep-Allsino Biopharmaceutical Co., Ltd."
         }
       ],
       "approvals": [
@@ -3004,9 +2898,9 @@
           "activeIngredients": "SEMAGLUTIDE"
         },
         {
-          "applicationNumber": "NDA220573",
-          "sponsorName": "NOVO NORDISK INC",
-          "brandName": "GLEMWAY",
+          "applicationNumber": "NDA209637",
+          "sponsorName": "NOVO",
+          "brandName": "OZEMPIC",
           "activeIngredients": "SEMAGLUTIDE"
         }
       ]
@@ -3044,15 +2938,7 @@
       "contraindications": "4 CONTRAINDICATIONS OZEMPIC is contraindicated in patients with: • A personal or family history of MTC or in patients with MEN 2 [see Warnings and Precautions ( 5.1 )] . • A serious hypersensitivity reaction to semaglutide or to any of the excipients in OZEMPIC. Serious hypersensitivity reactions including anaphylaxis and angioedema have been reported with OZEMPIC [see Warnings and Precautions ( 5.8 )] . • Personal or family history of MTC or in patients with MEN 2. ( 4 ) • Serious hypersensitivity reaction to semaglutide or any of the excipients in OZEMPIC. ( 4 )",
       "drugInteractions": "7 DRUG INTERACTIONS Oral Medications : OZEMPIC delays gastric emptying. May impact absorption of concomitantly administered oral medications. Use with caution. ( 7.2 ) 7.1 Concomitant Use with an Insulin Secretagogue (e.g., Sulfonylurea) or with Insulin OZEMPIC stimulates insulin release in the presence of elevated blood glucose concentrations. Patients receiving OZEMPIC in combination with an insulin secretagogue (e.g., sulfonylurea) or insulin may have an increased risk of hypoglycemia, including severe hypoglycemia. When initiating OZEMPIC, consider reducing the dose of concomitantly administered insulin secretagogue (such as sulfonylureas) or insulin to reduce the risk of hypoglycemia [see Warnings and Precautions ( 5.5 ), Adverse Reactions ( 6 )] . 7.2 Oral Medications OZEMPIC causes a delay of gastric emptying, and thereby has the potential to impact the absorption of concomitantly administered oral medications. In clinical pharmacology trials, semaglutide did not affect the absorption of orally administered medications to any clinically relevant degree [see Clinical Pharmacology ( 12.3 )] . Nonetheless, caution should be exercised when oral medications are concomitantly administered with OZEMPIC.",
       "description": "11 DESCRIPTION OZEMPIC (semaglutide) injection, for subcutaneous use, contains semaglutide, a human GLP-1 receptor agonist (or GLP-1 analog). The peptide backbone is produced by yeast fermentation. The main protraction mechanism of semaglutide is albumin binding, facilitated by modification of position 26 lysine with a hydrophilic spacer and a C18 fatty di-acid. Furthermore, semaglutide is modified in position 8 to provide stabilization against degradation by the enzyme dipeptidyl-peptidase 4 (DPP-4). A minor modification was made in position 34 to ensure the attachment of only one fatty di-acid. The molecular formula is C 187 H 291 N 45 O 59 and the molecular weight is 4113.58 g/mol. Structural formula: OZEMPIC is a sterile, aqueous, clear, colorless solution. Each 3 mL prefilled, single-patient-use pen contains semaglutide 2 mg (0.68 mg/mL), 4 mg (1.34 mg/mL), or 8 mg (2.68 mg/mL). Each 1 mL of OZEMPIC solution also contains the following inactive ingredients: disodium phosphate dihydrate, 1.42 mg; propylene glycol, 14 mg; phenol, 5.5 mg; and water for injections. OZEMPIC has a pH of approximately 7.4. Hydrochloric acid or sodium hydroxide may be added to adjust pH. Each 0.5 mL single-dose syringe contains a solution of OZEMPIC containing 0.25 mg, 0.5 mg or 1 mg of semaglutide. Each 1 mL of OZEMPIC contains the following inactive ingredients: disodium phosphate dihydrate, 1.42 mg; sodium chloride, 8.25 mg; and water for injection. OZEMPIC has a pH of approximately 7.4. Hydrochloric acid or sodium hydroxide may be added to adjust pH. structural_formula",
-      "shortages": [
-        {
-          "id": "New",
-          "genericName": "Semaglutide Tablet",
-          "status": "To Be Discontinued",
-          "relatedInfo": "Discontinuation of the manufacture of the drug. These products will be replaced by Ozempic (semaglutide) tablets.",
-          "updateDate": "06/04/2026"
-        }
-      ],
+      "shortages": [],
       "recalls": [
         {
           "id": "D-0115-2026",
@@ -3067,52 +2953,52 @@
       ],
       "ndcProducts": [
         {
-          "ndc": "65344-0041-8",
+          "ndc": "76177-521-01",
           "genericName": "Semaglutide",
           "dosageForm": "POWDER",
-          "labelerName": "Zhejiang Jiuzhou Pharmaceutical Co., Ltd."
+          "labelerName": "Sinopep-Allsino Biopharmaceutical Co., Ltd."
         },
         {
-          "ndc": "43835-0029-3",
-          "genericName": "semaglutide",
-          "dosageForm": "INJECTION, SOLUTION",
-          "labelerName": "Novo Nordisk Production Belgium SA"
-        },
-        {
-          "ndc": "43835-0030-3",
-          "genericName": "semaglutide",
-          "dosageForm": "INJECTION, SOLUTION",
-          "labelerName": "Novo Nordisk Production Belgium SA"
-        },
-        {
-          "ndc": "84502-109-01",
+          "ndc": "76177-521-02",
           "genericName": "Semaglutide",
           "dosageForm": "POWDER",
-          "labelerName": "Fujian Genohope Biotech Ltd."
+          "labelerName": "Sinopep-Allsino Biopharmaceutical Co., Ltd."
         },
         {
-          "ndc": "84502-109-02",
+          "ndc": "76177-521-03",
           "genericName": "Semaglutide",
           "dosageForm": "POWDER",
-          "labelerName": "Fujian Genohope Biotech Ltd."
+          "labelerName": "Sinopep-Allsino Biopharmaceutical Co., Ltd."
         },
         {
-          "ndc": "84502-109-03",
+          "ndc": "76177-521-04",
           "genericName": "Semaglutide",
           "dosageForm": "POWDER",
-          "labelerName": "Fujian Genohope Biotech Ltd."
+          "labelerName": "Sinopep-Allsino Biopharmaceutical Co., Ltd."
         },
         {
-          "ndc": "84502-109-04",
+          "ndc": "76177-521-05",
           "genericName": "Semaglutide",
           "dosageForm": "POWDER",
-          "labelerName": "Fujian Genohope Biotech Ltd."
+          "labelerName": "Sinopep-Allsino Biopharmaceutical Co., Ltd."
         },
         {
-          "ndc": "84502-109-05",
+          "ndc": "76177-521-06",
           "genericName": "Semaglutide",
           "dosageForm": "POWDER",
-          "labelerName": "Fujian Genohope Biotech Ltd."
+          "labelerName": "Sinopep-Allsino Biopharmaceutical Co., Ltd."
+        },
+        {
+          "ndc": "76177-521-07",
+          "genericName": "Semaglutide",
+          "dosageForm": "POWDER",
+          "labelerName": "Sinopep-Allsino Biopharmaceutical Co., Ltd."
+        },
+        {
+          "ndc": "76177-521-08",
+          "genericName": "Semaglutide",
+          "dosageForm": "POWDER",
+          "labelerName": "Sinopep-Allsino Biopharmaceutical Co., Ltd."
         }
       ],
       "approvals": [
@@ -3123,9 +3009,9 @@
           "activeIngredients": "SEMAGLUTIDE"
         },
         {
-          "applicationNumber": "NDA220573",
-          "sponsorName": "NOVO NORDISK INC",
-          "brandName": "GLEMWAY",
+          "applicationNumber": "NDA209637",
+          "sponsorName": "NOVO",
+          "brandName": "OZEMPIC",
           "activeIngredients": "SEMAGLUTIDE"
         }
       ]
@@ -3133,77 +3019,24 @@
   ],
   "shortages": [
     {
-      "id": "Reverified",
-      "genericName": "Methylphenidate Hydrochloride Tablet, Extended Release",
-      "status": "Current",
-      "updateDate": "12/15/2026"
+      "id": "New",
+      "genericName": "Insulin Lispro Protamine and Insulin Lispro Injection",
+      "status": "To Be Discontinued",
+      "relatedInfo": "A business decision was made to discontinue manufacture of the drug. Distribution projected to end June 2027. If patients or prescribers have any questions, the Lilly Answers Center (1-800-545-5979) is available Monday through Friday from 9am to 8pm for assistance.",
+      "updateDate": "09/01/2026"
     },
     {
       "id": "New",
-      "genericName": "Fluocinonide Ointment",
+      "genericName": "Dapsone Gel",
       "status": "To Be Discontinued",
       "relatedInfo": "Discontinuation of the manufacture of the drug",
-      "updateDate": "10/02/2026"
-    },
-    {
-      "id": "Revised",
-      "genericName": "Bumetanide Injection",
-      "status": "Resolved",
-      "updateDate": "09/30/2026"
-    },
-    {
-      "id": "New",
-      "genericName": "Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",
-      "status": "To Be Discontinued",
-      "relatedInfo": "A business decision was made to discontinue manufacture of the drug.",
-      "updateDate": "08/03/2026"
-    },
-    {
-      "id": "New",
-      "genericName": "Propranolol Hydrochloride Capsule, Extended Release",
-      "status": "To Be Discontinued",
-      "relatedInfo": "Discontinuation of the manufacture of the drug",
-      "updateDate": "11/13/2026"
-    },
-    {
-      "id": "New",
-      "genericName": "Abacavir Sulfate Oral Solution",
-      "status": "To Be Discontinued",
-      "relatedInfo": "The anticipated date that ViiV will cease distribution of the product is approximately May 14, 2027.",
-      "updateDate": "11/16/2026"
+      "updateDate": "03/27/2026"
     },
     {
       "id": "Reverified",
-      "genericName": "Methylphenidate Hydrochloride Tablet, Extended Release",
+      "genericName": "Atropine Sulfate Injection",
       "status": "Current",
-      "updateDate": "12/22/2026"
-    },
-    {
-      "id": "New",
-      "genericName": "Gadobutrol Injection",
-      "status": "To Be Discontinued",
-      "relatedInfo": "Discontinuance of single dose vials, the other two Imaging Bulk Package(IBP) strengths are to remain in supply: the IBP strengths (18.1416 g/30 mL and 39.3068 g/65 mL); Marketed by Fresenius Kabi, USA",
-      "updateDate": "06/30/2026"
-    },
-    {
-      "id": "Reverified",
-      "genericName": "Bupivacaine Hydrochloride Injection",
-      "status": "Current",
-      "updateDate": "12/21/2026"
-    },
-    {
-      "id": "Revised",
-      "genericName": "Carboplatin Injection",
-      "status": "Current",
-      "shortageReason": "Discontinuation of the manufacture of the drug",
-      "relatedInfo": "Discontinuation of the manufacture of the drug; NDC is non-Exempt by FDA",
       "updateDate": "12/17/2026"
-    },
-    {
-      "id": "Reverified",
-      "genericName": "Rocuronium Bromide Injection",
-      "status": "Current",
-      "updateDate": "12/21/2026"
     },
     {
       "id": "Reverified",
@@ -3212,99 +3045,149 @@
       "updateDate": "11/17/2026"
     },
     {
-      "id": "Revised",
-      "genericName": "Methylprednisolone Acetate Injection",
+      "id": "Reverified",
+      "genericName": "Dextrose Monohydrate 5% Injection",
       "status": "Current",
-      "updateDate": "10/06/2026"
+      "shortageReason": "Demand increase for the drug",
+      "relatedInfo": "Check wholesalers for inventory",
+      "updateDate": "12/15/2026"
     },
     {
       "id": "New",
-      "genericName": "Glyburide Tablet",
+      "genericName": "Daptomycin Injection",
       "status": "To Be Discontinued",
-      "relatedInfo": "A business decision was made to discontinue manufacture of the drug.",
-      "updateDate": "08/10/2026"
+      "relatedInfo": "Discontinuation of the manufacture of the drug",
+      "updateDate": "06/30/2026"
+    },
+    {
+      "id": "New",
+      "genericName": "Gadoterate Meglumine Injection",
+      "status": "To Be Discontinued",
+      "relatedInfo": "Marketed by Fresenius Kabi, USA; Discontinuation of the manufacture of the drug",
+      "updateDate": "06/30/2026"
+    },
+    {
+      "id": "New",
+      "genericName": "Busulfan Injection",
+      "status": "To Be Discontinued",
+      "relatedInfo": "Discontinuation of the manufacture of the drug",
+      "updateDate": "12/09/2026"
+    },
+    {
+      "id": "New",
+      "genericName": "Nebivolol Hydrochloride Tablet",
+      "status": "To Be Discontinued",
+      "relatedInfo": "Discontinuation of the manufacture of the drug",
+      "updateDate": "03/25/2026"
     },
     {
       "id": "Reverified",
-      "genericName": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "genericName": "Lidocaine Hydrochloride Injection",
       "status": "Current",
       "shortageReason": "Demand increase for the drug",
-      "relatedInfo": "Next release January 2027. Check wholesalers for inventory.",
-      "updateDate": "12/15/2026"
+      "relatedInfo": "On backorder. Recovery: TBD. Check wholesalers for inventory",
+      "updateDate": "12/16/2026"
     },
     {
       "id": "Revised",
-      "genericName": "Clindamycin Phosphate Injection",
-      "status": "Current",
-      "shortageReason": "Other",
-      "relatedInfo": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
-      "updateDate": "12/21/2026"
-    },
-    {
-      "id": "Revised",
-      "genericName": "Azacitidine Injection",
-      "status": "Current",
-      "shortageReason": "Demand increase for the drug",
-      "relatedInfo": "Product temporarily on backorder.  Additional lots will be available December 2026.",
-      "updateDate": "12/14/2026"
-    },
-    {
-      "id": "Reverified",
-      "genericName": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",
-      "status": "Current",
-      "shortageReason": "Shortage of an active ingredient",
-      "relatedInfo": "Estimated availability: April 2027",
+      "genericName": "Clonazepam Tablet",
+      "status": "Resolved",
       "updateDate": "11/04/2026"
     },
     {
-      "id": "Revised",
-      "genericName": "Midazolam Hydrochloride Injection",
-      "status": "Current",
-      "shortageReason": "Demand increase for the drug",
-      "relatedInfo": "Next release January 2027. Check wholesalers for inventory.",
-      "updateDate": "12/15/2026"
+      "id": "New",
+      "genericName": "Clindamycin Hydrochloride Capsule",
+      "status": "To Be Discontinued",
+      "relatedInfo": "Discontinuation of the manufacture of the drug",
+      "updateDate": "02/25/2026"
     },
     {
       "id": "Reverified",
       "genericName": "Heparin Sodium Injection",
       "status": "Current",
+      "updateDate": "12/21/2026"
+    },
+    {
+      "id": "New",
+      "genericName": "Clindamycin Hydrochloride Capsule",
+      "status": "To Be Discontinued",
+      "relatedInfo": "Discontinuation of the manufacture of the drug",
+      "updateDate": "02/25/2026"
+    },
+    {
+      "id": "Reverified",
+      "genericName": "Promethazine Hydrochloride Injection",
+      "status": "Current",
       "shortageReason": "Other",
+      "relatedInfo": "Estimated recovery: TBD",
+      "updateDate": "12/14/2026"
+    },
+    {
+      "id": "Reverified",
+      "genericName": "Liraglutide Injection",
+      "status": "Current",
+      "updateDate": "12/14/2026"
+    },
+    {
+      "id": "Revised",
+      "genericName": "Clonazepam Tablet",
+      "status": "Resolved",
+      "updateDate": "11/04/2026"
+    },
+    {
+      "id": "Reverified",
+      "genericName": "Clindamycin Phosphate Injection",
+      "status": "Current",
+      "shortageReason": "Discontinuation of the manufacture of the drug",
+      "relatedInfo": "Selling through remaining short-dated inventory (Dec 2026).",
+      "updateDate": "11/06/2026"
+    },
+    {
+      "id": "New",
+      "genericName": "Idelalisib Tablet",
+      "status": "To Be Discontinued",
+      "relatedInfo": "Discontinuation in the manufacturing of the drug",
+      "updateDate": "04/07/2026"
+    },
+    {
+      "id": "Revised",
+      "genericName": "Clonazepam Tablet",
+      "status": "Resolved",
+      "updateDate": "11/04/2026"
+    },
+    {
+      "id": "Reverified",
+      "genericName": "Quinapril Hydrochloride Tablet",
+      "status": "Current",
+      "shortageReason": "Shortage of an active ingredient",
+      "relatedInfo": "Not available. Long-term backorder for all NDCs. No estimated release date at this time.",
+      "updateDate": "06/29/2026"
+    },
+    {
+      "id": "Reverified",
+      "genericName": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",
+      "status": "Current",
+      "updateDate": "12/15/2026"
+    },
+    {
+      "id": "Reverified",
+      "genericName": "Dexamethasone Sodium Phosphate Injection",
+      "status": "Current",
+      "updateDate": "10/27/2026"
+    },
+    {
+      "id": "Revised",
+      "genericName": "Clonazepam Tablet",
+      "status": "Resolved",
+      "updateDate": "11/04/2026"
+    },
+    {
+      "id": "Reverified",
+      "genericName": "Lidocaine Hydrochloride Injection",
+      "status": "Current",
+      "shortageReason": "Demand increase for the drug",
       "relatedInfo": "Next release January 2027. Check wholesalers for inventory.",
       "updateDate": "12/15/2026"
-    },
-    {
-      "id": "New",
-      "genericName": "Chlorothiazide Oral Suspension",
-      "status": "To Be Discontinued",
-      "updateDate": "02/10/2026"
-    },
-    {
-      "id": "Reverified",
-      "genericName": "Desmopressin Acetate Spray",
-      "status": "Current",
-      "shortageReason": "Requirements related to complying with good manufacturing practices",
-      "relatedInfo": "Estimated recovery: TBD",
-      "updateDate": "05/01/2026"
-    },
-    {
-      "id": "New",
-      "genericName": "Semaglutide Tablet",
-      "status": "To Be Discontinued",
-      "relatedInfo": "Discontinuation of the manufacture of the drug. These products will be replaced by Ozempic (semaglutide) tablets.",
-      "updateDate": "06/04/2026"
-    },
-    {
-      "id": "Reverified",
-      "genericName": "Lisdexamfetamine Dimesylate Capsule",
-      "status": "Current",
-      "updateDate": "12/15/2026"
-    },
-    {
-      "id": "Reverified",
-      "genericName": "Morphine Sulfate Injection",
-      "status": "Current",
-      "relatedInfo": "Additional lots are scheduled to be manufactured. Product will be made available as it is released.",
-      "updateDate": "12/14/2026"
     }
   ],
   "recalls": [
