@@ -5,17 +5,19 @@
   "compatibility_date": "2026-12-08",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "workers_dev": true,
-  // Production hostname. Requires dharmaraj.net as an active zone on the
-  // same Cloudflare account as this Worker. wrangler deploy then issues
-  // Universal / Advanced SSL for www and points DNS at the Worker.
-  // HTTP is redirected to HTTPS in src/middleware.ts.
-  "routes": [
-    {
-      "pattern": "www.dharmaraj.net",
-      "zone_name": "dharmaraj.net",
-      "custom_domain": true
-    }
-  ],
+  // Production host: https://www.dharmaraj.net
+  // Do not enable the custom_domain route below until dharmaraj.net is an
+  // Active zone on this Cloudflare account. The GitHub App "Workers Builds:
+  // drugintelusa" deploys this file on every PR; wrangler then fails with
+  // zone_not_found / cannot bind www while the name is still on Squarespace.
+  // After nameservers switch and the www CNAME is removed, add:
+  // "routes": [
+  //   {
+  //     "pattern": "www.dharmaraj.net",
+  //     "zone_name": "dharmaraj.net",
+  //     "custom_domain": true
+  //   }
+  // ],
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
