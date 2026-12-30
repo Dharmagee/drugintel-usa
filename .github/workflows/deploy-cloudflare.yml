@@ -9,6 +9,8 @@
 #                            https://dash.cloudflare.com/profile/api-tokens
 #   CLOUDFLARE_ACCOUNT_ID  — Account ID from Workers & Pages overview
 # Do not paste token values into chat or commit them.
+# When those secrets are unset, this workflow succeeds and skips deploy
+# (docs-only pushes must not fail the PR).
 # Production hosts after DNS cutover: https://dharmaraj.net and https://www.dharmaraj.net
 # Custom domains live in wrangler env.production so default/PR deploys do not
 # look up the zone (Workers Builds zone_not_found).
@@ -30,7 +32,26 @@ permissions:
   contents: read
 
 jobs:
+  check-secrets:
+    runs-on: ubuntu-latest
+    outputs:
+      ready: ${{ steps.eval.outputs.ready }}
+    steps:
+      - id: eval
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -n "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "Cloudflare secrets unset; skipping production deploy."
+          fi
+
   deploy:
+    needs: check-secrets
+    if: needs.check-secrets.outputs.ready == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -40,22 +61,6 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Require Cloudflare credentials
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: |
-          missing=
-          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
-            missing="${missing} CLOUDFLARE_API_TOKEN"
-          fi
-          if [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
-            missing="${missing} CLOUDFLARE_ACCOUNT_ID"
-          fi
-          if [ -n "$missing" ]; then
-            echo "::error::Missing GitHub Actions secrets:${missing}. Add them under Settings → Secrets and variables → Actions. Create a token with the Edit Cloudflare Workers template at https://dash.cloudflare.com/profile/api-tokens. Copy the Account ID from the Workers & Pages overview. Do not paste tokens into chat."
-            exit 1
-          fi
       - name: Build OpenNext worker
         run: npx opennextjs-cloudflare build
         env:
