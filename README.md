@@ -62,11 +62,34 @@ Apply `supabase/schema.sql` in the Supabase SQL editor before enabling ingest. A
 
 ## Cloudflare
 
+Production is a **claimed** Worker on your Cloudflare account, not `wrangler deploy --temporary`. Temporary `*.workers.dev` previews expire (~60 minutes unclaimed) and often present Let's Encrypt **YE2** / **Root YE** chains that listing scanners flag as unsafe SSL.
+
+### Production deploy (GitHub Actions)
+
+On every push to `main`, and from **Actions → Deploy Cloudflare Workers → Run workflow**, CI runs OpenNext build then `wrangler deploy` (never `--temporary`).
+
+Add these **GitHub Actions secrets** (repo **Settings → Secrets and variables → Actions**). Create them in the GitHub UI. Do not paste token values into chat or commit them.
+
+| Secret | Where to get it |
+| --- | --- |
+| `CLOUDFLARE_API_TOKEN` | [Cloudflare API tokens](https://dash.cloudflare.com/profile/api-tokens) → Create Token → **Edit Cloudflare Workers** template |
+| `CLOUDFLARE_ACCOUNT_ID` | [Workers & Pages](https://dash.cloudflare.com) overview → Account ID (sidebar) |
+
+After a successful run the Worker name is `drugintel-usa`. Default URL:
+
+`https://drugintel-usa.<your-workers-subdomain>.workers.dev`
+
+That hostname uses your account's Cloudflare certificate. Optional next step: attach a **custom domain** on the Worker so Cloudflare Universal SSL and Always Use HTTPS apply — that is the most listing-friendly HTTPS setup. Do not point the Worker at a domain you do not own.
+
+Until both secrets exist, the deploy workflow fails with a missing-secrets error instead of publishing a temp preview.
+
+### Local deploy
+
 ```bash
 npm run deploy
 ```
 
-Uses OpenNext (`@opennextjs/cloudflare`) and Wrangler. First-time deploy needs a Cloudflare account (`npx wrangler login`, or `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID`). Empty env vars still work (live openFDA + labeled sample data).
+Uses OpenNext (`@opennextjs/cloudflare`) and Wrangler. First-time local deploy needs `npx wrangler login`, or the same `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID` in the environment. Empty app env vars still work (live openFDA + labeled sample data).
 
 ## Vercel
 
