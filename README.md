@@ -75,13 +75,29 @@ Add these **GitHub Actions secrets** (repo **Settings → Secrets and variables 
 | `CLOUDFLARE_API_TOKEN` | [Cloudflare API tokens](https://dash.cloudflare.com/profile/api-tokens) → Create Token → **Edit Cloudflare Workers** template |
 | `CLOUDFLARE_ACCOUNT_ID` | [Workers & Pages](https://dash.cloudflare.com) overview → Account ID (sidebar) |
 
-After a successful run the Worker name is `drugintel-usa`. Default URL:
+After a successful run the Worker name is `drugintel-usa`. Fallback URL:
 
 `https://drugintel-usa.<your-workers-subdomain>.workers.dev`
 
-That hostname uses your account's Cloudflare certificate. Optional next step: attach a **custom domain** on the Worker so Cloudflare Universal SSL and Always Use HTTPS apply — that is the most listing-friendly HTTPS setup. Do not point the Worker at a domain you do not own.
+**Production hostname (listing):** [https://www.dharmaraj.net](https://www.dharmaraj.net)
+
+`wrangler.jsonc` attaches that host as a Cloudflare Workers **custom domain**. Listing scanners need a claimed account certificate that includes `www.dharmaraj.net` in the SAN, HTTP→HTTPS, and no Squarespace/Wix interstitial. Temporary `*.workers.dev` previews (Let's Encrypt YE2) are what get flagged unsafe.
 
 Until both secrets exist, the deploy workflow fails with a missing-secrets error instead of publishing a temp preview.
+
+### Attach `www.dharmaraj.net` (DNS cutover)
+
+Today `www.dharmaraj.net` is a Squarespace site that 301s to Wix (`https://mcadharma.wixsite.com/mysite`). Attaching DrugIntel **replaces that personal site on www**. Do this in the Cloudflare and registrar dashboards — do not paste API tokens into chat.
+
+1. Add **`dharmaraj.net`** as a zone on the same Cloudflare account that will own the Worker (Free plan is enough).
+2. At the registrar, switch nameservers from Squarespace to the two Cloudflare nameservers shown for that zone. Wait until the zone is **Active**.
+3. Remove the Squarespace / Wix records for **`www`** (A/CNAME). Custom domains cannot be created on a hostname that still has a CNAME.
+4. Put GitHub Actions secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` on this repo (see table above). The token needs the **Edit Cloudflare Workers** template plus **Zone DNS Edit** and **SSL and Certificates Edit** on `dharmaraj.net`.
+5. Merge this workflow to `main` (or run **Actions → Deploy Cloudflare Workers**). `wrangler deploy` creates the `www.dharmaraj.net` custom domain, DNS, and certificate.
+6. In the zone: **SSL/TLS → Overview → Full (strict)** and **Always Use HTTPS**. Confirm `https://www.dharmaraj.net` serves DrugIntel USA (padlock, no Wix redirect).
+7. **Apex (optional):** `dharmaraj.net` is a different hostname than `www`. After the zone is on Cloudflare, add a Redirect Rule `dharmaraj.net` → `https://www.dharmaraj.net` (301) and a proxied placeholder A record `dharmaraj.net → 192.0.2.0` so the rule can run. That avoids listing scanners hitting the apex without `www` in the certificate SAN.
+
+Alternative if the zone stays at another DNS host: CNAME `www` to the production `*.workers.dev` hostname. Custom-domain SSL still needs the zone on Cloudflare; CNAME-only at Squarespace will not get Cloudflare Universal SSL.
 
 ### Local deploy
 

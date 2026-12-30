@@ -4,6 +4,18 @@
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-12-08",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "workers_dev": true,
+  // Production hostname. Requires dharmaraj.net as an active zone on the
+  // same Cloudflare account as this Worker. wrangler deploy then issues
+  // Universal / Advanced SSL for www and points DNS at the Worker.
+  // HTTP is redirected to HTTPS in src/middleware.ts.
+  "routes": [
+    {
+      "pattern": "www.dharmaraj.net",
+      "zone_name": "dharmaraj.net",
+      "custom_domain": true
+    }
+  ],
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"

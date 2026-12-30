@@ -4,9 +4,12 @@
 #
 # Required GitHub Actions secrets (Settings → Secrets and variables → Actions):
 #   CLOUDFLARE_API_TOKEN   — API token with the "Edit Cloudflare Workers" template
+#                            plus Zone DNS Edit and SSL and Certificates Edit on
+#                            dharmaraj.net (binds www.dharmaraj.net).
 #                            https://dash.cloudflare.com/profile/api-tokens
 #   CLOUDFLARE_ACCOUNT_ID  — Account ID from Workers & Pages overview
 # Do not paste token values into chat or commit them.
+# Production host after DNS cutover: https://www.dharmaraj.net
 
 name: Deploy Cloudflare Workers
 
