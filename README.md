@@ -85,24 +85,35 @@ Both hostnames are `custom_domain` routes on wrangler **`env.production`** (not 
 
 Until both secrets exist, the deploy workflow fails with a missing-secrets error instead of publishing a temp preview. **Actions → Run workflow** only lists this file after it exists on `main`. Pushes to `cursor/cloudflare-production-deploy-eb5d` also run this deploy so production can be updated before merge.
 
-### Attach `dharmaraj.net` and `www` (remaining dashboard step)
+### Remaining dashboard clicks (no API token on CI)
 
-**Nameservers are already Cloudflare** (`derek.ns.cloudflare.com`, `vida.ns.cloudflare.com`). The zone is Active. What is still wrong:
+**Nameservers are already Cloudflare.** Apex HTTPS is DrugIntel. GitHub Actions secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` are **empty** (deploy workflow failed on that). Do this in the dashboard — do not paste tokens into chat.
 
-| Host | Public DNS | What visitors see |
-| --- | --- | --- |
-| `dharmaraj.net` | Cloudflare A (`104.21.89.31`, `172.67.136.145`) | 301 to `https://mcadharma.wixsite.com/mysite` (Wix still the origin). Universal SSL cert exists (SAN `dharmaraj.net` + `*.dharmaraj.net`) but it is the Wix site. |
-| `www.dharmaraj.net` | **NXDOMAIN** (no A/AAAA/CNAME) | Cannot resolve on public DNS. A stale IP or SNI to the apex Cloudflare anycast address fails TLS (`SSL_ERROR_SYSCALL` / handshake abort) because www is not a hostname on the zone. |
+**A. www (Error 1016 / NXDOMAIN)**
 
-Attaching DrugIntel **replaces the Wix résumé on apex** and **creates www**. Do this in the Cloudflare dashboard — do not paste API tokens into chat.
+1. [Cloudflare dashboard](https://dash.cloudflare.com) → the account that already lists Worker **`drugintelusa`**.
+2. **Workers & Pages** → **drugintelusa** → **Settings** → **Domains & Routes** (Custom domains).
+3. **Add** → **Custom domain** → `www.dharmaraj.net`. Keep `dharmaraj.net` if it is already listed.
+4. If add fails: **DNS** → zone **dharmaraj.net** → delete **www** A/AAAA/CNAME (orange-cloud records cause **Error 1016 Origin DNS**) → retry step 3.
 
-1. Confirm zone **`dharmaraj.net`** is on the **same Cloudflare account** as Worker `drugintelusa` (account that already shows that Worker).
-2. Delete leftover Wix/Squarespace **`@`** records if they still point at Wix (the 301 is coming from that origin). There is no www record to delete (NXDOMAIN).
-3. Workers → **`drugintelusa`** → **Domains / Custom domains** → add **`dharmaraj.net`** and **`www.dharmaraj.net`**. That creates the DNS records and binds Universal SSL to the Worker. Or, after this workflow is on `main` and GitHub Actions secrets exist, **Actions → Deploy Cloudflare Workers → Run workflow** runs `wrangler deploy --env production`.
-4. Zone **SSL/TLS → Overview → Full (strict)** and **Always Use HTTPS**.
-5. Confirm `https://dharmaraj.net` and `https://www.dharmaraj.net` both serve DrugIntel USA (padlock, no Wix redirect).
+**B. HTTP → HTTPS (Chrome “Not secure” on `http://dharmaraj.net`)**
 
-Do not leave apex on Wix while only www points at the Worker — listing scanners often hit `dharmaraj.net` first.
+1. Same zone **dharmaraj.net**.
+2. **SSL/TLS** → **Overview** → **Always Use HTTPS** → **On**.
+3. **SSL/TLS** → **Edge Certificates** → **HTTP Strict Transport Security (HSTS)** → Enable, include subdomains, max-age 12 months.
+4. **SSL/TLS** → **Overview** → encryption mode **Full (strict)**.
+
+This PR’s middleware also 308s HTTP (including `/_next/static`) once the Worker is redeployed. Always Use HTTPS at the edge works immediately without merge.
+
+**C. Wix leftovers**
+
+1. **Rules** → **Page Rules** → delete any rule whose URL or destination contains `wixsite.com`.
+2. **Rules** → **Redirect Rules** and **Bulk Redirects** → delete Wix/mysite targets.
+3. **Caching** → **Configuration** → **Purge Everything**.
+
+**D. Optional: so this PR can do A–C**
+
+Repo **Settings** → **Secrets and variables** → **Actions**: add `CLOUDFLARE_API_TOKEN` (Edit Cloudflare Workers template + Zone DNS Edit + SSL and Certificates Edit) and `CLOUDFLARE_ACCOUNT_ID`. Then re-run **Actions → Deploy Cloudflare Workers**. Do not paste values into chat.
 
 ### Local deploy
 
