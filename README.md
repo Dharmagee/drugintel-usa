@@ -81,20 +81,26 @@ After a successful run the Worker name is `drugintelusa` (matches the Cloudflare
 
 **Production hosts (listing):** [https://dharmaraj.net](https://dharmaraj.net) and [https://www.dharmaraj.net](https://www.dharmaraj.net)
 
-Both hostnames are `custom_domain` routes on wrangler **`env.production`** (not the top-level config). Default / PR deploys skip that env so Workers Builds does not look up the zone (`zone_not_found` while Squarespace/Wix still own DNS). After the zone is Active, `wrangler deploy --env production` (or Workers → `drugintelusa` → Domains) attaches **apex and www** with Cloudflare Universal SSL. HTTP is redirected to HTTPS in middleware. Listing scanners need those claimed certificates and no Wix interstitial.
+Both hostnames are `custom_domain` routes on wrangler **`env.production`** (not the top-level config). Default / PR deploys skip that env so Workers Builds does not look up the zone. After the zone is Active, `wrangler deploy --env production` (or Workers → `drugintelusa` → Domains) attaches **apex and www** with Cloudflare Universal SSL. HTTP is redirected to HTTPS in middleware. Listing scanners need those claimed certificates and no Wix interstitial.
 
-Until both secrets exist, the deploy workflow fails with a missing-secrets error instead of publishing a temp preview.
+Until both secrets exist, the deploy workflow fails with a missing-secrets error instead of publishing a temp preview. **Actions → Run workflow** only lists this file after it exists on `main`; it cannot be dispatched from the PR branch.
 
-### Attach `dharmaraj.net` and `www` (DNS cutover)
+### Attach `dharmaraj.net` and `www` (remaining dashboard step)
 
-Today both names 301 to Wix (`https://mcadharma.wixsite.com/mysite`): apex answers `Server: cloudflare` (Wix still the origin), www answers `Server: Squarespace`. Attaching DrugIntel **replaces that personal site on apex and www**. Do this in the Cloudflare and registrar dashboards — do not paste API tokens into chat.
+**Nameservers are already Cloudflare** (`derek.ns.cloudflare.com`, `vida.ns.cloudflare.com`). The zone is Active. What is still wrong:
 
-1. Add **`dharmaraj.net`** as a zone on the **same Cloudflare account** that already has Worker `drugintelusa` (Free plan is enough).
-2. At the registrar, switch nameservers from Squarespace to the two Cloudflare nameservers shown for that zone. Wait until the zone is **Active**.
-3. Delete Squarespace / Wix records for **`@` (apex)** and **`www`** (A/AAAA/CNAME). Custom domains cannot be created on a hostname that still has a CNAME.
-4. Put GitHub Actions secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` on this repo (see table above). The token needs the **Edit Cloudflare Workers** template plus **Zone DNS Edit** and **SSL and Certificates Edit** on `dharmaraj.net`.
-5. Merge this workflow to `main` (or run **Actions → Deploy Cloudflare Workers**). The job deploys the Worker, then `wrangler deploy --env production` binds `dharmaraj.net` and `www.dharmaraj.net`. If the zone is not Active yet, that attach step is allowed to fail; re-run the workflow after nameservers switch. Or attach both hosts under Workers → `drugintelusa` → Domains.
-6. In the zone: **SSL/TLS → Overview → Full (strict)** and **Always Use HTTPS**. Confirm `https://dharmaraj.net` and `https://www.dharmaraj.net` both serve DrugIntel USA (padlock, no Wix redirect).
+| Host | Public DNS | What visitors see |
+| --- | --- | --- |
+| `dharmaraj.net` | Cloudflare A (`104.21.89.31`, `172.67.136.145`) | 301 to `https://mcadharma.wixsite.com/mysite` (Wix still the origin). Universal SSL cert exists (SAN `dharmaraj.net` + `*.dharmaraj.net`) but it is the Wix site. |
+| `www.dharmaraj.net` | **NXDOMAIN** (no A/AAAA/CNAME) | Cannot resolve on public DNS. A stale IP or SNI to the apex Cloudflare anycast address fails TLS (`SSL_ERROR_SYSCALL` / handshake abort) because www is not a hostname on the zone. |
+
+Attaching DrugIntel **replaces the Wix résumé on apex** and **creates www**. Do this in the Cloudflare dashboard — do not paste API tokens into chat.
+
+1. Confirm zone **`dharmaraj.net`** is on the **same Cloudflare account** as Worker `drugintelusa` (account that already shows that Worker).
+2. Delete leftover Wix/Squarespace **`@`** records if they still point at Wix (the 301 is coming from that origin). There is no www record to delete (NXDOMAIN).
+3. Workers → **`drugintelusa`** → **Domains / Custom domains** → add **`dharmaraj.net`** and **`www.dharmaraj.net`**. That creates the DNS records and binds Universal SSL to the Worker. Or, after this workflow is on `main` and GitHub Actions secrets exist, **Actions → Deploy Cloudflare Workers → Run workflow** runs `wrangler deploy --env production`.
+4. Zone **SSL/TLS → Overview → Full (strict)** and **Always Use HTTPS**.
+5. Confirm `https://dharmaraj.net` and `https://www.dharmaraj.net` both serve DrugIntel USA (padlock, no Wix redirect).
 
 Do not leave apex on Wix while only www points at the Worker — listing scanners often hit `dharmaraj.net` first.
 
