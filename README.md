@@ -75,9 +75,9 @@ Add these **GitHub Actions secrets** (repo **Settings → Secrets and variables 
 | `CLOUDFLARE_API_TOKEN` | [Cloudflare API tokens](https://dash.cloudflare.com/profile/api-tokens) → Create Token → **Edit Cloudflare Workers** template |
 | `CLOUDFLARE_ACCOUNT_ID` | [Workers & Pages](https://dash.cloudflare.com) overview → Account ID (sidebar) |
 
-After a successful run the Worker name is `drugintel-usa`. Fallback URL:
+After a successful run the Worker name is `drugintelusa` (matches the Cloudflare GitHub App). Fallback URL:
 
-`https://drugintel-usa.<your-workers-subdomain>.workers.dev`
+`https://drugintelusa.<your-workers-subdomain>.workers.dev`
 
 **Production hostname (listing):** [https://www.dharmaraj.net](https://www.dharmaraj.net)
 
