@@ -9,5 +9,20 @@
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
+  },
+  "env": {
+    "production": {
+      "name": "drugintelusa",
+      "routes": [
+        {
+          "pattern": "dharmaraj.net",
+          "custom_domain": true
+        },
+        {
+          "pattern": "www.dharmaraj.net",
+          "custom_domain": true
+        }
+      ]
+    }
   }
 }

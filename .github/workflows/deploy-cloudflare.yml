@@ -9,7 +9,9 @@
 #                            https://dash.cloudflare.com/profile/api-tokens
 #   CLOUDFLARE_ACCOUNT_ID  — Account ID from Workers & Pages overview
 # Do not paste token values into chat or commit them.
-# Production host after DNS cutover: https://www.dharmaraj.net
+# Production hosts after DNS cutover: https://dharmaraj.net and https://www.dharmaraj.net
+# Custom domains live in wrangler env.production so default/PR deploys do not
+# look up the zone (Workers Builds zone_not_found).
 
 name: Deploy Cloudflare Workers
 
@@ -56,8 +58,14 @@ jobs:
         run: npx opennextjs-cloudflare build
         env:
           NEXT_TELEMETRY_DISABLED: "1"
-      - name: Deploy to Cloudflare Workers
+      - name: Deploy Worker
         run: npx wrangler deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      - name: Attach dharmaraj.net and www custom domains
+        continue-on-error: true
+        run: npx wrangler deploy --env production
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
