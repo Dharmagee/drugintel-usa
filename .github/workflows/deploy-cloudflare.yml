@@ -1,0 +1,84 @@
+# Production Cloudflare Workers deploy (OpenNext).
+# Does NOT use `wrangler deploy --temporary` (those previews expire and listing
+# scanners flag them as unsafe / SSL errors).
+#
+# Required GitHub Actions secrets (Settings → Secrets and variables → Actions):
+#   CLOUDFLARE_API_TOKEN   — API token with the "Edit Cloudflare Workers" template
+#                            plus Zone DNS Edit and SSL and Certificates Edit on
+#                            dharmaraj.net (binds www.dharmaraj.net).
+#                            https://dash.cloudflare.com/profile/api-tokens
+#   CLOUDFLARE_ACCOUNT_ID  — Account ID from Workers & Pages overview
+# Do not paste token values into chat or commit them.
+# When those secrets are unset, this workflow succeeds and skips deploy
+# (docs-only pushes must not fail the PR).
+# Production hosts after DNS cutover: https://dharmaraj.net and https://www.dharmaraj.net
+# Custom domains live in wrangler env.production so default/PR deploys do not
+# look up the zone (Workers Builds zone_not_found).
+
+name: Deploy Cloudflare Workers
+
+on:
+  push:
+    # This feature branch too so GitHub Actions secrets can deploy production
+    # before merge (workflow_dispatch only works for files already on main).
+    branches: [main, cursor/cloudflare-production-deploy-eb5d]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-cloudflare
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  check-secrets:
+    runs-on: ubuntu-latest
+    outputs:
+      ready: ${{ steps.eval.outputs.ready }}
+    steps:
+      - id: eval
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -n "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "Cloudflare secrets unset; skipping production deploy."
+          fi
+
+  deploy:
+    needs: check-secrets
+    if: needs.check-secrets.outputs.ready == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build OpenNext worker
+        run: npx opennextjs-cloudflare build
+        env:
+          NEXT_TELEMETRY_DISABLED: "1"
+      - name: Deploy Worker
+        run: npx wrangler deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      - name: Attach dharmaraj.net and www custom domains
+        continue-on-error: true
+        run: npx wrangler deploy --env production
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      - name: HTTPS, HSTS, www DNS, purge Wix leftovers
+        continue-on-error: true
+        run: bash scripts/cloudflare-zone-harden.sh
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

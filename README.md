@@ -62,11 +62,66 @@ Apply `supabase/schema.sql` in the Supabase SQL editor before enabling ingest. A
 
 ## Cloudflare
 
+Production is a **claimed** Worker on your Cloudflare account, not `wrangler deploy --temporary`. Temporary `*.workers.dev` previews expire (~60 minutes unclaimed) and often present Let's Encrypt **YE2** / **Root YE** chains that listing scanners flag as unsafe SSL.
+
+### Production deploy (GitHub Actions)
+
+On every push to `main`, and from **Actions → Deploy Cloudflare Workers → Run workflow**, CI runs OpenNext build then `wrangler deploy` (never `--temporary`).
+
+Add these **GitHub Actions secrets** (repo **Settings → Secrets and variables → Actions**). Create them in the GitHub UI. Do not paste token values into chat or commit them.
+
+| Secret | Where to get it |
+| --- | --- |
+| `CLOUDFLARE_API_TOKEN` | [Cloudflare API tokens](https://dash.cloudflare.com/profile/api-tokens) → Create Token → **Edit Cloudflare Workers** template |
+| `CLOUDFLARE_ACCOUNT_ID` | [Workers & Pages](https://dash.cloudflare.com) overview → Account ID (sidebar) |
+
+After a successful run the Worker name is `drugintelusa` (matches the Cloudflare GitHub App). Fallback URL:
+
+`https://drugintelusa.<your-workers-subdomain>.workers.dev`
+
+**Production hosts (listing):** [https://dharmaraj.net](https://dharmaraj.net) and [https://www.dharmaraj.net](https://www.dharmaraj.net)
+
+Both hostnames are `custom_domain` routes on wrangler **`env.production`** (not the top-level config). Default / PR deploys skip that env so Workers Builds does not look up the zone. After the zone is Active, `wrangler deploy --env production` (or Workers → `drugintelusa` → Domains) attaches **apex and www** with Cloudflare Universal SSL. HTTP is redirected to HTTPS in middleware. Listing scanners need those claimed certificates and no Wix interstitial.
+
+Until both secrets exist, the deploy workflow **skips** (success) instead of failing the PR or publishing a temp preview. **Actions → Run workflow** only lists this file after it exists on `main`. Pushes to `cursor/cloudflare-production-deploy-eb5d` also run this workflow so production can be updated before merge once secrets are set.
+
+### Remaining dashboard clicks (no API token on CI)
+
+**Nameservers are already Cloudflare.** Apex HTTPS is DrugIntel. GitHub Actions secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` are **empty** (deploy workflow failed on that). Do this in the dashboard — do not paste tokens into chat.
+
+**A. www (Error 1016 / NXDOMAIN)**
+
+1. [Cloudflare dashboard](https://dash.cloudflare.com) → the account that already lists Worker **`drugintelusa`**.
+2. **Workers & Pages** → **drugintelusa** → **Settings** → **Domains & Routes** (Custom domains).
+3. **Add** → **Custom domain** → `www.dharmaraj.net`. Keep `dharmaraj.net` if it is already listed.
+4. If add fails: **DNS** → zone **dharmaraj.net** → delete **www** A/AAAA/CNAME (orange-cloud records cause **Error 1016 Origin DNS**) → retry step 3.
+
+**B. HTTP → HTTPS (Chrome “Not secure” on `http://dharmaraj.net`)**
+
+1. Same zone **dharmaraj.net**.
+2. **SSL/TLS** → **Overview** → **Always Use HTTPS** → **On**.
+3. **SSL/TLS** → **Edge Certificates** → **HTTP Strict Transport Security (HSTS)** → Enable, include subdomains, max-age 12 months.
+4. **SSL/TLS** → **Overview** → encryption mode **Full (strict)**.
+
+This PR’s middleware also 308s HTTP (including `/_next/static`) once the Worker is redeployed. Always Use HTTPS at the edge works immediately without merge.
+
+**C. Wix leftovers**
+
+1. **Rules** → **Page Rules** → delete any rule whose URL or destination contains `wixsite.com`.
+2. **Rules** → **Redirect Rules** and **Bulk Redirects** → delete Wix/mysite targets.
+3. **Caching** → **Configuration** → **Purge Everything**.
+
+**D. Optional: so this PR can do A–C**
+
+Repo **Settings** → **Secrets and variables** → **Actions**: add `CLOUDFLARE_API_TOKEN` (Edit Cloudflare Workers template + Zone DNS Edit + SSL and Certificates Edit) and `CLOUDFLARE_ACCOUNT_ID`. Then re-run **Actions → Deploy Cloudflare Workers**. Do not paste values into chat.
+
+### Local deploy
+
 ```bash
 npm run deploy
 ```
 
-Uses OpenNext (`@opennextjs/cloudflare`) and Wrangler. First-time deploy needs a Cloudflare account (`npx wrangler login`, or `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID`). Empty env vars still work (live openFDA + labeled sample data).
+Uses OpenNext (`@opennextjs/cloudflare`) and Wrangler. First-time local deploy needs `npx wrangler login`, or the same `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID` in the environment. Empty app env vars still work (live openFDA + labeled sample data).
 
 ## Vercel
 
